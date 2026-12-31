@@ -1,7 +1,7 @@
 {
   "created_utc": "2026-12-31T06:39:06.158108+00:00",
   "source": "Official HITRAN Line-by-Line API (https://hitran.org/lbl/api, 296 K reference intensities)",
-  "prior_art_credit": "PLATON II (Zhang et al. 2020, arXiv:2004.09513) previously reported opacity generation defects in tables inherited from Exo_Transmit (including O3); this audit independently verifies exact band-strength ratios against live HITRAN 296 K line sums.",
+  "prior_art_credit": "PLATON II (Zhang et al. 2020, arXiv:2004.09513) previously reported opacity generation defects in tables inherited from Exo_Transmit for HITRAN-sourced species, a group that includes O3 (with CO2 sourced from CDSD-4000); this audit independently verifies exact band-strength ratios against live HITRAN 296 K line sums.",
   "co2_2250_2400_exotransmit_vs_hitran": 0.2584,
   "co2_3550_3750_exotransmit_vs_hitran": 0.2877,
   "o3_980_1080_exotransmit_vs_hitran": 10.0826,

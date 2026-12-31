@@ -29,7 +29,7 @@ Public data, code, calibrated exclusion ledgers, and verification artifacts for 
 - `ROUND_4/`: Zero-shared-code clean-room audit (`cleanroom_audit_pipelineC.py`, `independent_science.json`, `replay_B.json`, `freeze.sha256`, `postfreeze_checks.py`, `mutation_audit.py`, `cleanroom_audit_results.json`, `CLEANROOM_AUDIT_REPORT.md`).
 - `data/opacities/`: HITRAN 296 K reference line sums (`hitran_reference_sums.json`), `Exo_Transmit`, `v2`, `v3_ch4fixed`, NIST DMS/DMDS, and BT-Settl stellar templates.
 - `figures/`: Four publication figures (`fig1` through `fig4`) and machine-readable `figure_data.json`.
-- `scripts/`: Figure generator (`generate_figures.py`), HITRAN reference & CH4 Voigt builder (`build_hitran_reference_and_ch4_fix.py`), and custody receipt sealer (`seal_custody_receipt.py`).
+- `scripts/`: MAST `x1dints` downloader, hash verifier, and cube extractor (`extract_x1dints_cube.py`), figure generator (`generate_figures.py`), HITRAN reference & CH4 Voigt builder (`build_hitran_reference_and_ch4_fix.py`), and custody receipt sealer (`seal_custody_receipt.py`).
 - `verifier/verify_lab03.py`: Pure Python 3.9+ standard-library, optimization-safe (`-I -B -O` and `-I -B -OO`) release verifier.
 - `CUSTODY_RECEIPT.json`, `UNSHIPPED_INPUTS.json`, and `SHA256SUMS`: Cryptographic custody manifest, declaration of omitted bulk STScI MAST FITS (`5.81 GB`) and extracted `.npz` cubes (`227.8 MB`) with exact SHA-256 digests and download URLs, and full repository checksums.
 

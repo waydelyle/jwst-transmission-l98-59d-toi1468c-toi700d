@@ -317,7 +317,7 @@ def main() -> int:
     killed_intact = 0
     killed_resealed = 0
 
-    with tempfile.TemporaryDirectory(prefix="pivot06_mut_") as td:
+    with tempfile.TemporaryDirectory(prefix="jwst_atmo_mut_") as td:
         tmp_root = Path(td)
         base_copy = tmp_root / "clean_copy"
         # Copy workspace excluding .git / __pycache__
@@ -326,7 +326,7 @@ def main() -> int:
         # Confirm clean copy passes identically (verifying relative-path reproducibility!)
         rc_cp, parsed_cp, _ = run_verifier_on(base_copy)
         if rc_cp != 0 or not isinstance(parsed_cp, dict) or parsed_cp.get("overall_pass") is not True:
-            print("ERROR: Clean /tmp copy failed baseline verification!", file=sys.stderr)
+            print("ERROR: Clean temporary copy failed baseline verification!", file=sys.stderr)
             return 1
 
         for mid, desc, fn in muts:

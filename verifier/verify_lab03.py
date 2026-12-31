@@ -119,7 +119,7 @@ FROZEN_INPUT_SHA256 = {
     "data/opacities/opacities_hitran_verified_v2.npz": "678cc630460c1aaf5f92a823914d42c8208198b9dacc3bddba45d7d862558034",
     "data/opacities/stellar_btsettl_templates.npz": "7dc561f1b49f35363c9fa5145cb2f439468d574c5f1e0ac3726858ec790d3656",
     "data/opacities/opacities_hitran_verified_v3_ch4fixed.npz": "9b8a0f500827c93180eba0f502480c175496045316acab2099eb671bd0f7d83f",
-    "data/opacities/hitran_reference_sums.json": "a60ea721ab1e95a79373a4d1932383152ee01ce1a90b9ab2b089b5e7d10f0c2e",
+    "data/opacities/hitran_reference_sums.json": "8b91898f39dc0932b192c7d57bf78e37c7a2fb607698f3c7537ab3ab10ff3615",
     "ROUND_0/parent_custody_manifest.json": "60676a2e960826cdf1a5ed7f3ea84661ee2da1c0377e43cb75c97db24a64647f",
     "ROUND_0/parent_wasp39b_soss_custody.json": "559bf20afd500a9140bb7c8ab6bf8e0c044b7bf20ed914d06a7a69834c7db704",
     "ROUND_0/target_ephemerides_and_priors.json": "0696f3821a4e21903f3de16b1f51c8e2014095b57f002b0b48f926f69a69698a",
@@ -361,8 +361,19 @@ def check_custody_and_inventory(ws: Path, self_path: Path, errors: list[str], ro
                     errors.append(f"PRIORS_MISSING_TARGET: {t}")
 
     present_cubes: dict[str, dict[str, Any]] = {}
+    declared_unshipped_cubes: dict[str, dict[str, Any]] = {}
     pruned_raws: dict[str, dict[str, Any]] = {}
     raw_bytes_sum = 0
+    extractor_ok = (ws / "scripts/extract_x1dints_cube.py").is_file()
+
+    def _valid_unshipped_cube(rel_path: str, exp_sha: str, exp_sz: int) -> bool:
+        entry = unshipped_map.get(rel_path)
+        if not isinstance(entry, dict):
+            return False
+        if entry.get("sha256") != exp_sha or entry.get("size_bytes") != exp_sz:
+            return False
+        cmd = str(entry.get("regeneration_command", ""))
+        return extractor_ok and "scripts/extract_x1dints_cube.py" in cmd
 
     if isinstance(m1, dict):
         files = m1.get("files", [])
@@ -387,6 +398,7 @@ def check_custody_and_inventory(ws: Path, self_path: Path, errors: list[str], ro
                     if not is_valid_hex64(sha):
                         errors.append(f"PRESENT_SHA_INVALID: {rel}")
                     fp = ws / rel
+                    meta_cube = {"sha256": sha, "size_bytes": sz, "obs_id": entry.get("obs_id", "")}
                     if fp.is_file():
                         actual_sha = sha256_file(fp)
                         actual_sz = fp.stat().st_size
@@ -395,11 +407,11 @@ def check_custody_and_inventory(ws: Path, self_path: Path, errors: list[str], ro
                         if actual_sz != sz:
                             errors.append(f"CUBE_SIZE_MISMATCH: {rel} expected {sz} got {actual_sz}")
                         check_npz_integrity(fp, (), errors)
-                    elif rel in unshipped_map and unshipped_map[rel].get("sha256") == sha and unshipped_map[rel].get("size_bytes") == sz:
-                        pass
+                        present_cubes[rel] = meta_cube
+                    elif _valid_unshipped_cube(rel, sha, sz):
+                        declared_unshipped_cubes[rel] = meta_cube
                     else:
                         errors.append(f"MISSING_CUBE: {rel}")
-                    present_cubes[rel] = {"sha256": sha, "size_bytes": sz, "obs_id": entry.get("obs_id", "")}
 
     if isinstance(m2, dict):
         raw_sha2 = m2.get("raw_sha256", "")
@@ -416,6 +428,7 @@ def check_custody_and_inventory(ws: Path, self_path: Path, errors: list[str], ro
         else:
             raw_bytes_sum += raw_sz2
         fp2 = ws / cube_rel2
+        meta_cube2 = {"sha256": cube_sha2, "size_bytes": cube_sz2, "obs_id": m2.get("obs_id", "")}
         if fp2.is_file():
             actual_sha2 = sha256_file(fp2)
             actual_sz2 = fp2.stat().st_size
@@ -424,26 +437,27 @@ def check_custody_and_inventory(ws: Path, self_path: Path, errors: list[str], ro
             if actual_sz2 != cube_sz2:
                 errors.append(f"SOSS_CUBE_SIZE_MISMATCH: {cube_rel2} expected {cube_sz2} got {actual_sz2}")
             check_npz_integrity(fp2, (), errors)
-        elif cube_rel2 in unshipped_map and unshipped_map[cube_rel2].get("sha256") == cube_sha2 and unshipped_map[cube_rel2].get("size_bytes") == cube_sz2:
-            pass
+            present_cubes[cube_rel2] = meta_cube2
+        elif _valid_unshipped_cube(cube_rel2, cube_sha2, cube_sz2):
+            declared_unshipped_cubes[cube_rel2] = meta_cube2
         else:
             errors.append(f"MISSING_SOSS_CUBE: {cube_rel2}")
-        present_cubes[cube_rel2] = {"sha256": cube_sha2, "size_bytes": cube_sz2, "obs_id": m2.get("obs_id", "")}
         pruned_raws[f"data/tmp_raw/{m2.get('obs_id', '')}_x1dints.fits"] = {
             "sha256": raw_sha2,
             "size_bytes": raw_sz2,
             "derived_product": cube_rel2,
         }
 
-    if len(present_cubes) != 10:
-        errors.append(f"CUBE_COUNT_MISMATCH: expected 10 present cubes, found {len(present_cubes)}")
+    accounted_cubes = {**present_cubes, **declared_unshipped_cubes}
+    if len(accounted_cubes) != 10:
+        errors.append(f"CUBE_COUNT_MISMATCH: expected 10 accounted cubes, found {len(accounted_cubes)} (present={len(present_cubes)}, declared_unshipped={len(declared_unshipped_cubes)})")
     if len(pruned_raws) != 10:
         errors.append(f"RAW_COUNT_MISMATCH: expected 10 pruned raw entries, found {len(pruned_raws)}")
     if raw_bytes_sum != EXPECTED_RAW_FITS_TOTAL_BYTES:
         errors.append(f"RAW_BYTES_TOTAL_MISMATCH: expected {EXPECTED_RAW_FITS_TOTAL_BYTES}, got {raw_bytes_sum}")
 
     # Verify all 10 required obs prefixes are represented
-    all_obs_text = " ".join(present_cubes.keys())
+    all_obs_text = " ".join(accounted_cubes.keys())
     for obs in REQUIRED_USABLE_OBS + REQUIRED_EXCLUDED_OBS:
         if obs not in all_obs_text:
             errors.append(f"MISSING_REQUIRED_VISIT_CUBE: {obs}")
@@ -472,6 +486,8 @@ def check_custody_and_inventory(ws: Path, self_path: Path, errors: list[str], ro
 
                 required_sealed = (
                     "verifier/verify_lab03.py",
+                    "scripts/extract_x1dints_cube.py",
+                    "UNSHIPPED_INPUTS.json",
                     "FINAL_REPORT.md",
                     "RIVAL_TABLE.md",
                     "DEAD_ENDS.md",
@@ -541,6 +557,8 @@ def check_custody_and_inventory(ws: Path, self_path: Path, errors: list[str], ro
 
     return {
         "n_present_cubes": len(present_cubes),
+        "n_declared_unshipped_cubes": len(declared_unshipped_cubes),
+        "n_accounted_cubes": len(accounted_cubes),
         "n_pruned_raw_fits": len(pruned_raws),
         "raw_fits_total_bytes": raw_bytes_sum,
         "verifier_sha256": self_sha,

@@ -284,7 +284,7 @@ def main() -> int:
     hitran_doc = {
         "created_utc": datetime.datetime.now(datetime.timezone.utc).isoformat(),
         "source": "Official HITRAN Line-by-Line API (https://hitran.org/lbl/api, 296 K reference intensities)",
-        "prior_art_credit": "PLATON II (Zhang et al. 2020, arXiv:2004.09513) previously reported opacity generation defects in tables inherited from Exo_Transmit (including O3); this audit independently verifies exact band-strength ratios against live HITRAN 296 K line sums.",
+        "prior_art_credit": "PLATON II (Zhang et al. 2020, arXiv:2004.09513) previously reported opacity generation defects in tables inherited from Exo_Transmit for HITRAN-sourced species, a group that includes O3 (with CO2 sourced from CDSD-4000); this audit independently verifies exact band-strength ratios against live HITRAN 296 K line sums.",
         "co2_2250_2400_exotransmit_vs_hitran": round(ratios["CO2_4p3um_2250_2400"][0], 4),
         "co2_3550_3750_exotransmit_vs_hitran": round(ratios["CO2_2p7um_3550_3750"][0], 4),
         "o3_980_1080_exotransmit_vs_hitran": round(ratios["O3_9p6um_980_1080"][0], 4),
