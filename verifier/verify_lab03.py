@@ -373,7 +373,12 @@ def check_custody_and_inventory(ws: Path, self_path: Path, errors: list[str], ro
         if entry.get("sha256") != exp_sha or entry.get("size_bytes") != exp_sz:
             return False
         cmd = str(entry.get("regeneration_command", ""))
-        return extractor_ok and "scripts/extract_x1dints_cube.py" in cmd
+        return (
+            extractor_ok
+            and "scripts/extract_x1dints_cube.py" in cmd
+            and "--skip-output-verify" not in cmd
+            and "--skip-input-hash" not in cmd
+        )
 
     if isinstance(m1, dict):
         files = m1.get("files", [])
@@ -514,12 +519,36 @@ def check_custody_and_inventory(ws: Path, self_path: Path, errors: list[str], ro
                     if req_rel not in r_files:
                         errors.append(f"RECEIPT_MISSING_REQUIRED_FILE: {req_rel}")
 
-                # Receipt and disk must list exactly the same files
+                # Allow restored unshipped cubes ONLY when exact size + SHA-256 match
+                # both UNSHIPPED_INPUTS.json and CUSTODY_RECEIPT.json["unshipped_extracted_cubes"]
+                r_unshipped = receipt.get("unshipped_extracted_cubes", {})
+                verified_restored_cubes: set[str] = set()
+                if isinstance(r_unshipped, dict):
+                    for rel, meta in present_cubes.items():
+                        if rel in r_files:
+                            continue
+                        ru = r_unshipped.get(rel)
+                        uu = unshipped_map.get(rel)
+                        fp = ws / rel
+                        if (
+                            isinstance(ru, dict)
+                            and isinstance(uu, dict)
+                            and fp.is_file()
+                            and ru.get("sha256") == meta["sha256"]
+                            and ru.get("size_bytes") == meta["size_bytes"]
+                            and uu.get("sha256") == meta["sha256"]
+                            and uu.get("size_bytes") == meta["size_bytes"]
+                            and fp.stat().st_size == meta["size_bytes"]
+                            and sha256_file(fp) == meta["sha256"]
+                        ):
+                            verified_restored_cubes.add(rel)
+
+                # Receipt and disk must list exactly the same files (plus any verified-exact restored cubes)
                 on_disk = set()
                 for root, dirs, names in os.walk(ws):
                     dirs[:] = [d for d in dirs if d not in (".venv", "__pycache__", ".git")]
                     on_disk.update((Path(root) / n).relative_to(ws).as_posix() for n in names if n != ".DS_Store")
-                for rel in sorted(on_disk - set(r_files) - set(UNSEALED_OK)):
+                for rel in sorted(on_disk - set(r_files) - set(UNSEALED_OK) - verified_restored_cubes):
                     errors.append(f"UNSEALED_FILE_ON_DISK: {rel}")
 
                 # Verify every file listed in receipt matches disk

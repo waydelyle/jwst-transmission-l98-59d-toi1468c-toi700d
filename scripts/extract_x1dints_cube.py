@@ -7,8 +7,9 @@ Downloads public STScI MAST Level-3 *_x1dints.fits products on demand, verifies 
 raw FITS byte size and SHA-256 digest against ROUND_0/parent_custody_manifest.json and
 ROUND_0/parent_wasp39b_soss_custody.json (failing closed on missing, truncated, or
 corrupted inputs), extracts per-detector/per-order time-series spectral cubes with
-bad-channel forensics into data/cubes/<obs_id>.npz, verifies the written archive, and
-compares the output cube size and digest against the custody manifest.
+bad-channel forensics to a temporary .npz file, verifies NPZ structure plus exact
+expected byte size and SHA-256 digest BEFORE atomically moving the cube into place
+and BEFORE optionally pruning the raw FITS file.
 
 Zero Python assert statements; zero U+2013/U+2014 dashes.
 """
@@ -17,6 +18,7 @@ import argparse
 import datetime
 import hashlib
 import json
+import os
 import sys
 import urllib.request
 from pathlib import Path
@@ -27,6 +29,21 @@ RAW_DIR = WS / "data" / "tmp_raw"
 CUBE_DIR = WS / "data" / "cubes"
 MANIFEST_1 = WS / "ROUND_0" / "parent_custody_manifest.json"
 MANIFEST_2 = WS / "ROUND_0" / "parent_wasp39b_soss_custody.json"
+
+# Historical compact meta_json layout used exclusively for the ERS 1366 SOSS cube
+COMPACT_META_OBS_IDS = frozenset({
+    "jw01366-o001_t001_niriss_clear-gr700xd-substrip256",
+})
+
+COMPACT_CHANNEL_KEYS = (
+    "n_wave_total",
+    "n_wave_good",
+    "n_flagged_bad_mad",
+    "n_flagged_flux_spike",
+    "n_flagged_var_rnoise_100x",
+    "flagged_bad_mad_wavelengths_um",
+    "flagged_flux_spike_wavelengths_um",
+)
 
 VISIT_ROLES: Dict[str, Dict[str, str]] = {
     "jw01366-o001_t001_niriss_clear-gr700xd-substrip256": {
@@ -232,9 +249,65 @@ def flag_bad_wavelength_channels(
             "flagged_flux_spike_wavelengths_um": [round(float(wave[i]), 5) for i in np_mod.where(bad_flux_spike)[0][:15]],
         }
     else:
-        forensics = {"n_wave_total": n_w, "n_wave_good": int(np_mod.sum(good))}
+        forensics = {
+            "n_wave_total": n_w,
+            "n_wave_good": int(np_mod.sum(good)),
+            "n_flagged_bad_mad": 0,
+            "n_flagged_flux_spike": 0,
+            "n_flagged_var_rnoise_100x": 0,
+            "flagged_bad_mad_wavelengths_um": [],
+            "flagged_flux_spike_wavelengths_um": [],
+        }
 
     return good, forensics
+
+
+def verify_written_cube(
+    np_mod: Any,
+    npz_path: Path,
+    channel_keys: List[str],
+    expect_bytes: Optional[int],
+    expect_sha256: Optional[str],
+    enforce_output_pins: bool,
+) -> Tuple[int, str, Optional[bool], Optional[bool]]:
+    """Validate NPZ readability, array shapes, byte size, and SHA-256 before atomic promotion."""
+    with np_mod.load(npz_path, allow_pickle=False) as chk:
+        if "meta_json" not in chk.files:
+            raise ValueError(f"CUBE_VERIFY_FAILED: missing meta_json in {npz_path.name}")
+        for key in channel_keys:
+            req_keys = (
+                f"{key}__int_num", f"{key}__time_bjd", f"{key}__time_mjd",
+                f"{key}__wave", f"{key}__flux", f"{key}__err", f"{key}__good_ch",
+            )
+            for rk in req_keys:
+                if rk not in chk.files:
+                    raise ValueError(f"CUBE_VERIFY_FAILED: missing {rk} in {npz_path.name}")
+            n_i = chk[f"{key}__int_num"].shape[0]
+            n_w = chk[f"{key}__wave"].shape[0]
+            if chk[f"{key}__flux"].shape != (n_i, n_w) or chk[f"{key}__err"].shape != (n_i, n_w):
+                raise ValueError(f"CUBE_VERIFY_FAILED: shape mismatch for {key} in {npz_path.name}")
+
+    actual_bytes = int(npz_path.stat().st_size)
+    actual_sha256 = sha256_file(npz_path)
+
+    size_ok: Optional[bool] = (actual_bytes == int(expect_bytes)) if expect_bytes is not None else None
+    sha_ok: Optional[bool] = (
+        actual_sha256.lower() == str(expect_sha256).lower() if expect_sha256 is not None else None
+    )
+
+    if enforce_output_pins:
+        if expect_bytes is None or not expect_sha256:
+            raise ValueError(f"OUTPUT_CUBE_PINS_UNSET: missing manifest size or sha256 for {npz_path.name}")
+        if size_ok is not True:
+            raise ValueError(
+                f"OUTPUT_CUBE_SIZE_MISMATCH: expected {expect_bytes} bytes, got {actual_bytes}"
+            )
+        if sha_ok is not True:
+            raise ValueError(
+                f"OUTPUT_CUBE_SHA256_MISMATCH: expected {expect_sha256}, got {actual_sha256}"
+            )
+
+    return actual_bytes, actual_sha256, size_ok, sha_ok
 
 
 def extract_cube_from_fits(
@@ -244,36 +317,53 @@ def extract_cube_from_fits(
     raw_bytes: int,
     raw_sha256: str,
     retrieved_utc: Optional[str] = None,
+    enforce_output_pins: bool = True,
 ) -> Dict[str, Any]:
-    """Read JWST Level-3 *_x1dints.fits via astropy.io.fits and write compact .npz cube."""
+    """Read JWST Level-3 *_x1dints.fits via astropy.io.fits, validate temp .npz, then atomically replace cube_path."""
     import numpy as np
     from astropy.io import fits
 
     obs_id = rec["obs_id"]
-    meta: Dict[str, Any] = {
-        "target": rec.get("target", ""),
-        "role": rec.get("role", ""),
-        "proposal_id": rec.get("proposal_id", ""),
-        "obs_id": obs_id,
-        "mode": rec.get("mode", ""),
-        "mast_uri": rec.get("mast_uri", ""),
-        "download_url": rec.get("download_url", ""),
-        "retrieved_utc": retrieved_utc or rec.get("retrieved_utc") or datetime.datetime.now(datetime.timezone.utc).isoformat(),
-        "raw_filename": raw_path.name,
-        "raw_bytes": int(raw_bytes),
-        "raw_sha256": raw_sha256,
-    }
+    compact_meta = obs_id in COMPACT_META_OBS_IDS
+
+    if compact_meta:
+        meta: Dict[str, Any] = {
+            "target": rec.get("target", ""),
+            "role": rec.get("role", ""),
+            "proposal_id": rec.get("proposal_id", ""),
+            "obs_id": obs_id,
+            "mode": rec.get("mode", ""),
+            "raw_sha256": raw_sha256,
+            "raw_bytes": int(raw_bytes),
+            "mast_uri": rec.get("mast_uri", ""),
+            "download_url": rec.get("download_url", ""),
+        }
+    else:
+        meta = {
+            "target": rec.get("target", ""),
+            "role": rec.get("role", ""),
+            "proposal_id": rec.get("proposal_id", ""),
+            "obs_id": obs_id,
+            "mode": rec.get("mode", ""),
+            "mast_uri": rec.get("mast_uri", ""),
+            "download_url": rec.get("download_url", ""),
+            "retrieved_utc": retrieved_utc or rec.get("retrieved_utc") or datetime.datetime.now(datetime.timezone.utc).isoformat(),
+            "raw_filename": raw_path.name,
+            "raw_bytes": int(raw_bytes),
+            "raw_sha256": raw_sha256,
+        }
 
     with fits.open(raw_path, memmap=True) as hdul:
         if "INT_TIMES" not in hdul:
             raise ValueError(f"FITS_MISSING_INT_TIMES: {raw_path.name}")
         ph = hdul[0].header
-        for k in [
-            "TARGNAME", "INSTRUME", "DETECTOR", "FILTER", "GRATING", "SUBARRAY",
-            "DATE-OBS", "CAL_VER", "CRDS_CTX", "NINTS", "NGROUPS", "TGROUP", "EFFINTTM",
-        ]:
-            if k in ph:
-                meta[k.lower()] = str(ph[k])
+        if not compact_meta:
+            for k in [
+                "TARGNAME", "INSTRUME", "DETECTOR", "FILTER", "GRATING", "SUBARRAY",
+                "DATE-OBS", "CAL_VER", "CRDS_CTX", "NINTS", "NGROUPS", "TGROUP", "EFFINTTM",
+            ]:
+                if k in ph:
+                    meta[k.lower()] = str(ph[k])
 
         it_data = hdul["INT_TIMES"].data
         int_num_table = np.asarray(it_data["integration_number"], dtype=np.int64)
@@ -356,13 +446,17 @@ def extract_cube_from_fits(
         elif "nirspec" in obs_id:
             good_ch = good_ch & (wave >= 2.86) & (wave <= 5.18)
 
-        forensics["n_wave_good_in_band"] = int(np.sum(good_ch))
-        if int(np.sum(good_ch)) > 0:
-            forensics["wave_min_um"] = round(float(np.min(wave[good_ch])), 5)
-            forensics["wave_max_um"] = round(float(np.max(wave[good_ch])), 5)
-        forensics["n_ints"] = int(len(inums))
-        forensics["bjd_start"] = float(np.nanmin(t_bjd))
-        forensics["bjd_end"] = float(np.nanmax(t_bjd))
+        if compact_meta:
+            channel_summaries[key] = {ck: forensics[ck] for ck in COMPACT_CHANNEL_KEYS}
+        else:
+            forensics["n_wave_good_in_band"] = int(np.sum(good_ch))
+            if int(np.sum(good_ch)) > 0:
+                forensics["wave_min_um"] = round(float(np.min(wave[good_ch])), 5)
+                forensics["wave_max_um"] = round(float(np.max(wave[good_ch])), 5)
+            forensics["n_ints"] = int(len(inums))
+            forensics["bjd_start"] = float(np.nanmin(t_bjd))
+            forensics["bjd_end"] = float(np.nanmax(t_bjd))
+            channel_summaries[key] = forensics
 
         save_dict[f"{key}__int_num"] = inums
         save_dict[f"{key}__time_bjd"] = t_bjd
@@ -371,35 +465,32 @@ def extract_cube_from_fits(
         save_dict[f"{key}__flux"] = fl_all.astype(np.float32)
         save_dict[f"{key}__err"] = er_all.astype(np.float32)
         save_dict[f"{key}__good_ch"] = good_ch.astype(np.bool_)
-        channel_summaries[key] = forensics
 
     meta["channels"] = channel_summaries
     save_dict["meta_json"] = np.array(json.dumps(meta))
 
     cube_path.parent.mkdir(parents=True, exist_ok=True)
-    tmp_npz = cube_path.with_name(cube_path.stem + ".tmp.npz")
-    np.savez_compressed(tmp_npz, **save_dict)
-    tmp_npz.replace(cube_path)
+    tmp_npz = cube_path.with_name(f".{cube_path.stem}.tmp.{os.getpid()}.npz")
+    promoted = False
+    try:
+        np.savez_compressed(tmp_npz, **save_dict)
+        cube_bytes, cube_sha256, size_ok, sha_ok = verify_written_cube(
+            np,
+            tmp_npz,
+            list(channel_summaries.keys()),
+            rec.get("cube_bytes"),
+            rec.get("cube_sha256"),
+            enforce_output_pins=enforce_output_pins,
+        )
+        tmp_npz.replace(cube_path)
+        promoted = True
+    finally:
+        if not promoted and tmp_npz.exists():
+            try:
+                tmp_npz.unlink()
+            except OSError:
+                pass
 
-    # Read back and verify every channel's required arrays and dimensions
-    with np.load(cube_path, allow_pickle=False) as chk:
-        if "meta_json" not in chk.files:
-            raise RuntimeError(f"CUBE_VERIFY_FAILED: missing meta_json in {cube_path.name}")
-        for key in channel_summaries:
-            req_keys = (
-                f"{key}__int_num", f"{key}__time_bjd", f"{key}__time_mjd",
-                f"{key}__wave", f"{key}__flux", f"{key}__err", f"{key}__good_ch",
-            )
-            for rk in req_keys:
-                if rk not in chk.files:
-                    raise RuntimeError(f"CUBE_VERIFY_FAILED: missing {rk} in {cube_path.name}")
-            n_i = chk[f"{key}__int_num"].shape[0]
-            n_w = chk[f"{key}__wave"].shape[0]
-            if chk[f"{key}__flux"].shape != (n_i, n_w) or chk[f"{key}__err"].shape != (n_i, n_w):
-                raise RuntimeError(f"CUBE_VERIFY_FAILED: shape mismatch for {key} in {cube_path.name}")
-
-    cube_bytes = cube_path.stat().st_size
-    cube_sha256 = sha256_file(cube_path)
     return {
         "obs_id": obs_id,
         "raw_path": str(raw_path),
@@ -410,11 +501,8 @@ def extract_cube_from_fits(
         "cube_sha256": cube_sha256,
         "expected_cube_bytes": rec.get("cube_bytes"),
         "expected_cube_sha256": rec.get("cube_sha256"),
-        "cube_sha256_matches_manifest": (
-            cube_sha256.lower() == str(rec.get("cube_sha256", "")).lower()
-            if rec.get("cube_sha256")
-            else None
-        ),
+        "cube_bytes_matches_manifest": size_ok,
+        "cube_sha256_matches_manifest": sha_ok,
         "channels": list(channel_summaries.keys()),
     }
 
@@ -430,9 +518,11 @@ def main(argv: Optional[List[str]] = None) -> int:
     parser.add_argument("--output", type=Path, default=None, help="Explicit output .npz path (overrides default data/cubes/<obs_id>.npz).")
     parser.add_argument("--download", action="store_true", help="Download raw FITS from STScI MAST if not already present on disk.")
     parser.add_argument("--download-only", action="store_true", help="Download (if needed) and hash-verify the raw FITS file without extracting the .npz cube.")
-    parser.add_argument("--prune-raw", action="store_true", help="Delete the raw FITS file after verified .npz extraction.")
-    parser.add_argument("--skip-input-hash", action="store_true", help="Skip manifest SHA-256/size verification of input FITS (for synthetic unit tests only).")
-    parser.add_argument("--strict-output-hash", action="store_true", help="Exit non-zero if extracted .npz SHA-256 differs from custody manifest (note: ZIP mtimes can vary across runs).")
+    parser.add_argument("--prune-raw", action="store_true", help="Delete the raw FITS file only after verified atomic .npz extraction succeeds.")
+    parser.add_argument("--verify-output", action="store_true", default=True, help="Enforce exact output .npz byte size and SHA-256 against custody manifests (enabled by default).")
+    parser.add_argument("--strict-output-hash", action="store_true", help="Alias for --verify-output (always enforced unless --skip-output-verify is set).")
+    parser.add_argument("--skip-input-hash", action="store_true", help="Test-only bypass: skip manifest SHA-256/size verification of input FITS.")
+    parser.add_argument("--skip-output-verify", action="store_true", help="Test-only bypass: skip manifest byte-size/SHA-256 verification of extracted .npz.")
     args = parser.parse_args(argv)
 
     ws = args.workspace.resolve()
@@ -453,6 +543,7 @@ def main(argv: Optional[List[str]] = None) -> int:
         print("ERROR: --fits and --output cannot be combined with --all", file=sys.stderr)
         return 1
 
+    enforce_output_pins = not args.skip_output_verify
     summaries = []
     for obs_id in targets:
         rec = catalog[obs_id]
@@ -481,16 +572,16 @@ def main(argv: Optional[List[str]] = None) -> int:
             continue
 
         try:
-            res = extract_cube_from_fits(raw_path, cube_path, rec, raw_bytes, raw_sha256)
+            res = extract_cube_from_fits(
+                raw_path,
+                cube_path,
+                rec,
+                raw_bytes,
+                raw_sha256,
+                enforce_output_pins=enforce_output_pins,
+            )
         except Exception as exc:
             print(f"ERROR: extraction failed for {obs_id}: {exc}", file=sys.stderr)
-            return 1
-
-        if args.strict_output_hash and res["cube_sha256_matches_manifest"] is not True:
-            print(
-                f"ERROR: OUTPUT_CUBE_SHA256_MISMATCH for {obs_id}: expected {res['expected_cube_sha256']}, got {res['cube_sha256']}",
-                file=sys.stderr,
-            )
             return 1
 
         if args.prune_raw and raw_path.is_file():

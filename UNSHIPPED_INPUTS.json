@@ -1,76 +1,76 @@
 {
   "schema_version": "1.0",
-  "description": "Bulk non-code STScI MAST JWST Level-3 FITS downloads (5.81 GB) and extracted time-series .npz cubes (227.8 MB) omitted from the public GitHub archive to stay well below the 100 MB repository cap. All SHA-256 digests are preserved verbatim from ROUND_0/parent_custody_manifest.json and ROUND_0/parent_wasp39b_soss_custody.json, and every entry is regenerated and hash-verified via scripts/extract_x1dints_cube.py.",
+  "description": "Bulk non-code STScI MAST JWST Level-3 FITS downloads (5.81 GB) and extracted time-series .npz cubes (227.8 MB) omitted from the public GitHub archive to stay well below the 100 MB repository cap. All SHA-256 digests and byte sizes are preserved verbatim from ROUND_0/parent_custody_manifest.json and ROUND_0/parent_wasp39b_soss_custody.json, and every entry is regenerated via scripts/extract_x1dints_cube.py with fail-closed input and output size + SHA-256 verification.",
   "inputs": [
     {
       "path": "data/cubes/jw01201-o311_t019_niriss_clear-gr700xd-substrip96.npz",
       "sha256": "02df8d08214ad1e28ae2dee4520921e1b80f88591a6cd85e07eaec350331827f",
       "size_bytes": 23353229,
       "reason": "Extracted JWST Level-3 time-series spectral cube (.npz, 9.2 MB to 38.4 MB each; 227.8 MB aggregate across 10 visits), omitted to keep GitHub release archive under 100 MB; downstream per-visit spectra, retrievals, controls, and audits are shipped verbatim.",
-      "regeneration_command": "python3 -I -B scripts/extract_x1dints_cube.py --obs-id jw01201-o311_t019_niriss_clear-gr700xd-substrip96 --download --prune-raw"
+      "regeneration_command": "python3 -I -B scripts/extract_x1dints_cube.py --obs-id jw01201-o311_t019_niriss_clear-gr700xd-substrip96 --download --verify-output --prune-raw"
     },
     {
       "path": "data/cubes/jw01224-o001_t009_nirspec_f290lp-g395h-s1600a1-sub2048.npz",
       "sha256": "3e0dad3805a82dc6bd86ace177bf99ff9183cb3d907108e1ec3c98fa9555106e",
       "size_bytes": 38431817,
       "reason": "Extracted JWST Level-3 time-series spectral cube (.npz, 9.2 MB to 38.4 MB each; 227.8 MB aggregate across 10 visits), omitted to keep GitHub release archive under 100 MB; downstream per-visit spectra, retrievals, controls, and audits are shipped verbatim.",
-      "regeneration_command": "python3 -I -B scripts/extract_x1dints_cube.py --obs-id jw01224-o001_t009_nirspec_f290lp-g395h-s1600a1-sub2048 --download --prune-raw"
+      "regeneration_command": "python3 -I -B scripts/extract_x1dints_cube.py --obs-id jw01224-o001_t009_nirspec_f290lp-g395h-s1600a1-sub2048 --download --verify-output --prune-raw"
     },
     {
       "path": "data/cubes/jw01366-o001_t001_niriss_clear-gr700xd-substrip256.npz",
       "sha256": "9a0655eab61722955fcb79839c68b6a30ccc0224330c7211da558e4678787618",
       "size_bytes": 15067706,
       "reason": "Extracted JWST Level-3 time-series spectral cube (.npz, 15.1 MB; 227.8 MB aggregate across 10 visits), omitted to keep GitHub release archive under 100 MB; downstream per-visit spectra, retrievals, controls, and audits are shipped verbatim.",
-      "regeneration_command": "python3 -I -B scripts/extract_x1dints_cube.py --obs-id jw01366-o001_t001_niriss_clear-gr700xd-substrip256 --download --prune-raw"
+      "regeneration_command": "python3 -I -B scripts/extract_x1dints_cube.py --obs-id jw01366-o001_t001_niriss_clear-gr700xd-substrip256 --download --verify-output --prune-raw"
     },
     {
       "path": "data/cubes/jw01366-o003_t001_nirspec_f290lp-g395h-s1600a1-sub2048.npz",
       "sha256": "4f0081f240cd331c2e821e809aa876503247bdbb7b0b861f0ebe08ac845b84c0",
       "size_bytes": 9157609,
       "reason": "Extracted JWST Level-3 time-series spectral cube (.npz, 9.2 MB to 38.4 MB each; 227.8 MB aggregate across 10 visits), omitted to keep GitHub release archive under 100 MB; downstream per-visit spectra, retrievals, controls, and audits are shipped verbatim.",
-      "regeneration_command": "python3 -I -B scripts/extract_x1dints_cube.py --obs-id jw01366-o003_t001_nirspec_f290lp-g395h-s1600a1-sub2048 --download --prune-raw"
+      "regeneration_command": "python3 -I -B scripts/extract_x1dints_cube.py --obs-id jw01366-o003_t001_nirspec_f290lp-g395h-s1600a1-sub2048 --download --verify-output --prune-raw"
     },
     {
       "path": "data/cubes/jw03557-o007_t005_niriss_clear-gr700xd-substrip256.npz",
       "sha256": "0be3fd452f42480963f78ca342b6c33ee331ebe10118aec995e19c656bff09ab",
       "size_bytes": 15861381,
       "reason": "Extracted JWST Level-3 time-series spectral cube (.npz, 9.2 MB to 38.4 MB each; 227.8 MB aggregate across 10 visits), omitted to keep GitHub release archive under 100 MB; downstream per-visit spectra, retrievals, controls, and audits are shipped verbatim.",
-      "regeneration_command": "python3 -I -B scripts/extract_x1dints_cube.py --obs-id jw03557-o007_t005_niriss_clear-gr700xd-substrip256 --download --prune-raw"
+      "regeneration_command": "python3 -I -B scripts/extract_x1dints_cube.py --obs-id jw03557-o007_t005_niriss_clear-gr700xd-substrip256 --download --verify-output --prune-raw"
     },
     {
       "path": "data/cubes/jw03557-o008_t005_nirspec_f290lp-g395h-s1600a1-sub2048.npz",
       "sha256": "f269bb759fbe893c2645f962db6df1249f9bc15acfe3bf48ba0fad098a796f02",
       "size_bytes": 23406715,
       "reason": "Extracted JWST Level-3 time-series spectral cube (.npz, 9.2 MB to 38.4 MB each; 227.8 MB aggregate across 10 visits), omitted to keep GitHub release archive under 100 MB; downstream per-visit spectra, retrievals, controls, and audits are shipped verbatim.",
-      "regeneration_command": "python3 -I -B scripts/extract_x1dints_cube.py --obs-id jw03557-o008_t005_nirspec_f290lp-g395h-s1600a1-sub2048 --download --prune-raw"
+      "regeneration_command": "python3 -I -B scripts/extract_x1dints_cube.py --obs-id jw03557-o008_t005_nirspec_f290lp-g395h-s1600a1-sub2048 --download --verify-output --prune-raw"
     },
     {
       "path": "data/cubes/jw03557-o009_t005_miri_p750l-slitlessprism.npz",
       "sha256": "460376f27e26515e0f99300b620337e35a6d15a024e1d51f391e976bafacd226",
       "size_bytes": 9460030,
       "reason": "Extracted JWST Level-3 time-series spectral cube (.npz, 9.2 MB to 38.4 MB each; 227.8 MB aggregate across 10 visits), omitted to keep GitHub release archive under 100 MB; downstream per-visit spectra, retrievals, controls, and audits are shipped verbatim.",
-      "regeneration_command": "python3 -I -B scripts/extract_x1dints_cube.py --obs-id jw03557-o009_t005_miri_p750l-slitlessprism --download --prune-raw"
+      "regeneration_command": "python3 -I -B scripts/extract_x1dints_cube.py --obs-id jw03557-o009_t005_miri_p750l-slitlessprism --download --verify-output --prune-raw"
     },
     {
       "path": "data/cubes/jw04098-o001_t001_niriss_clear-gr700xd-substrip96.npz",
       "sha256": "a4f701ac8ad029a6cc23c193e066cdf6e2f6cce1b06efa5caba1ee3fcad5406a",
       "size_bytes": 22767240,
       "reason": "Extracted JWST Level-3 time-series spectral cube (.npz, 9.2 MB to 38.4 MB each; 227.8 MB aggregate across 10 visits), omitted to keep GitHub release archive under 100 MB; downstream per-visit spectra, retrievals, controls, and audits are shipped verbatim.",
-      "regeneration_command": "python3 -I -B scripts/extract_x1dints_cube.py --obs-id jw04098-o001_t001_niriss_clear-gr700xd-substrip96 --download --prune-raw"
+      "regeneration_command": "python3 -I -B scripts/extract_x1dints_cube.py --obs-id jw04098-o001_t001_niriss_clear-gr700xd-substrip96 --download --verify-output --prune-raw"
     },
     {
       "path": "data/cubes/jw04098-o002_t011_nirspec_f290lp-g395h-s1600a1-sub2048.npz",
       "sha256": "a606591a89d34527fadbe5921400b91ff83dba89bd95edeed00beb73146287c5",
       "size_bytes": 38432599,
       "reason": "Extracted JWST Level-3 time-series spectral cube (.npz, 9.2 MB to 38.4 MB each; 227.8 MB aggregate across 10 visits), omitted to keep GitHub release archive under 100 MB; downstream per-visit spectra, retrievals, controls, and audits are shipped verbatim.",
-      "regeneration_command": "python3 -I -B scripts/extract_x1dints_cube.py --obs-id jw04098-o002_t011_nirspec_f290lp-g395h-s1600a1-sub2048 --download --prune-raw"
+      "regeneration_command": "python3 -I -B scripts/extract_x1dints_cube.py --obs-id jw04098-o002_t011_nirspec_f290lp-g395h-s1600a1-sub2048 --download --verify-output --prune-raw"
     },
     {
       "path": "data/cubes/jw06193-o001_t001_niriss_clear-gr700xd-substrip256.npz",
       "sha256": "414c748e30eab32f86b7520e1a4af8e75f59629ab25dc978ac801135607e0845",
       "size_bytes": 31818563,
       "reason": "Extracted JWST Level-3 time-series spectral cube (.npz, 9.2 MB to 38.4 MB each; 227.8 MB aggregate across 10 visits), omitted to keep GitHub release archive under 100 MB; downstream per-visit spectra, retrievals, controls, and audits are shipped verbatim.",
-      "regeneration_command": "python3 -I -B scripts/extract_x1dints_cube.py --obs-id jw06193-o001_t001_niriss_clear-gr700xd-substrip256 --download --prune-raw"
+      "regeneration_command": "python3 -I -B scripts/extract_x1dints_cube.py --obs-id jw06193-o001_t001_niriss_clear-gr700xd-substrip256 --download --verify-output --prune-raw"
     },
     {
       "path": "data/tmp_raw/jw01201-o311_t019_niriss_clear-gr700xd-substrip96_x1dints.fits",

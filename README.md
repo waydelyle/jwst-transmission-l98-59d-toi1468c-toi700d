@@ -49,7 +49,13 @@ For independent verification of a downloaded archive, supply the externally publ
 
 ## Bulk Inputs Not Shipped in Git
 
-To keep the repository well under the 100 MB GitHub size budget (`~28 MB` total, largest file `7.75 MB`), the 10 raw STScI MAST Level-3 `x1dints.fits` files (`5.81 GB`) and 10 extracted time-series `.npz` cubes (`227.8 MB`) are omitted and declared in `UNSHIPPED_INPUTS.json` with their exact SHA-256 digests, byte sizes, and STScI MAST download commands.
+To keep the repository well under the 100 MB GitHub size budget (`~28 MB` total, largest file `7.75 MB`), the 10 raw STScI MAST Level-3 `x1dints.fits` files (`5.81 GB`) and 10 extracted time-series `.npz` cubes (`227.8 MB`) are omitted and declared in `UNSHIPPED_INPUTS.json` with their exact SHA-256 digests, byte sizes, and `scripts/extract_x1dints_cube.py` commands (enforcing fail-closed input FITS and atomic output `.npz` size + SHA-256 verification before promoting the cube or pruning the raw FITS).
+
+### Restoring Cubes & Optional Mutation Suites
+
+- `verifier/verify_lab03.py` passes both on the compact archive (`n_present_cubes=0`, `n_declared_unshipped_cubes=10`) and when any subset of the 10 declared cubes has been restored to exact manifest byte size and SHA-256 (failing closed on any tampered cube or undeclared extra file).
+- `ROUND_4/mutation_audit.py` runs standalone on the compact archive (and includes the two cube cases automatically when restored).
+- `ROUND_3/mutation_self_test.py` cases 17 and 18 directly mutate the two WASP-39 b cubes (`jw01366-o001` and `jw01366-o003`); running all 35 cases of `ROUND_3/mutation_self_test.py` requires restoring those two cubes first via their `UNSHIPPED_INPUTS.json` commands.
 
 ## License
 

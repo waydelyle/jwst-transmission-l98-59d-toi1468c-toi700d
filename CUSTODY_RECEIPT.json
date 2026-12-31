@@ -1,9 +1,9 @@
 {
-  "created_utc": "2026-12-31T11:01:27.126203+00:00",
+  "created_utc": "2026-12-31T11:17:02.399638+00:00",
   "project_id": "jwst-transmission-l98-59d-toi1468c-toi700d",
   "release_version": "v1.0.0",
   "n_sealed_files": 73,
-  "sealed_total_bytes": 28395396,
+  "sealed_total_bytes": 28401346,
   "n_pruned_raw_fits": 10,
   "pruned_raw_total_bytes": 5807165760,
   "n_unshipped_extracted_cubes": 10,
@@ -11,7 +11,7 @@
   "historical_verifier_digests": {
     "round0_initial_seal": "e05243e98a0ad4756c8129f2f998c9eda056cb54f8a9aa21864fea328f29ace9",
     "post_round2_ch4_cls_amendment": "6660bc3fdc0c9408d76dca04e9f314a7fd021b4235065706f28e2a3656d8e97f",
-    "public_release_v1_0_0": "8d5e5d2629208bb7c6836d5059dbfa2c7892ec9e9e670a86146e1458d8865515"
+    "public_release_v1_0_0": "0d420a715734f8ca7d00b89d2013cfe084cd89de4686e808ead0cbcd67513645"
   },
   "files": {
     ".gitignore": {
@@ -35,16 +35,16 @@
       "size_bytes": 1067
     },
     "README.md": {
-      "sha256": "62c186d9e7033eb3cfeb8096a2e7cca51d09aeb7d4cbf6e109c698c55e0a88d7",
-      "size_bytes": 6708
+      "sha256": "8f20440907e7fdb5e706c3d08b4767537a410a9967805ca4cc6305455bc9c046",
+      "size_bytes": 7595
     },
     "RIVAL_TABLE.md": {
       "sha256": "367fd17bf441b54861cc6f359c7d47c2abf1cda9d79ed82c34f3d34fb2375f59",
       "size_bytes": 15655
     },
     "UNSHIPPED_INPUTS.json": {
-      "sha256": "909e9139ad1684a00dd21b5ac7bf7c6e553d7c216189b078a98f9e80a7cb9020",
-      "size_bytes": 12811
+      "sha256": "17f91e388d8d443b837b117e80df7021c92750e515147dc80ab01a383a1d008d",
+      "size_bytes": 13030
     },
     "ROUND_0/CLEAN_PIVOT_SPEC.md": {
       "sha256": "6d6c5202f16d4291df9b18868f1a9bca1c91c3000b607169b1e54e48547ff237",
@@ -151,8 +151,8 @@
       "size_bytes": 18064
     },
     "scripts/extract_x1dints_cube.py": {
-      "sha256": "1e713e2b6019a84ca837fa29aa206b5ffcf3f855e9b655f1bb30b9bfe92b02c4",
-      "size_bytes": 22433
+      "sha256": "93c61fd4f0c6b6bbb22c26d2b3826d4a5778513d158dcee4b27f1c615b414f38",
+      "size_bytes": 25742
     },
     "scripts/generate_figures.py": {
       "sha256": "361d8101d3dc12bec8108f7e8005e6338d019cce41911be6de639ca3313c699a",
@@ -163,8 +163,8 @@
       "size_bytes": 4473
     },
     "verifier/verify_lab03.py": {
-      "sha256": "8d5e5d2629208bb7c6836d5059dbfa2c7892ec9e9e670a86146e1458d8865515",
-      "size_bytes": 83418
+      "sha256": "0d420a715734f8ca7d00b89d2013cfe084cd89de4686e808ead0cbcd67513645",
+      "size_bytes": 84953
     },
     "data/opacities/hitran_reference_sums.json": {
       "sha256": "8b91898f39dc0932b192c7d57bf78e37c7a2fb607698f3c7537ab3ab10ff3615",
