@@ -1,0 +1,12 @@
+{
+  "obs_id": "jw01366-o001_t001_niriss_clear-gr700xd-substrip256",
+  "mast_uri": "mast:JWST/product/jw01366-o001_t001_niriss_clear-gr700xd-substrip256_x1dints.fits",
+  "download_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw01366-o001_t001_niriss_clear-gr700xd-substrip256_x1dints.fits",
+  "retrieved_utc": "2026-12-31T03:38:50.640374+00:00",
+  "raw_sha256": "1500d7a0c236484110910b2d50b45b9351de24ca8ca39f9101bbf8dd3f28c34c",
+  "raw_bytes": 373769280,
+  "raw_status": "pruned_after_extraction",
+  "cube_path": "data/cubes/jw01366-o001_t001_niriss_clear-gr700xd-substrip256.npz",
+  "cube_sha256": "9a0655eab61722955fcb79839c68b6a30ccc0224330c7211da558e4678787618",
+  "cube_bytes": 15067706
+}

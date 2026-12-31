@@ -1,0 +1,121 @@
+{
+  "title": "Independent Multi-Pipeline JWST Transmission Spectroscopy Audit of L 98-59 d, TOI-1468 c, and TOI-700 d",
+  "upload_type": "dataset",
+  "version": "v1.0.0",
+  "description": "Calibrated null transmission spectroscopy audit across ten public STScI MAST JWST Level-3 time-series observations (NIRISS/SOSS, NIRSpec/G395H, and MIRI/LRS P750L) targeting L 98-59 d, TOI-1468 c, and TOI-700 d alongside the WASP-39 b (ERS 1366) positive control. Three architecturally independent reduction and retrieval pipelines (Pipelines A, B, and C) incorporate BT-Settl stellar contamination (TLSE), free inter-instrument offsets, and Matern-3/2 correlated noise, finding no planetary atmospheric detection clearing lnB >= 5.0 on any lead target (CALIBRATED_NULL_VERIFIED). Includes: (1) a public 3-visit repeatability audit and converged 3-seed nested sampling analysis of L 98-59 d with calibrated 20,000-simulation sulfur CLs exclusions (excluding jw04098-o001 due to 88.5x retained / 137.5x full-order archive x1dints flux collapse); (2) the first 0.85-11.0 um 3-instrument transmission spectrum of TOI-1468 c and first published transmission spectrum of TOI-1468 c corrected for the overlapping secondary eclipse of TOI-1468 b (placed in context alongside Meier Valdes et al. 2025, Connors et al. 2025, and Brian Jordan's 2026-12-29 Skydex MIRI/LRS eclipse fit); (3) the first 0.85-2.52 um transmission spectrum of TOI-700 d specifically and quantitative Exo_Transmit CH4 opacity-gap repair using official HITRAN 296 K line strengths (moving Pipeline B's mu = 4.34 clear 1% CH4 CLs from 0.0383 to 0.0740, with mu = 3.24 as the highest tested excluded point); and (4) an optimization-safe, pure-stdlib release verifier, custody receipt, blind injection-recovery ledgers, and publication figures.",
+  "creators": [
+    {
+      "name": "Lyle, Wayde",
+      "affiliation": "Independent (Isle of Man)",
+      "orcid": "0009-0002-3379-4540"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "JWST",
+    "exoplanet atmospheres",
+    "transmission spectroscopy",
+    "L 98-59 d",
+    "TOI-1468 c",
+    "TOI-700 d",
+    "WASP-39 b",
+    "NIRISS SOSS",
+    "NIRSpec G395H",
+    "MIRI LRS",
+    "HITRAN",
+    "Bayesian retrieval",
+    "CLs exclusions"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2212.09526",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2408.15855",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2408.15707",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2503.19772",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2507.02052",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2507.09343",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2603.02209",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2604.05235",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2607.00950",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2608.17207",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2609.05264",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2509.05414",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2509.05407",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2407.13893",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2004.09513",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.1038/s41586-022-05591-3",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1038/s41586-022-05674-1",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25768930",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
+}

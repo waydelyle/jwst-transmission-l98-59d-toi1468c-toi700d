@@ -1,0 +1,89 @@
+{
+  "created_utc": "2026-12-31T07:17:28.609137+00:00",
+  "opacity_library": "data/opacities/opacities_hitran_verified_v3_ch4fixed.npz (ExoMolOP CO2 + HITRAN-scaled O3 + HITRAN Voigt CH4 gap fix)",
+  "positive_control_wasp39b_r2_history": {
+    "note": "Original Round 0 gate required WASP-39 b G395H-only H2O >= 5 sigma. Pass-1 Round 2 failed that gate (3.22 sigma Pipeline A, 0.00 sigma Pipeline B) before SOSS jw01366-o001 was added in Round 3. Published G395H values in Alderson et al. (2023, Nature 614, 664) are CO2 28.5 sigma and H2O 21.5 sigma.",
+    "pipelineA_g395h_co2_sigma": 17.78,
+    "pipelineA_g395h_h2o_sigma": 3.22,
+    "pipelineB_g395h_co2_sigma": 9.77,
+    "pipelineB_g395h_h2o_sigma": 0.0,
+    "amended_with_soss": true,
+    "published_alderson2023_co2_sigma": 28.5,
+    "published_alderson2023_h2o_sigma": 21.5
+  },
+  "positive_control_wasp39b": {
+    "dataset": "WASP-39 b ERS 1366 SOSS (jw01366-o001, <=2.55 um) + G395H (jw01366-o003), 0.85-5.17 um (converged nlive=300, dlogz=0.05, maxcall=None, v3_ch4fixed)",
+    "n_bins": 60,
+    "baseline_depth_ppm": 20965.6,
+    "ln_B_atmo_vs_tlse_gp": 194.367,
+    "ln_B_co2": 181.894,
+    "co2_sigma": 19.07,
+    "ln_B_h2o": 22.095,
+    "h2o_sigma": 6.65,
+    "loo_all": {
+      "H2O": {
+        "lnB": 22.095,
+        "sigma": 6.65
+      },
+      "CO2": {
+        "lnB": 181.894,
+        "sigma": 19.07
+      },
+      "CO": {
+        "lnB": 5.836,
+        "sigma": 3.42
+      },
+      "SO2": {
+        "lnB": 7.447,
+        "sigma": 3.86
+      }
+    }
+  },
+  "negative_controls": {
+    "neg_flat_white": {
+      "label": "neg_flat_white",
+      "lnZ_null_tlse_gp": -409.001,
+      "lnZ_full_atmo_tlse_gp": -409.974,
+      "ln_B_atmo_vs_null": -0.973,
+      "atmo_sigma": 0.0,
+      "max_molecule_sigma": 0.0,
+      "triggered_detection": false
+    },
+    "neg_pure_tlse_starspot": {
+      "label": "neg_pure_tlse_starspot",
+      "lnZ_null_tlse_gp": -426.475,
+      "lnZ_full_atmo_tlse_gp": -428.38,
+      "ln_B_atmo_vs_null": -1.906,
+      "atmo_sigma": 0.0,
+      "max_molecule_sigma": 0.0,
+      "triggered_detection": false
+    },
+    "neg_detector_offset_step": {
+      "label": "neg_detector_offset_step",
+      "lnZ_null_tlse_gp": -411.819,
+      "lnZ_full_atmo_tlse_gp": -413.242,
+      "ln_B_atmo_vs_null": -1.423,
+      "atmo_sigma": 0.0,
+      "max_molecule_sigma": 0.0,
+      "triggered_detection": false
+    },
+    "neg_red_noise_gp": {
+      "label": "neg_red_noise_gp",
+      "lnZ_null_tlse_gp": -408.389,
+      "lnZ_full_atmo_tlse_gp": -407.95,
+      "ln_B_atmo_vs_null": 0.439,
+      "atmo_sigma": 0.94,
+      "max_molecule_sigma": 0.0,
+      "triggered_detection": false
+    },
+    "neg_phase_scrambled": {
+      "label": "neg_phase_scrambled",
+      "lnZ_null_tlse_gp": -394.815,
+      "lnZ_full_atmo_tlse_gp": -396.625,
+      "ln_B_atmo_vs_null": -1.81,
+      "atmo_sigma": 0.0,
+      "max_molecule_sigma": 0.0,
+      "triggered_detection": false
+    }
+  }
+}

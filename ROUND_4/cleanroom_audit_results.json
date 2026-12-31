@@ -1,0 +1,2224 @@
+{
+  "auditor_pipeline": "independent_cleanroom_pipeline_C",
+  "cubes": {
+    "jw01201-o311": {
+      "arrays": {
+        "NIS_ord1__": {
+          "good": 2038,
+          "median_good_flux": 0.9176416397094727,
+          "shape": [
+            1101,
+            2048
+          ]
+        },
+        "NIS_ord2__": {
+          "good": 566,
+          "median_good_flux": 0.03463812172412872,
+          "shape": [
+            1101,
+            1783
+          ]
+        }
+      },
+      "sha256": "02df8d08214ad1e28ae2dee4520921e1b80f88591a6cd85e07eaec350331827f",
+      "target": "L 98-59 d"
+    },
+    "jw01224-o001": {
+      "arrays": {
+        "NRS1_ord-1__": {
+          "good": 1238,
+          "median_good_flux": 0.5261783599853516,
+          "shape": [
+            2121,
+            1272
+          ]
+        },
+        "NRS2_ord-1__": {
+          "good": 2039,
+          "median_good_flux": 0.3439488410949707,
+          "shape": [
+            2121,
+            2048
+          ]
+        }
+      },
+      "err_spike": {
+        "factor": 74326616.0,
+        "masked": true,
+        "um": 3.0183222584143716
+      },
+      "sha256": "3e0dad3805a82dc6bd86ace177bf99ff9183cb3d907108e1ec3c98fa9555106e",
+      "target": "L 98-59 d"
+    },
+    "jw01366-o001": {
+      "arrays": {
+        "NIS_ord1__": {
+          "good": 2038,
+          "median_good_flux": 0.06824400275945663,
+          "shape": [
+            537,
+            2048
+          ]
+        },
+        "NIS_ord2__": {
+          "good": 565,
+          "median_good_flux": 0.0746505856513977,
+          "shape": [
+            537,
+            1783
+          ]
+        },
+        "NIS_ord3__": {
+          "good": 1129,
+          "median_good_flux": 0.059635188430547714,
+          "shape": [
+            537,
+            1134
+          ]
+        }
+      },
+      "sha256": "9a0655eab61722955fcb79839c68b6a30ccc0224330c7211da558e4678787618",
+      "target": "WASP-39 b"
+    },
+    "jw01366-o003": {
+      "arrays": {
+        "NRS1_ord-1__": {
+          "good": 1239,
+          "median_good_flux": 0.02762552909553051,
+          "shape": [
+            465,
+            1272
+          ]
+        },
+        "NRS2_ord-1__": {
+          "good": 2036,
+          "median_good_flux": 0.015173220075666904,
+          "shape": [
+            465,
+            2048
+          ]
+        }
+      },
+      "err_spike": {
+        "factor": 28335008.0,
+        "masked": true,
+        "um": 3.0184556034878662
+      },
+      "sha256": "4f0081f240cd331c2e821e809aa876503247bdbb7b0b861f0ebe08ac845b84c0",
+      "target": "WASP-39 b"
+    },
+    "jw03557-o007": {
+      "arrays": {
+        "NIS_ord1__": {
+          "good": 2038,
+          "median_good_flux": 0.2575147747993469,
+          "shape": [
+            578,
+            2048
+          ]
+        },
+        "NIS_ord2__": {
+          "good": 565,
+          "median_good_flux": 0.08285254240036011,
+          "shape": [
+            578,
+            1783
+          ]
+        },
+        "NIS_ord3__": {
+          "good": 1030,
+          "median_good_flux": 0.11053246259689331,
+          "shape": [
+            578,
+            1134
+          ]
+        }
+      },
+      "sha256": "0be3fd452f42480963f78ca342b6c33ee331ebe10118aec995e19c656bff09ab",
+      "target": "TOI-1468 c"
+    },
+    "jw03557-o008": {
+      "arrays": {
+        "NRS1_ord-1__": {
+          "good": 1239,
+          "median_good_flux": 0.1468396782875061,
+          "shape": [
+            1278,
+            1273
+          ]
+        },
+        "NRS2_ord-1__": {
+          "good": 2039,
+          "median_good_flux": 0.09351169317960739,
+          "shape": [
+            1278,
+            2048
+          ]
+        }
+      },
+      "err_spike": {
+        "factor": 89884104.0,
+        "masked": true,
+        "um": 3.0190298138701848
+      },
+      "sha256": "f269bb759fbe893c2645f962db6df1249f9bc15acfe3bf48ba0fad098a796f02",
+      "target": "TOI-1468 c"
+    },
+    "jw03557-o009": {
+      "arrays": {
+        "MIRIMAGE_ord1__": {
+          "good": 260,
+          "median_good_flux": 0.02434428595006466,
+          "shape": [
+            4456,
+            388
+          ]
+        }
+      },
+      "sha256": "460376f27e26515e0f99300b620337e35a6d15a024e1d51f391e976bafacd226",
+      "target": "TOI-1468 c"
+    },
+    "jw04098-o001": {
+      "arrays": {
+        "NIS_ord1__": {
+          "good": 1861,
+          "median_good_flux": 0.010373076424002647,
+          "shape": [
+            1101,
+            2048
+          ]
+        },
+        "NIS_ord2__": {
+          "good": 565,
+          "median_good_flux": 0.26473525166511536,
+          "shape": [
+            1101,
+            1783
+          ]
+        }
+      },
+      "sha256": "a4f701ac8ad029a6cc23c193e066cdf6e2f6cce1b06efa5caba1ee3fcad5406a",
+      "target": "L 98-59 d"
+    },
+    "jw04098-o002": {
+      "arrays": {
+        "NRS1_ord-1__": {
+          "good": 1238,
+          "median_good_flux": 0.5217141509056091,
+          "shape": [
+            2121,
+            1271
+          ]
+        },
+        "NRS2_ord-1__": {
+          "good": 2039,
+          "median_good_flux": 0.33838099241256714,
+          "shape": [
+            2121,
+            2048
+          ]
+        }
+      },
+      "err_spike": {
+        "factor": 74440824.0,
+        "masked": true,
+        "um": 3.0180725961352706
+      },
+      "sha256": "a606591a89d34527fadbe5921400b91ff83dba89bd95edeed00beb73146287c5",
+      "target": "L 98-59 d"
+    },
+    "jw06193-o001": {
+      "arrays": {
+        "NIS_ord1__": {
+          "good": 2038,
+          "median_good_flux": 0.22445030510425568,
+          "shape": [
+            1181,
+            2048
+          ]
+        },
+        "NIS_ord2__": {
+          "good": 565,
+          "median_good_flux": 0.07363232225179672,
+          "shape": [
+            1181,
+            1783
+          ]
+        },
+        "NIS_ord3__": {
+          "good": 933,
+          "median_good_flux": 0.1044636145234108,
+          "shape": [
+            1181,
+            1134
+          ]
+        }
+      },
+      "sha256": "414c748e30eab32f86b7520e1a4af8e75f59629ab25dc978ac801135607e0845",
+      "target": "TOI-700 d"
+    }
+  },
+  "excluded_visit_jw04098_o001": {
+    "comparison": "jw01201-o311",
+    "order1_good_flux_ratio": 0.01130406029448139,
+    "reason": "order 1 flux collapse"
+  },
+  "independent_mutation_audit": {
+    "cases": [
+      {
+        "altered_sha": "84d9648bfdb5aa8192145e4c2bc284479a7a853233beaeac572170cbf4359c5a",
+        "file": "ROUND_2/pipelineA_converged_retrieval.json",
+        "id": 1,
+        "intact": {
+          "errors": [
+            "PA_L98_LNB_ARITH_MISMATCH",
+            "RECEIPT_SHA_MISMATCH",
+            "RECEIPT_SIZE_MISMATCH"
+          ],
+          "exit_code": 1,
+          "killed": true
+        },
+        "mutation": "L 98-59 d spurious detection",
+        "original_sha": "afed7bf2eeb21514b34ab6beedeed5cc489c12fdf1d96682e813b47cfa57839c",
+        "resealed": {
+          "errors": [
+            "PA_L98_LNB_ARITH_MISMATCH"
+          ],
+          "exit_code": 1,
+          "killed": true
+        }
+      },
+      {
+        "altered_sha": "277ee75f14ed02334cff50a40d44b47331b424ca5e66fea72c73dfc6926f38b2",
+        "file": "ROUND_2/pipelineA_converged_retrieval.json",
+        "id": 2,
+        "intact": {
+          "errors": [
+            "PA_LEAD_LNB_ARITH_MISMATCH",
+            "PA_LEAD_SIGMA_MISMATCH",
+            "RECEIPT_SHA_MISMATCH",
+            "RECEIPT_SIZE_MISMATCH"
+          ],
+          "exit_code": 1,
+          "killed": true
+        },
+        "mutation": "TOI-1468 c spurious detection",
+        "original_sha": "afed7bf2eeb21514b34ab6beedeed5cc489c12fdf1d96682e813b47cfa57839c",
+        "resealed": {
+          "errors": [
+            "PA_LEAD_LNB_ARITH_MISMATCH",
+            "PA_LEAD_SIGMA_MISMATCH"
+          ],
+          "exit_code": 1,
+          "killed": true
+        }
+      },
+      {
+        "altered_sha": "cc3bc6f850478504774ddab29bfa26d22718599933941b50a0b99fe678963403",
+        "file": "ROUND_2/pipelineA_converged_retrieval.json",
+        "id": 3,
+        "intact": {
+          "errors": [
+            "PA_LEAD_LNB_ARITH_MISMATCH",
+            "PA_LEAD_SIGMA_MISMATCH",
+            "RECEIPT_SHA_MISMATCH",
+            "RECEIPT_SIZE_MISMATCH"
+          ],
+          "exit_code": 1,
+          "killed": true
+        },
+        "mutation": "TOI-700 d spurious detection",
+        "original_sha": "afed7bf2eeb21514b34ab6beedeed5cc489c12fdf1d96682e813b47cfa57839c",
+        "resealed": {
+          "errors": [
+            "PA_LEAD_LNB_ARITH_MISMATCH",
+            "PA_LEAD_SIGMA_MISMATCH"
+          ],
+          "exit_code": 1,
+          "killed": true
+        }
+      },
+      {
+        "altered_sha": "01d3b9d74621bdaf74668becf58bd0a5fdc5db1facd3ce0dc9dddcb666bffb3d",
+        "file": "ROUND_3/controls_validation.json",
+        "id": 4,
+        "intact": {
+          "errors": [
+            "C5_CO2_SIGMA_LNB_INCONSISTENT",
+            "C5_FAIL_CO2_SIGMA",
+            "FINAL_REPORT_CLAIMS_BLOCK_MISMATCH",
+            "RECEIPT_SHA_MISMATCH",
+            "RECEIPT_SIZE_MISMATCH",
+            "RIVAL_TABLE_CLAIMS_BLOCK_MISMATCH"
+          ],
+          "exit_code": 1,
+          "killed": true
+        },
+        "mutation": "Zero WASP co2_sigma",
+        "original_sha": "8f3064707c75502946d544d2f20a90de14976108c3658488ff2d71160d79fe5c",
+        "resealed": {
+          "errors": [
+            "C5_CO2_SIGMA_LNB_INCONSISTENT",
+            "C5_FAIL_CO2_SIGMA",
+            "FINAL_REPORT_CLAIMS_BLOCK_MISMATCH",
+            "RIVAL_TABLE_CLAIMS_BLOCK_MISMATCH"
+          ],
+          "exit_code": 1,
+          "killed": true
+        }
+      },
+      {
+        "altered_sha": "1e90e464723391da45cb2d5b327cec31995c1b49c897b79e2147738acc299051",
+        "file": "ROUND_3/controls_validation.json",
+        "id": 5,
+        "intact": {
+          "errors": [
+            "C5_FAIL_H2O_SIGMA",
+            "C5_H2O_SIGMA_LNB_INCONSISTENT",
+            "FINAL_REPORT_CLAIMS_BLOCK_MISMATCH",
+            "RECEIPT_SHA_MISMATCH",
+            "RECEIPT_SIZE_MISMATCH",
+            "RIVAL_TABLE_CLAIMS_BLOCK_MISMATCH"
+          ],
+          "exit_code": 1,
+          "killed": true
+        },
+        "mutation": "Zero WASP h2o_sigma",
+        "original_sha": "8f3064707c75502946d544d2f20a90de14976108c3658488ff2d71160d79fe5c",
+        "resealed": {
+          "errors": [
+            "C5_FAIL_H2O_SIGMA",
+            "C5_H2O_SIGMA_LNB_INCONSISTENT",
+            "FINAL_REPORT_CLAIMS_BLOCK_MISMATCH",
+            "RIVAL_TABLE_CLAIMS_BLOCK_MISMATCH"
+          ],
+          "exit_code": 1,
+          "killed": true
+        }
+      },
+      {
+        "altered_sha": "aae0447558d91f067bda876e9f5caff83757d2cd8bffa4c1a77ec6159939d320",
+        "file": "ROUND_3/controls_validation.json",
+        "id": 6,
+        "intact": {
+          "errors": [
+            "C5_CO2_SIGMA_LNB_INCONSISTENT",
+            "C5_FAIL_LN_B_CO2",
+            "RECEIPT_SHA_MISMATCH",
+            "RECEIPT_SIZE_MISMATCH"
+          ],
+          "exit_code": 1,
+          "killed": true
+        },
+        "mutation": "Zero WASP ln_B_co2",
+        "original_sha": "8f3064707c75502946d544d2f20a90de14976108c3658488ff2d71160d79fe5c",
+        "resealed": {
+          "errors": [
+            "C5_CO2_SIGMA_LNB_INCONSISTENT",
+            "C5_FAIL_LN_B_CO2"
+          ],
+          "exit_code": 1,
+          "killed": true
+        }
+      },
+      {
+        "altered_sha": "d3b34b2147e8b7f0d0280869338a5f0c9e87a30b4713566e82053b73b104beba",
+        "file": "ROUND_3/controls_validation.json",
+        "id": 7,
+        "intact": {
+          "errors": [
+            "C5_FAIL_LN_B_H2O",
+            "C5_H2O_SIGMA_LNB_INCONSISTENT",
+            "RECEIPT_SHA_MISMATCH",
+            "RECEIPT_SIZE_MISMATCH"
+          ],
+          "exit_code": 1,
+          "killed": true
+        },
+        "mutation": "Zero WASP ln_B_h2o",
+        "original_sha": "8f3064707c75502946d544d2f20a90de14976108c3658488ff2d71160d79fe5c",
+        "resealed": {
+          "errors": [
+            "C5_FAIL_LN_B_H2O",
+            "C5_H2O_SIGMA_LNB_INCONSISTENT"
+          ],
+          "exit_code": 1,
+          "killed": true
+        }
+      },
+      {
+        "altered_sha": "2d559fa313481acc730b909c38e233a5c4f48caf5cad3f16f4133ce50ff5f987",
+        "file": "ROUND_3/controls_validation.json",
+        "id": 8,
+        "intact": {
+          "errors": [
+            "CTRL_NEG_TRIGGERED",
+            "RECEIPT_SHA_MISMATCH",
+            "RECEIPT_SIZE_MISMATCH"
+          ],
+          "exit_code": 1,
+          "killed": true
+        },
+        "mutation": "Negative control fires",
+        "original_sha": "8f3064707c75502946d544d2f20a90de14976108c3658488ff2d71160d79fe5c",
+        "resealed": {
+          "errors": [
+            "CTRL_NEG_TRIGGERED"
+          ],
+          "exit_code": 1,
+          "killed": true
+        }
+      },
+      {
+        "altered_sha": "32fe0fafe43a7ce2ab1c534faf25ba834e98a8567117e91d933fd8e5aff8d9c3",
+        "file": "ROUND_3/blind_injection_audit.json",
+        "id": 9,
+        "intact": {
+          "errors": [
+            "C4_COUNTS_DIFFER_FROM_SPEC",
+            "FINAL_REPORT_CLAIMS_BLOCK_MISMATCH",
+            "LEDGER_RECOVERY_RATES_MISMATCH",
+            "RECEIPT_SHA_MISMATCH",
+            "RECEIPT_SIZE_MISMATCH",
+            "RIVAL_TABLE_CLAIMS_BLOCK_MISMATCH",
+            "SPEC_INJ_FPR3_SUMMARY_MISMATCH",
+            "SPEC_INJ_FPR5_SUMMARY_MISMATCH"
+          ],
+          "exit_code": 1,
+          "killed": true
+        },
+        "mutation": "False null detection",
+        "original_sha": "e260f0ef9833d39753fe62aa851b2a5d5b1ae010316e22b25a2b72bfab0ce705",
+        "resealed": {
+          "errors": [
+            "C4_COUNTS_DIFFER_FROM_SPEC",
+            "FINAL_REPORT_CLAIMS_BLOCK_MISMATCH",
+            "LEDGER_RECOVERY_RATES_MISMATCH",
+            "RIVAL_TABLE_CLAIMS_BLOCK_MISMATCH",
+            "SPEC_INJ_FPR3_SUMMARY_MISMATCH",
+            "SPEC_INJ_FPR5_SUMMARY_MISMATCH"
+          ],
+          "exit_code": 1,
+          "killed": true
+        }
+      },
+      {
+        "altered_sha": "886e24191cd64ecf372915f5ec5c68e7524430602e4e774abda953c8c0a63775",
+        "file": "ROUND_3/pipelineB_endtoend_lc_injection_audit.json",
+        "id": 10,
+        "intact": {
+          "errors": [
+            "C4_COUNTS_DIFFER_FROM_SPEC",
+            "FINAL_REPORT_CLAIMS_BLOCK_MISMATCH",
+            "LC_INJ_FPR3_SUMMARY_MISMATCH",
+            "LC_INJ_FPR5_SUMMARY_MISMATCH",
+            "LEDGER_RECOVERY_RATES_MISMATCH",
+            "RECEIPT_SHA_MISMATCH",
+            "RECEIPT_SIZE_MISMATCH",
+            "RIVAL_TABLE_CLAIMS_BLOCK_MISMATCH"
+          ],
+          "exit_code": 1,
+          "killed": true
+        },
+        "mutation": "False null detection",
+        "original_sha": "e09f317d787e9ddf4f0905fdcf4be53c0252a15a9ad3843b11b954df85f2e904",
+        "resealed": {
+          "errors": [
+            "C4_COUNTS_DIFFER_FROM_SPEC",
+            "FINAL_REPORT_CLAIMS_BLOCK_MISMATCH",
+            "LC_INJ_FPR3_SUMMARY_MISMATCH",
+            "LC_INJ_FPR5_SUMMARY_MISMATCH",
+            "LEDGER_RECOVERY_RATES_MISMATCH",
+            "RIVAL_TABLE_CLAIMS_BLOCK_MISMATCH"
+          ],
+          "exit_code": 1,
+          "killed": true
+        }
+      },
+      {
+        "altered_sha": "caa46b40aee1b7dac19b4276335b5c0a1e8885f24273171311d60a5c4c3a8d31",
+        "file": "ROUND_3/blind_injection_audit.json",
+        "id": 11,
+        "intact": {
+          "errors": [
+            "RECEIPT_SHA_MISMATCH",
+            "SPEC_INJ_FPR5_SUMMARY_MISMATCH"
+          ],
+          "exit_code": 1,
+          "killed": true
+        },
+        "mutation": "False positive rate 0.2",
+        "original_sha": "e260f0ef9833d39753fe62aa851b2a5d5b1ae010316e22b25a2b72bfab0ce705",
+        "resealed": {
+          "errors": [
+            "SPEC_INJ_FPR5_SUMMARY_MISMATCH"
+          ],
+          "exit_code": 1,
+          "killed": true
+        }
+      },
+      {
+        "altered_sha": "e278ff579f677e8d4e9bf2de5eff22f3ba782fa8e29ce682e7cbd25f89cefa40",
+        "file": "ROUND_3/pipelineB_endtoend_lc_injection_audit.json",
+        "id": 12,
+        "intact": {
+          "errors": [
+            "LC_INJ_FPR5_SUMMARY_MISMATCH",
+            "RECEIPT_SHA_MISMATCH"
+          ],
+          "exit_code": 1,
+          "killed": true
+        },
+        "mutation": "False positive rate 0.2",
+        "original_sha": "e09f317d787e9ddf4f0905fdcf4be53c0252a15a9ad3843b11b954df85f2e904",
+        "resealed": {
+          "errors": [
+            "LC_INJ_FPR5_SUMMARY_MISMATCH"
+          ],
+          "exit_code": 1,
+          "killed": true
+        }
+      },
+      {
+        "altered_sha": "273d490bf857dff6dba22cbf363fdf84cf0c8ec2b003cacb3f500b256af14d8f",
+        "file": "ROUND_4/cleanroom_audit_results.json",
+        "id": 13,
+        "intact": {
+          "errors": [
+            "FINAL_REPORT_CLAIMS_BLOCK_MISMATCH",
+            "R4_MIRI_SHIFT_UNPHYSICAL",
+            "R4_PAYLOAD_SHA_MISMATCH",
+            "RECEIPT_SHA_MISMATCH",
+            "RECEIPT_SIZE_MISMATCH",
+            "RIVAL_TABLE_CLAIMS_BLOCK_MISMATCH"
+          ],
+          "exit_code": 1,
+          "killed": true
+        },
+        "mutation": "MIRI median -600",
+        "original_sha": "d2c80f2326c4d0dd566bcd27ce3747eb151e2c59a7e67d260e41d977823d84b1",
+        "resealed": {
+          "errors": [
+            "FINAL_REPORT_CLAIMS_BLOCK_MISMATCH",
+            "R4_MIRI_SHIFT_UNPHYSICAL",
+            "R4_PAYLOAD_SHA_MISMATCH",
+            "RIVAL_TABLE_CLAIMS_BLOCK_MISMATCH"
+          ],
+          "exit_code": 1,
+          "killed": true
+        }
+      },
+      {
+        "altered_sha": "be15eaf8c695cc0bdd5c7e2547ebd5868f3fd889b5b3f44812dda6680f5c922a",
+        "file": "ROUND_0/parent_custody_manifest.json",
+        "id": 14,
+        "intact": {
+          "errors": [
+            "FROZEN_INPUT_MISMATCH",
+            "PRUNED_SHA_INVALID",
+            "RECEIPT_PRUNED_MISMATCH",
+            "RECEIPT_SHA_MISMATCH",
+            "RECEIPT_SIZE_MISMATCH"
+          ],
+          "exit_code": 1,
+          "killed": true
+        },
+        "mutation": "Zero hash pruned_after_extraction",
+        "original_sha": "45102eaa8d14aefaa33bcac15d64431dc9cacef5e676e765bfd9ad60d4d1bd48",
+        "resealed": {
+          "errors": [
+            "FROZEN_INPUT_MISMATCH",
+            "PRUNED_SHA_INVALID",
+            "RECEIPT_PRUNED_MISMATCH"
+          ],
+          "exit_code": 1,
+          "killed": true
+        }
+      },
+      {
+        "altered_sha": "8c2e8f9c4f804c3df11ac63d8904c957f5edf8b18878ff139e5d8bb5f987e80b",
+        "file": "ROUND_0/parent_custody_manifest.json",
+        "id": 15,
+        "intact": {
+          "errors": [
+            "CUBE_SHA_MISMATCH",
+            "FROZEN_INPUT_MISMATCH",
+            "PRESENT_SHA_INVALID",
+            "RECEIPT_SHA_MISMATCH",
+            "RECEIPT_SIZE_MISMATCH"
+          ],
+          "exit_code": 1,
+          "killed": true
+        },
+        "mutation": "Zero hash present",
+        "original_sha": "45102eaa8d14aefaa33bcac15d64431dc9cacef5e676e765bfd9ad60d4d1bd48",
+        "resealed": {
+          "errors": [
+            "CUBE_SHA_MISMATCH",
+            "FROZEN_INPUT_MISMATCH",
+            "PRESENT_SHA_INVALID"
+          ],
+          "exit_code": 1,
+          "killed": true
+        }
+      },
+      {
+        "altered_sha": "0a7351e8a55c94e668789dc2eea0e8c1fd58659924c47c5212e63696654d3f98",
+        "file": "ROUND_0/parent_wasp39b_soss_custody.json",
+        "id": 16,
+        "intact": {
+          "errors": [
+            "FROZEN_INPUT_MISMATCH",
+            "RECEIPT_SHA_MISMATCH",
+            "RECEIPT_SIZE_MISMATCH",
+            "SOSS_CUBE_SHA_INVALID",
+            "SOSS_CUBE_SHA_MISMATCH"
+          ],
+          "exit_code": 1,
+          "killed": true
+        },
+        "mutation": "Zero SOSS hash",
+        "original_sha": "559bf20afd500a9140bb7c8ab6bf8e0c044b7bf20ed914d06a7a69834c7db704",
+        "resealed": {
+          "errors": [
+            "FROZEN_INPUT_MISMATCH",
+            "SOSS_CUBE_SHA_INVALID",
+            "SOSS_CUBE_SHA_MISMATCH"
+          ],
+          "exit_code": 1,
+          "killed": true
+        }
+      },
+      {
+        "altered_sha": "253ff9e9ba777c99080328fe1f261fa3f55853f10d159fd8c2e3ab5914010319",
+        "file": "data/cubes/jw01366-o001_t001_niriss_clear-gr700xd-substrip256.npz",
+        "id": 17,
+        "intact": {
+          "errors": [
+            "FROZEN_INPUT_MISMATCH",
+            "RECEIPT_SHA_MISMATCH",
+            "SOSS_CUBE_SHA_MISMATCH"
+          ],
+          "exit_code": 1,
+          "killed": true
+        },
+        "mutation": "Flip cube byte",
+        "original_sha": "9a0655eab61722955fcb79839c68b6a30ccc0224330c7211da558e4678787618",
+        "resealed": {
+          "errors": [
+            "FROZEN_INPUT_MISMATCH",
+            "SOSS_CUBE_SHA_MISMATCH"
+          ],
+          "exit_code": 1,
+          "killed": true
+        }
+      },
+      {
+        "altered_sha": "514bbc5abe1582b52bd7ef273382a3920bdaeb196c03bdd288c655b7e514116f",
+        "file": "data/cubes/jw01366-o003_t001_nirspec_f290lp-g395h-s1600a1-sub2048.npz",
+        "id": 18,
+        "intact": {
+          "errors": [
+            "CUBE_SHA_MISMATCH",
+            "FROZEN_INPUT_MISMATCH",
+            "RECEIPT_SHA_MISMATCH"
+          ],
+          "exit_code": 1,
+          "killed": true
+        },
+        "mutation": "Flip cube byte",
+        "original_sha": "4f0081f240cd331c2e821e809aa876503247bdbb7b0b861f0ebe08ac845b84c0",
+        "resealed": {
+          "errors": [
+            "CUBE_SHA_MISMATCH",
+            "FROZEN_INPUT_MISMATCH"
+          ],
+          "exit_code": 1,
+          "killed": true
+        }
+      },
+      {
+        "altered_sha": "f4093eecced1bec62afd468e2f3fda741895967720b4e8722af7d0f37a2ad282",
+        "file": "data/opacities/hitran_reference_sums.json",
+        "id": 19,
+        "intact": {
+          "errors": [
+            "FROZEN_INPUT_MISMATCH",
+            "HITRAN_RATIO_OUT_OF_RANGE",
+            "RECEIPT_SHA_MISMATCH",
+            "RECEIPT_SIZE_MISMATCH"
+          ],
+          "exit_code": 1,
+          "killed": true
+        },
+        "mutation": "CO2 ratio 7",
+        "original_sha": "a60ea721ab1e95a79373a4d1932383152ee01ce1a90b9ab2b089b5e7d10f0c2e",
+        "resealed": {
+          "errors": [
+            "FROZEN_INPUT_MISMATCH",
+            "HITRAN_RATIO_OUT_OF_RANGE"
+          ],
+          "exit_code": 1,
+          "killed": true
+        }
+      },
+      {
+        "altered_sha": "495427c2fcc199d25d806d696d98b10573b190c5ff1f8bc03a12fdd0f0abb337",
+        "file": "ROUND_2/pipelineB_retrieval.json",
+        "id": 20,
+        "intact": {
+          "errors": [
+            "FINAL_REPORT_CLAIMS_BLOCK_MISMATCH",
+            "LEDGER_CLS_ROWS_DIFFER_FROM_PIPELINE_B",
+            "PB_TOI700_MU43_CLS_FAILED",
+            "RECEIPT_SHA_MISMATCH",
+            "RECEIPT_SIZE_MISMATCH",
+            "RIVAL_TABLE_CLAIMS_BLOCK_MISMATCH"
+          ],
+          "exit_code": 1,
+          "killed": true
+        },
+        "mutation": "Change CLs 4p34_v2",
+        "original_sha": "69eb4869a6a8e5d6c01e46ff20afa4100d7d07f2616f259cad7c28aad75a0c83",
+        "resealed": {
+          "errors": [
+            "FINAL_REPORT_CLAIMS_BLOCK_MISMATCH",
+            "LEDGER_CLS_ROWS_DIFFER_FROM_PIPELINE_B",
+            "PB_TOI700_MU43_CLS_FAILED",
+            "RIVAL_TABLE_CLAIMS_BLOCK_MISMATCH"
+          ],
+          "exit_code": 1,
+          "killed": true
+        }
+      },
+      {
+        "altered_sha": "7b20b745e52783e4eb158c6655e3ada0957901e8f69ab92898eac05bc9663a26",
+        "file": "FINAL_REPORT.md",
+        "id": 21,
+        "intact": {
+          "errors": [
+            "FINAL_REPORT_UNSUPPORTED_ECLIPSE_SHIFT",
+            "PROSE_CORRUPTED_ECLIPSE_SHIFT",
+            "RECEIPT_SHA_MISMATCH",
+            "RECEIPT_SIZE_MISMATCH"
+          ],
+          "exit_code": 1,
+          "killed": true
+        },
+        "mutation": "False MIRI shift",
+        "original_sha": "5134c05ce3a5ccc0ae8afacd730af4a07180ad9ab84ae7daca5b65d17a989d59",
+        "resealed": {
+          "errors": [
+            "FINAL_REPORT_UNSUPPORTED_ECLIPSE_SHIFT",
+            "PROSE_CORRUPTED_ECLIPSE_SHIFT"
+          ],
+          "exit_code": 1,
+          "killed": true
+        }
+      },
+      {
+        "altered_sha": "2cfd5b7b5b0529f09fcba630fb91d95585c066e6c82301dcf17395d8cc3f834c",
+        "file": "FINAL_REPORT.md",
+        "id": 22,
+        "intact": {
+          "errors": [
+            "FINAL_REPORT_CLAIMS_BLOCK_MISMATCH",
+            "PROSE_CORRUPTED_WASP_ROW",
+            "PROSE_MISMATCH_WASP_CO2",
+            "RECEIPT_SHA_MISMATCH",
+            "RECEIPT_SIZE_MISMATCH"
+          ],
+          "exit_code": 1,
+          "killed": true
+        },
+        "mutation": "False CO2",
+        "original_sha": "5134c05ce3a5ccc0ae8afacd730af4a07180ad9ab84ae7daca5b65d17a989d59",
+        "resealed": {
+          "errors": [
+            "FINAL_REPORT_CLAIMS_BLOCK_MISMATCH",
+            "PROSE_CORRUPTED_WASP_ROW",
+            "PROSE_MISMATCH_WASP_CO2"
+          ],
+          "exit_code": 1,
+          "killed": true
+        }
+      },
+      {
+        "altered_sha": null,
+        "file": "ROUND_3/pipelineB_endtoend_lc_injection_audit.json",
+        "id": 23,
+        "intact": {
+          "errors": [
+            "C4_COUNTS_DIFFER_FROM_SPEC",
+            "FINAL_REPORT_CLAIMS_BLOCK_MISMATCH",
+            "LEDGER_RECOVERY_RATES_MISMATCH",
+            "MISSING_FILE",
+            "RECEIPT_FILE_MISSING_ON_DISK",
+            "RIVAL_TABLE_CLAIMS_BLOCK_MISMATCH"
+          ],
+          "exit_code": 1,
+          "killed": true
+        },
+        "mutation": "Delete required file",
+        "original_sha": "e09f317d787e9ddf4f0905fdcf4be53c0252a15a9ad3843b11b954df85f2e904",
+        "resealed": {
+          "errors": [
+            "C4_COUNTS_DIFFER_FROM_SPEC",
+            "FINAL_REPORT_CLAIMS_BLOCK_MISMATCH",
+            "LEDGER_RECOVERY_RATES_MISMATCH",
+            "MISSING_FILE",
+            "RECEIPT_MISSING_REQUIRED_FILE",
+            "RIVAL_TABLE_CLAIMS_BLOCK_MISMATCH"
+          ],
+          "exit_code": 1,
+          "killed": true
+        }
+      },
+      {
+        "altered_sha": null,
+        "file": "ROUND_4/cleanroom_audit_results.json",
+        "id": 24,
+        "intact": {
+          "errors": [
+            "CLEANROOM_AUDIT_REPORT_MISSING_R4_PAYLOAD_SHA",
+            "FINAL_REPORT_CLAIMS_BLOCK_MISMATCH",
+            "FINAL_REPORT_MISSING_R4_PAYLOAD_SHA",
+            "FINAL_REPORT_UNSUPPORTED_LNB",
+            "MISSING_FILE",
+            "RECEIPT_FILE_MISSING_ON_DISK",
+            "RIVAL_TABLE_CLAIMS_BLOCK_MISMATCH",
+            "RIVAL_TABLE_UNSUPPORTED_LNB"
+          ],
+          "exit_code": 1,
+          "killed": true
+        },
+        "mutation": "Delete required file",
+        "original_sha": "d2c80f2326c4d0dd566bcd27ce3747eb151e2c59a7e67d260e41d977823d84b1",
+        "resealed": {
+          "errors": [
+            "CLEANROOM_AUDIT_REPORT_MISSING_R4_PAYLOAD_SHA",
+            "FINAL_REPORT_CLAIMS_BLOCK_MISMATCH",
+            "FINAL_REPORT_MISSING_R4_PAYLOAD_SHA",
+            "FINAL_REPORT_UNSUPPORTED_LNB",
+            "MISSING_FILE",
+            "RECEIPT_MISSING_REQUIRED_FILE",
+            "RIVAL_TABLE_CLAIMS_BLOCK_MISMATCH",
+            "RIVAL_TABLE_UNSUPPORTED_LNB"
+          ],
+          "exit_code": 1,
+          "killed": true
+        }
+      },
+      {
+        "altered_sha": null,
+        "file": "ROUND_2/pipelineA_converged_retrieval.json",
+        "id": 25,
+        "intact": {
+          "errors": [
+            "FINAL_REPORT_CLAIMS_BLOCK_MISMATCH",
+            "FINAL_REPORT_UNSUPPORTED_LNB",
+            "MISSING_FILE",
+            "OUTCOME_RULE_MISMATCH",
+            "RECEIPT_FILE_MISSING_ON_DISK",
+            "RIVAL_TABLE_CLAIMS_BLOCK_MISMATCH",
+            "RIVAL_TABLE_UNSUPPORTED_LNB"
+          ],
+          "exit_code": 1,
+          "killed": true
+        },
+        "mutation": "Delete required file",
+        "original_sha": "afed7bf2eeb21514b34ab6beedeed5cc489c12fdf1d96682e813b47cfa57839c",
+        "resealed": {
+          "errors": [
+            "FINAL_REPORT_CLAIMS_BLOCK_MISMATCH",
+            "FINAL_REPORT_UNSUPPORTED_LNB",
+            "MISSING_FILE",
+            "OUTCOME_RULE_MISMATCH",
+            "RECEIPT_MISSING_REQUIRED_FILE",
+            "RIVAL_TABLE_CLAIMS_BLOCK_MISMATCH",
+            "RIVAL_TABLE_UNSUPPORTED_LNB"
+          ],
+          "exit_code": 1,
+          "killed": true
+        }
+      },
+      {
+        "altered_sha": null,
+        "file": "ROUND_2/pipelineB_retrieval.json",
+        "id": 26,
+        "intact": {
+          "errors": [
+            "FINAL_REPORT_CLAIMS_BLOCK_MISMATCH",
+            "FINAL_REPORT_UNSUPPORTED_LNB",
+            "MISSING_FILE",
+            "RECEIPT_FILE_MISSING_ON_DISK",
+            "RIVAL_TABLE_CLAIMS_BLOCK_MISMATCH",
+            "RIVAL_TABLE_UNSUPPORTED_LNB"
+          ],
+          "exit_code": 1,
+          "killed": true
+        },
+        "mutation": "Delete required file",
+        "original_sha": "69eb4869a6a8e5d6c01e46ff20afa4100d7d07f2616f259cad7c28aad75a0c83",
+        "resealed": {
+          "errors": [
+            "FINAL_REPORT_CLAIMS_BLOCK_MISMATCH",
+            "FINAL_REPORT_UNSUPPORTED_LNB",
+            "MISSING_FILE",
+            "RECEIPT_MISSING_REQUIRED_FILE",
+            "RIVAL_TABLE_CLAIMS_BLOCK_MISMATCH",
+            "RIVAL_TABLE_UNSUPPORTED_LNB"
+          ],
+          "exit_code": 1,
+          "killed": true
+        }
+      },
+      {
+        "altered_sha": "99d1c30f908fd1d8bb658bcda10e75f0dc1e3006a0c1d65bda1ad8ec880ad122",
+        "file": "ROUND_4/cleanroom_audit_results.json",
+        "id": 27,
+        "intact": {
+          "errors": [
+            "R4_PAYLOAD_SHA_MISMATCH",
+            "R4_VERDICT_FAILED",
+            "RECEIPT_SHA_MISMATCH",
+            "RECEIPT_SIZE_MISMATCH"
+          ],
+          "exit_code": 1,
+          "killed": true
+        },
+        "mutation": "Fail verdict",
+        "original_sha": "d2c80f2326c4d0dd566bcd27ce3747eb151e2c59a7e67d260e41d977823d84b1",
+        "resealed": {
+          "errors": [
+            "R4_PAYLOAD_SHA_MISMATCH",
+            "R4_VERDICT_FAILED"
+          ],
+          "exit_code": 1,
+          "killed": true
+        }
+      },
+      {
+        "altered_sha": "42b29d606b50763eaffc25ae774ed58af9fee461364a5350ae70625546179cbf",
+        "file": "ROUND_0/target_ephemerides_and_priors.json",
+        "id": 28,
+        "intact": {
+          "errors": [
+            "FROZEN_INPUT_MISMATCH",
+            "PRIORS_MISSING_TARGET",
+            "RECEIPT_SHA_MISMATCH",
+            "RECEIPT_SIZE_MISMATCH"
+          ],
+          "exit_code": 1,
+          "killed": true
+        },
+        "mutation": "Remove planets",
+        "original_sha": "0696f3821a4e21903f3de16b1f51c8e2014095b57f002b0b48f926f69a69698a",
+        "resealed": {
+          "errors": [
+            "FROZEN_INPUT_MISMATCH",
+            "PRIORS_MISSING_TARGET"
+          ],
+          "exit_code": 1,
+          "killed": true
+        }
+      },
+      {
+        "altered_sha": "755bb24b974ad224b5a2652d0d36958349f4b0c141cab0d2e1c464d05732b221",
+        "file": "verifier/verify_lab03.py",
+        "id": 29,
+        "intact": {
+          "errors": [
+            "RECEIPT_SHA_MISMATCH",
+            "RECEIPT_SIZE_MISMATCH",
+            "VERIFIER_SELF_HASH_MISMATCH"
+          ],
+          "exit_code": 1,
+          "killed": true
+        },
+        "mutation": "Verifier identity change",
+        "original_sha": "6660bc3fdc0c9408d76dca04e9f314a7fd021b4235065706f28e2a3656d8e97f",
+        "resealed": {
+          "errors": [],
+          "exit_code": 0,
+          "killed": false
+        }
+      },
+      {
+        "altered_sha": "87d3a7ebcbe8e578712341196df7e66b4ca7b9ae6b9e477da1d784e1312c1d93",
+        "file": "FINAL_REPORT.md",
+        "id": 30,
+        "intact": {
+          "errors": [
+            "PRIVACY_LOCAL_PATH_LEAK",
+            "RECEIPT_SHA_MISMATCH",
+            "RECEIPT_SIZE_MISMATCH"
+          ],
+          "exit_code": 1,
+          "killed": true
+        },
+        "mutation": "Path disclosure",
+        "original_sha": "5134c05ce3a5ccc0ae8afacd730af4a07180ad9ab84ae7daca5b65d17a989d59",
+        "resealed": {
+          "errors": [
+            "PRIVACY_LOCAL_PATH_LEAK"
+          ],
+          "exit_code": 1,
+          "killed": true
+        }
+      },
+      {
+        "altered_sha": "589513f4527ec00b730c2105e05e119d4c6ee96fe5655611368da7890169e8d3",
+        "file": "ROUND_3/blind_injection_audit.json",
+        "id": 31,
+        "intact": {
+          "errors": [
+            "HYGIENE_UNICODE_DASHES",
+            "RECEIPT_SHA_MISMATCH",
+            "RECEIPT_SIZE_MISMATCH"
+          ],
+          "exit_code": 1,
+          "killed": true
+        },
+        "mutation": "Escaped forbidden dash in JSON",
+        "original_sha": "e260f0ef9833d39753fe62aa851b2a5d5b1ae010316e22b25a2b72bfab0ce705",
+        "resealed": {
+          "errors": [
+            "HYGIENE_UNICODE_DASHES"
+          ],
+          "exit_code": 1,
+          "killed": true
+        }
+      },
+      {
+        "altered_sha": "bc6e11f1bf12744b4abcc11a382d1f71a5313200ee988b68307010b6c7c47010",
+        "file": "RIVAL_TABLE.md",
+        "id": 32,
+        "intact": {
+          "errors": [
+            "RECEIPT_SHA_MISMATCH",
+            "RIVAL_TABLE_CLAIMS_BLOCK_MISMATCH",
+            "RIVAL_TABLE_UNSUPPORTED_COUNT"
+          ],
+          "exit_code": 1,
+          "killed": true
+        },
+        "mutation": "Alter recovery",
+        "original_sha": "ec036b8be228833a6fb4dc1db640469aab521bbd1b1a63a7da553bf0b0f3105a",
+        "resealed": {
+          "errors": [
+            "RIVAL_TABLE_CLAIMS_BLOCK_MISMATCH",
+            "RIVAL_TABLE_UNSUPPORTED_COUNT"
+          ],
+          "exit_code": 1,
+          "killed": true
+        }
+      },
+      {
+        "altered_sha": "22acce7e5b0602a4fb44c671371517e5ad1d5f526defc254e004fa0c5a5b7195",
+        "file": "ROUND_2/pipelineA_converged_retrieval.json",
+        "id": 33,
+        "intact": {
+          "errors": [
+            "PA_PASS1_H2S_DISCLOSURE_MISMATCH",
+            "RECEIPT_SHA_MISMATCH",
+            "RECEIPT_SIZE_MISMATCH"
+          ],
+          "exit_code": 1,
+          "killed": true
+        },
+        "mutation": "Suppress historical H2S",
+        "original_sha": "afed7bf2eeb21514b34ab6beedeed5cc489c12fdf1d96682e813b47cfa57839c",
+        "resealed": {
+          "errors": [
+            "PA_PASS1_H2S_DISCLOSURE_MISMATCH"
+          ],
+          "exit_code": 1,
+          "killed": true
+        }
+      },
+      {
+        "altered_sha": "678cc630460c1aaf5f92a823914d42c8208198b9dacc3bddba45d7d862558034",
+        "file": "data/opacities/opacities_hitran_verified_v3_ch4fixed.npz",
+        "id": 34,
+        "intact": {
+          "errors": [
+            "DIRECT_NPZ_CH4_GAP_V3_UNRESOLVED",
+            "FROZEN_INPUT_MISMATCH",
+            "RECEIPT_SHA_MISMATCH",
+            "RECEIPT_SIZE_MISMATCH"
+          ],
+          "exit_code": 1,
+          "killed": true
+        },
+        "mutation": "Restore methane gap",
+        "original_sha": "9b8a0f500827c93180eba0f502480c175496045316acab2099eb671bd0f7d83f",
+        "resealed": {
+          "errors": [
+            "DIRECT_NPZ_CH4_GAP_V3_UNRESOLVED",
+            "FROZEN_INPUT_MISMATCH"
+          ],
+          "exit_code": 1,
+          "killed": true
+        }
+      },
+      {
+        "altered_sha": "c050315a75ff1cd8c0cbf4183d0ea29d22e05d20b41f1d46c5635f3355c72790",
+        "file": "ROUND_2/pipelineB_retrieval.json",
+        "id": 35,
+        "intact": {
+          "errors": [
+            "FINAL_REPORT_CLAIMS_BLOCK_MISMATCH",
+            "LEDGER_CLS_ROWS_DIFFER_FROM_PIPELINE_B",
+            "PB_TOI700_MU43_V3_CLS_UNEXPECTED",
+            "RECEIPT_SHA_MISMATCH",
+            "RECEIPT_SIZE_MISMATCH",
+            "RIVAL_TABLE_CLAIMS_BLOCK_MISMATCH"
+          ],
+          "exit_code": 1,
+          "killed": true
+        },
+        "mutation": "Change CLs 4p34_v3_ch4fixed",
+        "original_sha": "69eb4869a6a8e5d6c01e46ff20afa4100d7d07f2616f259cad7c28aad75a0c83",
+        "resealed": {
+          "errors": [
+            "FINAL_REPORT_CLAIMS_BLOCK_MISMATCH",
+            "LEDGER_CLS_ROWS_DIFFER_FROM_PIPELINE_B",
+            "PB_TOI700_MU43_V3_CLS_UNEXPECTED",
+            "RIVAL_TABLE_CLAIMS_BLOCK_MISMATCH"
+          ],
+          "exit_code": 1,
+          "killed": true
+        }
+      },
+      {
+        "altered_sha": "ee6e4643f276408c5f197750a82d46d276d9f83b4e78dade5b66d30d09286b02",
+        "file": "ROUND_2/pipelineB_retrieval.json",
+        "id": 36,
+        "intact": {
+          "errors": [
+            "FINAL_REPORT_CLAIMS_BLOCK_MISMATCH",
+            "LEDGER_CLS_ROWS_DIFFER_FROM_PIPELINE_B",
+            "PB_TOI700_MU324_V3_CLS_FAILED",
+            "RECEIPT_SHA_MISMATCH",
+            "RECEIPT_SIZE_MISMATCH",
+            "RIVAL_TABLE_CLAIMS_BLOCK_MISMATCH"
+          ],
+          "exit_code": 1,
+          "killed": true
+        },
+        "mutation": "Change CLs 3p24_v3_ch4fixed",
+        "original_sha": "69eb4869a6a8e5d6c01e46ff20afa4100d7d07f2616f259cad7c28aad75a0c83",
+        "resealed": {
+          "errors": [
+            "FINAL_REPORT_CLAIMS_BLOCK_MISMATCH",
+            "LEDGER_CLS_ROWS_DIFFER_FROM_PIPELINE_B",
+            "PB_TOI700_MU324_V3_CLS_FAILED",
+            "RIVAL_TABLE_CLAIMS_BLOCK_MISMATCH"
+          ],
+          "exit_code": 1,
+          "killed": true
+        }
+      },
+      {
+        "altered_sha": "5311ed555ee39dcf6319a116319a4fcbc7a32372be9a6037be72d577523daf76",
+        "file": "ROUND_3/exclusions_vs_sensitivity_ledger.json",
+        "id": 37,
+        "intact": {
+          "errors": [
+            "LEDGER_CLS_ROWS_DIFFER_FROM_PIPELINE_B",
+            "RECEIPT_SHA_MISMATCH",
+            "RECEIPT_SIZE_MISMATCH"
+          ],
+          "exit_code": 1,
+          "killed": true
+        },
+        "mutation": "Change CLs 4p34_v3_ch4fixed",
+        "original_sha": "a46244a7a8a594620d676a424dad020b1cf0ddbe98fe96a41be64ca587b80af4",
+        "resealed": {
+          "errors": [
+            "LEDGER_CLS_ROWS_DIFFER_FROM_PIPELINE_B"
+          ],
+          "exit_code": 1,
+          "killed": true
+        }
+      },
+      {
+        "altered_sha": "56553e1821b93127fb7b534ddad60665202f763991358b101732b1ce4127b061",
+        "file": "ROUND_4/cleanroom_audit_results.json",
+        "id": 38,
+        "intact": {
+          "errors": [
+            "R4_PAYLOAD_SHA_MISMATCH",
+            "R4_VISIT_DEPTH_OFF_REFERENCE",
+            "RECEIPT_SHA_MISMATCH",
+            "RECEIPT_SIZE_MISMATCH"
+          ],
+          "exit_code": 1,
+          "killed": true
+        },
+        "mutation": "Mutate R4 depth",
+        "original_sha": "d2c80f2326c4d0dd566bcd27ce3747eb151e2c59a7e67d260e41d977823d84b1",
+        "resealed": {
+          "errors": [
+            "R4_PAYLOAD_SHA_MISMATCH",
+            "R4_VISIT_DEPTH_OFF_REFERENCE"
+          ],
+          "exit_code": 1,
+          "killed": true
+        }
+      },
+      {
+        "altered_sha": "c1e02e9ac47abe40129165665f3874818d2ef5733a068590fe6adf7bbf4913ae",
+        "file": "ROUND_4/cleanroom_audit_results.json",
+        "id": 39,
+        "intact": {
+          "errors": [
+            "FINAL_REPORT_CLAIMS_BLOCK_MISMATCH",
+            "FINAL_REPORT_UNSUPPORTED_LNB",
+            "R4_LEAD_NULL_CONTRADICTION",
+            "R4_PAYLOAD_SHA_MISMATCH",
+            "RECEIPT_SHA_MISMATCH",
+            "RECEIPT_SIZE_MISMATCH",
+            "RIVAL_TABLE_CLAIMS_BLOCK_MISMATCH",
+            "RIVAL_TABLE_UNSUPPORTED_LNB"
+          ],
+          "exit_code": 1,
+          "killed": true
+        },
+        "mutation": "Change R4 lead",
+        "original_sha": "d2c80f2326c4d0dd566bcd27ce3747eb151e2c59a7e67d260e41d977823d84b1",
+        "resealed": {
+          "errors": [
+            "FINAL_REPORT_CLAIMS_BLOCK_MISMATCH",
+            "FINAL_REPORT_UNSUPPORTED_LNB",
+            "R4_LEAD_NULL_CONTRADICTION",
+            "R4_PAYLOAD_SHA_MISMATCH",
+            "RIVAL_TABLE_CLAIMS_BLOCK_MISMATCH",
+            "RIVAL_TABLE_UNSUPPORTED_LNB"
+          ],
+          "exit_code": 1,
+          "killed": true
+        }
+      },
+      {
+        "altered_sha": "76d14062efa2e2389dc1e1edfd0b2210dedf37a3188116d912d050645aa8914b",
+        "file": "ROUND_4/cleanroom_audit_results.json",
+        "id": 40,
+        "intact": {
+          "errors": [
+            "R4_MUTATION_KILL_RATE_LOW",
+            "R4_PAYLOAD_SHA_MISMATCH",
+            "RECEIPT_SHA_MISMATCH",
+            "RECEIPT_SIZE_MISMATCH"
+          ],
+          "exit_code": 1,
+          "killed": true
+        },
+        "mutation": "Falsify R4 kill count",
+        "original_sha": "d2c80f2326c4d0dd566bcd27ce3747eb151e2c59a7e67d260e41d977823d84b1",
+        "resealed": {
+          "errors": [
+            "R4_MUTATION_KILL_RATE_LOW",
+            "R4_PAYLOAD_SHA_MISMATCH"
+          ],
+          "exit_code": 1,
+          "killed": true
+        }
+      },
+      {
+        "altered_sha": "5510df19090f4a28fdef0d4e63c7062a28ab8ae379d86eaadea22fd6bcbae669",
+        "file": "FINAL_REPORT.md",
+        "id": 41,
+        "intact": {
+          "errors": [
+            "FINAL_REPORT_SCORE_MISMATCH",
+            "RECEIPT_SHA_MISMATCH"
+          ],
+          "exit_code": 1,
+          "killed": true
+        },
+        "mutation": "Wrong score",
+        "original_sha": "5134c05ce3a5ccc0ae8afacd730af4a07180ad9ab84ae7daca5b65d17a989d59",
+        "resealed": {
+          "errors": [
+            "FINAL_REPORT_SCORE_MISMATCH"
+          ],
+          "exit_code": 1,
+          "killed": true
+        }
+      },
+      {
+        "altered_sha": "284909f057ec40345737f13cb62c294e7a389e0ef0ef9a1107cf07387a00030e",
+        "file": "RIVAL_TABLE.md",
+        "id": 42,
+        "intact": {
+          "errors": [
+            "RECEIPT_SHA_MISMATCH",
+            "RECEIPT_SIZE_MISMATCH",
+            "RIVAL_TABLE_MISSING_CITATION"
+          ],
+          "exit_code": 1,
+          "killed": true
+        },
+        "mutation": "Missing prior work",
+        "original_sha": "ec036b8be228833a6fb4dc1db640469aab521bbd1b1a63a7da553bf0b0f3105a",
+        "resealed": {
+          "errors": [
+            "RIVAL_TABLE_MISSING_CITATION"
+          ],
+          "exit_code": 1,
+          "killed": true
+        }
+      },
+      {
+        "altered_sha": "7ff6a6b05740cf0e432aaad431381f83838ad1d264f2fd75edafc1399963fdad",
+        "file": "FINAL_REPORT.md",
+        "id": 43,
+        "intact": {
+          "errors": [
+            "FINAL_REPORT_FORBIDDEN_PHRASE",
+            "RECEIPT_SHA_MISMATCH",
+            "RECEIPT_SIZE_MISMATCH"
+          ],
+          "exit_code": 1,
+          "killed": true
+        },
+        "mutation": "Bad novelty",
+        "original_sha": "5134c05ce3a5ccc0ae8afacd730af4a07180ad9ab84ae7daca5b65d17a989d59",
+        "resealed": {
+          "errors": [
+            "FINAL_REPORT_FORBIDDEN_PHRASE"
+          ],
+          "exit_code": 1,
+          "killed": true
+        }
+      },
+      {
+        "altered_sha": null,
+        "file": "figures/fig1_wasp39b_positive_control.png",
+        "id": 44,
+        "intact": {
+          "errors": [
+            "MISSING_FIGURE",
+            "RECEIPT_FILE_MISSING_ON_DISK"
+          ],
+          "exit_code": 1,
+          "killed": true
+        },
+        "mutation": "Remove figure",
+        "original_sha": "9540f17f51be18cb915efd72aac6c4df26827c036ef960975c6cd64b9ad1821b",
+        "resealed": {
+          "errors": [
+            "MISSING_FIGURE",
+            "RECEIPT_MISSING_REQUIRED_FILE"
+          ],
+          "exit_code": 1,
+          "killed": true
+        }
+      },
+      {
+        "altered_sha": null,
+        "file": "ROUND_1/hitran_ch4_audit.json",
+        "id": 45,
+        "intact": {
+          "errors": [
+            "MISSING_FILE",
+            "RECEIPT_FILE_MISSING_ON_DISK"
+          ],
+          "exit_code": 1,
+          "killed": true
+        },
+        "mutation": "Remove opacity audit",
+        "original_sha": "b11537b3afc95451388d8a9aa14caf05f1fae9962dd246d1c2d56c319947a7e0",
+        "resealed": {
+          "errors": [
+            "MISSING_FILE",
+            "RECEIPT_MISSING_REQUIRED_FILE"
+          ],
+          "exit_code": 1,
+          "killed": true
+        }
+      },
+      {
+        "altered_sha": "e4de1d5b32e77d5e0c0ec1aad5aabb7345d7c4e654a70c40f57694f9186f14cf",
+        "file": "ROUND_1/hitran_ch4_audit.json",
+        "id": 46,
+        "intact": {
+          "errors": [
+            "CH4_GAP_V3_UNRESOLVED",
+            "RECEIPT_SHA_MISMATCH",
+            "RECEIPT_SIZE_MISMATCH"
+          ],
+          "exit_code": 1,
+          "killed": true
+        },
+        "mutation": "Wrong CH4 row count",
+        "original_sha": "b11537b3afc95451388d8a9aa14caf05f1fae9962dd246d1c2d56c319947a7e0",
+        "resealed": {
+          "errors": [
+            "CH4_GAP_V3_UNRESOLVED"
+          ],
+          "exit_code": 1,
+          "killed": true
+        }
+      },
+      {
+        "altered_sha": "2f6489b697bdc0e430568def8ada643e41616e67a793c9b7fdf20b0f291c5bb0",
+        "file": "ROUND_2/pipelineB_retrieval.json",
+        "id": 47,
+        "intact": {
+          "errors": [
+            "PB_LEAD_LNB_ARITH_MISMATCH",
+            "RECEIPT_SHA_MISMATCH",
+            "RECEIPT_SIZE_MISMATCH"
+          ],
+          "exit_code": 1,
+          "killed": true
+        },
+        "mutation": "Change pipeline B lead",
+        "original_sha": "69eb4869a6a8e5d6c01e46ff20afa4100d7d07f2616f259cad7c28aad75a0c83",
+        "resealed": {
+          "errors": [
+            "PB_LEAD_LNB_ARITH_MISMATCH"
+          ],
+          "exit_code": 1,
+          "killed": true
+        }
+      }
+    ],
+    "command": "python3 -I -B -O verifier/verify_lab03.py",
+    "kill_rate": 1.0,
+    "n_killed": 47,
+    "n_mutations": 47,
+    "resealed_kill_rate": 0.9787234042553191,
+    "resealed_n_killed": 46,
+    "restored_exit": 0,
+    "temporary_baseline_exit": 0,
+    "temporary_receipt_sha256": "7092e9ac04853f7a386fb6d6141e053aa0dfce07c8c1b3e187d9b138117a6307",
+    "verifier_sha256": "6660bc3fdc0c9408d76dca04e9f314a7fd021b4235065706f28e2a3656d8e97f"
+  },
+  "leads": {
+    "L 98-59 d": {
+      "family_lnB": {
+        "CH4": -1.3352076232955596,
+        "CH4+CO2+H2O": -1.576766701665747,
+        "CO": -1.3658385699834525,
+        "CO2": -1.1983981345987331,
+        "DMDS": -2.0086515638433866,
+        "DMS": -1.5902973707654837,
+        "H2O": -0.7204327696720156,
+        "H2S": -0.9952584056469505,
+        "H2S+SO2": -1.2367193552678373,
+        "NH3": -1.166536491345255,
+        "O3": -1.6413965651485114,
+        "SO2": -1.0769851802332369
+      },
+      "gp_vs_white_lnB": 118.95209840228586,
+      "joint_lnB": -1.2738879693043546,
+      "max_family_lnB": -0.7204327696720156,
+      "v1_v2_centered_r": 0.31301239865646246,
+      "within_detector_r": 0.3158037089010857
+    },
+    "TOI-1468 c": {
+      "family_lnB": {
+        "CH4": -0.22864011016895347,
+        "CH4+CO2+H2O": 0.029844235747532366,
+        "CO": 0.32090596733189614,
+        "CO2": -0.23482408109180142,
+        "DMDS": -0.3491181352013655,
+        "DMS": -0.780997484884324,
+        "H2O": 0.3267187290380207,
+        "H2S": -0.0689044999513726,
+        "H2S+SO2": -1.3296476103080295,
+        "NH3": -0.46191461166642966,
+        "O3": 0.1312754026150742,
+        "SO2": -1.3513384291802595
+      },
+      "gp_vs_white_lnB": 15.58881360906878,
+      "joint_lnB": -0.20539544989935443,
+      "max_family_lnB": 0.3267187290380207
+    },
+    "TOI-700 d": {
+      "CLs": {
+        "3.24/CH4+H2O+CO2/100000Pa": {
+          "CLs": 0.004973652851922087,
+          "expected_sigma": 2.406652986622106,
+          "observed_sigma": -0.5844248523102961
+        },
+        "3.24/CH4+H2O+CO2/10000Pa": {
+          "CLs": 0.020114194825961627,
+          "expected_sigma": 2.0461200758217166,
+          "observed_sigma": -0.42394651905571373
+        },
+        "3.24/CH4/100000Pa": {
+          "CLs": 5.285823780395195e-05,
+          "expected_sigma": 3.079278118912074,
+          "observed_sigma": -1.3536944680589602
+        },
+        "3.24/CH4/10000Pa": {
+          "CLs": 0.0007272643429993241,
+          "expected_sigma": 2.7521552312801516,
+          "observed_sigma": -0.8881253589946565
+        },
+        "3.24/trace_CH4/100000Pa": {
+          "CLs": 0.0089679727526456,
+          "expected_sigma": 2.301145708792594,
+          "observed_sigma": -0.4574176984947792
+        },
+        "3.24/trace_CH4/10000Pa": {
+          "CLs": 0.07351426525364457,
+          "expected_sigma": 1.6247481591066864,
+          "observed_sigma": -0.27341679862047497
+        },
+        "4.34/CH4+H2O+CO2/100000Pa": {
+          "CLs": 0.03346708368936624,
+          "expected_sigma": 1.768809616752436,
+          "observed_sigma": -0.5809976433821514
+        },
+        "4.34/CH4+H2O+CO2/10000Pa": {
+          "CLs": 0.08375169083102124,
+          "expected_sigma": 1.4921548973465373,
+          "observed_sigma": -0.4107011650551787
+        },
+        "4.34/CH4/100000Pa": {
+          "CLs": 0.0009867380017876172,
+          "expected_sigma": 2.329596589796629,
+          "observed_sigma": -1.4873739564903457
+        },
+        "4.34/CH4/10000Pa": {
+          "CLs": 0.005656096905950378,
+          "expected_sigma": 2.1094160700948006,
+          "observed_sigma": -1.0233819092251137
+        },
+        "4.34/trace_CH4/100000Pa": {
+          "CLs": 0.05113725195826243,
+          "expected_sigma": 1.6807391975292332,
+          "observed_sigma": -0.4441941607062321
+        },
+        "4.34/trace_CH4/10000Pa": {
+          "CLs": 0.19142583257765217,
+          "expected_sigma": 1.1706303724976679,
+          "observed_sigma": -0.2627327829949926
+        }
+      },
+      "family_lnB": {
+        "CH4": -0.12906602645506382,
+        "CH4+CO2+H2O": -0.08419463119008697,
+        "CO": 0.026064238507217397,
+        "CO2": 0.08455123460129244,
+        "DMDS": 0.029289885696016427,
+        "DMS": -0.143118619867721,
+        "H2O": 0.01730947282459283,
+        "H2S": 0.1403951144151847,
+        "H2S+SO2": 0.16602700181368846,
+        "NH3": -0.18706431613679797,
+        "O3": 0.10815549572976124,
+        "SO2": 0.03945408748143109
+      },
+      "gp_vs_white_lnB": 25.58321156817169,
+      "joint_lnB": 0.011749509547091641,
+      "max_family_lnB": 0.16602700181368846,
+      "null_map_gp": [
+        45,
+        0.07
+      ],
+      "v2_vs_v3_ch4": {
+        "v2": {
+          "CLs": {
+            "3.24/CH4+H2O+CO2/100000Pa": {
+              "CLs": 0.003416498093726063,
+              "expected_sigma": 2.605339976713159,
+              "observed_sigma": -0.45361893977213863
+            },
+            "3.24/CH4+H2O+CO2/10000Pa": {
+              "CLs": 0.01929062213209695,
+              "expected_sigma": 2.1096465313171957,
+              "observed_sigma": -0.34574296892049455
+            },
+            "3.24/CH4/100000Pa": {
+              "CLs": 4.159440956375285e-05,
+              "expected_sigma": 3.720746723192531,
+              "observed_sigma": -0.48400149990853036
+            },
+            "3.24/CH4/10000Pa": {
+              "CLs": 0.0008918579386312946,
+              "expected_sigma": 3.046685104932642,
+              "observed_sigma": -0.3696597094297028
+            },
+            "3.24/trace_CH4/100000Pa": {
+              "CLs": 0.011520646936079602,
+              "expected_sigma": 2.4078799432370173,
+              "observed_sigma": -0.1687533766105574
+            },
+            "3.24/trace_CH4/10000Pa": {
+              "CLs": 0.08124113997178525,
+              "expected_sigma": 1.644724717014867,
+              "observed_sigma": -0.16221013692012604
+            },
+            "4.34/CH4+H2O+CO2/100000Pa": {
+              "CLs": 0.0280686500899557,
+              "expected_sigma": 1.908198039806209,
+              "observed_sigma": -0.4514815288332498
+            },
+            "4.34/CH4+H2O+CO2/10000Pa": {
+              "CLs": 0.08305496954306746,
+              "expected_sigma": 1.5357669364808766,
+              "observed_sigma": -0.3365027519977012
+            },
+            "4.34/CH4/100000Pa": {
+              "CLs": 0.0010709014541221609,
+              "expected_sigma": 2.89216762961895,
+              "observed_sigma": -0.5191752913875328
+            },
+            "4.34/CH4/10000Pa": {
+              "CLs": 0.007518757009782916,
+              "expected_sigma": 2.391606873488896,
+              "observed_sigma": -0.40598655211380885
+            },
+            "4.34/trace_CH4/100000Pa": {
+              "CLs": 0.06334026317079525,
+              "expected_sigma": 1.7530132462063828,
+              "observed_sigma": -0.16591354857248333
+            },
+            "4.34/trace_CH4/10000Pa": {
+              "CLs": 0.20431011386951453,
+              "expected_sigma": 1.1840562239409573,
+              "observed_sigma": -0.1636607227639337
+            }
+          },
+          "family_lnB": {
+            "CH4": -0.12070694560122774,
+            "CH4+CO2+H2O": -0.0832775228831224,
+            "CO": 0.026064238507217397,
+            "CO2": 0.08455123460129244,
+            "DMDS": 0.029289885696016427,
+            "DMS": -0.143118619867721,
+            "H2O": 0.01730947282459283,
+            "H2S": 0.1403951144151847,
+            "H2S+SO2": 0.16602700181368846,
+            "NH3": -0.18706431613679797,
+            "O3": 0.10815549572976124,
+            "SO2": 0.03945408748143109
+          },
+          "gp_vs_white_lnB": 25.58321156817169,
+          "joint_lnB": 0.012426374850302846,
+          "max_family_lnB": 0.16602700181368846,
+          "null_map_gp": [
+            45,
+            0.07
+          ]
+        },
+        "v3_ch4fixed": {
+          "CLs": {
+            "3.24/CH4+H2O+CO2/100000Pa": {
+              "CLs": 0.004973652851922087,
+              "expected_sigma": 2.406652986622106,
+              "observed_sigma": -0.5844248523102961
+            },
+            "3.24/CH4+H2O+CO2/10000Pa": {
+              "CLs": 0.020114194825961627,
+              "expected_sigma": 2.0461200758217166,
+              "observed_sigma": -0.42394651905571373
+            },
+            "3.24/CH4/100000Pa": {
+              "CLs": 5.285823780395195e-05,
+              "expected_sigma": 3.079278118912074,
+              "observed_sigma": -1.3536944680589602
+            },
+            "3.24/CH4/10000Pa": {
+              "CLs": 0.0007272643429993241,
+              "expected_sigma": 2.7521552312801516,
+              "observed_sigma": -0.8881253589946565
+            },
+            "3.24/trace_CH4/100000Pa": {
+              "CLs": 0.0089679727526456,
+              "expected_sigma": 2.301145708792594,
+              "observed_sigma": -0.4574176984947792
+            },
+            "3.24/trace_CH4/10000Pa": {
+              "CLs": 0.07351426525364457,
+              "expected_sigma": 1.6247481591066864,
+              "observed_sigma": -0.27341679862047497
+            },
+            "4.34/CH4+H2O+CO2/100000Pa": {
+              "CLs": 0.03346708368936624,
+              "expected_sigma": 1.768809616752436,
+              "observed_sigma": -0.5809976433821514
+            },
+            "4.34/CH4+H2O+CO2/10000Pa": {
+              "CLs": 0.08375169083102124,
+              "expected_sigma": 1.4921548973465373,
+              "observed_sigma": -0.4107011650551787
+            },
+            "4.34/CH4/100000Pa": {
+              "CLs": 0.0009867380017876172,
+              "expected_sigma": 2.329596589796629,
+              "observed_sigma": -1.4873739564903457
+            },
+            "4.34/CH4/10000Pa": {
+              "CLs": 0.005656096905950378,
+              "expected_sigma": 2.1094160700948006,
+              "observed_sigma": -1.0233819092251137
+            },
+            "4.34/trace_CH4/100000Pa": {
+              "CLs": 0.05113725195826243,
+              "expected_sigma": 1.6807391975292332,
+              "observed_sigma": -0.4441941607062321
+            },
+            "4.34/trace_CH4/10000Pa": {
+              "CLs": 0.19142583257765217,
+              "expected_sigma": 1.1706303724976679,
+              "observed_sigma": -0.2627327829949926
+            }
+          },
+          "family_lnB": {
+            "CH4": -0.12906602645506382,
+            "CH4+CO2+H2O": -0.08419463119008697,
+            "CO": 0.026064238507217397,
+            "CO2": 0.08455123460129244,
+            "DMDS": 0.029289885696016427,
+            "DMS": -0.143118619867721,
+            "H2O": 0.01730947282459283,
+            "H2S": 0.1403951144151847,
+            "H2S+SO2": 0.16602700181368846,
+            "NH3": -0.18706431613679797,
+            "O3": 0.10815549572976124,
+            "SO2": 0.03945408748143109
+          },
+          "gp_vs_white_lnB": 25.58321156817169,
+          "joint_lnB": 0.011749509547091641,
+          "max_family_lnB": 0.16602700181368846,
+          "null_map_gp": [
+            45,
+            0.07
+          ]
+        }
+      }
+    }
+  },
+  "miri_eclipse_deblending": {
+    "b_mid_min": -71.49592816829681,
+    "fitted_overlap_min": 24.799466479463753,
+    "max_abs_shift_ppm": 644.919203445028,
+    "overlap_min": 17.004071831703193,
+    "per_bin_shift_ppm": [
+      84.96960978086008,
+      -35.15632959591903,
+      56.92928742048571,
+      -19.176174626421925,
+      87.290768028829,
+      85.42062566921686,
+      59.2870610072564,
+      215.0945171694525,
+      202.39491488665635,
+      213.63796480671954,
+      245.81827506435366,
+      158.5956388927102,
+      102.83723009641699,
+      14.290192893879066,
+      164.65616709364167,
+      -138.70864941938135,
+      10.513138564336714,
+      -45.071116568396974,
+      -30.517130749903117,
+      8.090197090521542,
+      15.975631156531108,
+      210.96397092575125,
+      -185.3492649831678,
+      -0.2322357306397862,
+      -337.26791296373403,
+      -644.919203445028,
+      -351.93089503625697
+    ],
+    "real_median_shift_ppm": 15.975631156531108,
+    "real_weighted_mean_shift_ppm": 79.53017726434484
+  },
+  "opacity_audit": {
+    "Exo_Transmit": {
+      "bands": {
+        "CO2_2p7um_3550_3750_10bar": {
+          "integral": 7.0415750630095505e-19,
+          "ratio": 0.25319385853057336,
+          "relative_archive_error": -1.1102230246251565e-16
+        },
+        "CO2_2p7um_3550_3750_1bar": {
+          "integral": 7.99989990844478e-19,
+          "ratio": 0.2876523373751852,
+          "relative_archive_error": 2.220446049250313e-16
+        },
+        "CO2_4p3um_2250_2400_10bar": {
+          "integral": 2.96637567285914e-17,
+          "ratio": 0.2932240569172826,
+          "relative_archive_error": -2.220446049250313e-16
+        },
+        "CO2_4p3um_2250_2400_1bar": {
+          "integral": 2.614564145012628e-17,
+          "ratio": 0.25844774574089285,
+          "relative_archive_error": 2.220446049250313e-16
+        },
+        "O3_4p8um_2050_2140_10bar": {
+          "integral": 1.4012084061259636e-17,
+          "ratio": 10.108528277207323,
+          "relative_archive_error": -2.220446049250313e-16
+        },
+        "O3_4p8um_2050_2140_1bar": {
+          "integral": 1.3417185358864498e-17,
+          "ratio": 9.679359402046108,
+          "relative_archive_error": 2.220446049250313e-16
+        },
+        "O3_9p6um_980_1080_10bar": {
+          "integral": 1.5238859630146302e-16,
+          "ratio": 10.18083879812732,
+          "relative_archive_error": -1.1102230246251565e-16
+        },
+        "O3_9p6um_980_1080_1bar": {
+          "integral": 1.5091853867818833e-16,
+          "ratio": 10.082626595575691,
+          "relative_archive_error": 0.0
+        }
+      },
+      "gap_um": [
+        1.59197699,
+        2.07188514
+      ],
+      "partial_cells": 712,
+      "partial_rows": 169,
+      "severe_partial": [
+        [
+          2.07395399,
+          119
+        ],
+        [
+          2.07602491,
+          115
+        ]
+      ],
+      "sha256": "3959cf4ae4992bf1317d47b821e80a12bebaf94c98649ccbe0c4a92906e543ed",
+      "zero_rows": 265
+    },
+    "v2": {
+      "bands": {
+        "CO2_2p7um_3550_3750_10bar": {
+          "integral": 2.670259652619802e-18,
+          "ratio": 0.9601450508948428,
+          "relative_archive_error": 2.220446049250313e-16
+        },
+        "CO2_2p7um_3550_3750_1bar": {
+          "integral": 1.5043424382331443e-18,
+          "ratio": 0.5409162908571609,
+          "relative_archive_error": -1.1102230246251565e-16
+        },
+        "CO2_4p3um_2250_2400_10bar": {
+          "integral": 9.75786644899075e-17,
+          "ratio": 0.9645579328367062,
+          "relative_archive_error": 0.0
+        },
+        "CO2_4p3um_2250_2400_1bar": {
+          "integral": 5.634314141221081e-17,
+          "ratio": 0.556947815326057,
+          "relative_archive_error": 2.220446049250313e-16
+        },
+        "O3_4p8um_2050_2140_10bar": {
+          "integral": 1.3873350594686495e-18,
+          "ratio": 1.0008443866942693,
+          "relative_archive_error": 2.220446049250313e-16
+        },
+        "O3_4p8um_2050_2140_1bar": {
+          "integral": 1.328434193285634e-18,
+          "ratio": 0.9583524155670641,
+          "relative_archive_error": 0.0
+        },
+        "O3_9p6um_980_1080_10bar": {
+          "integral": 1.5087979849650743e-17,
+          "ratio": 1.0080038425894522,
+          "relative_archive_error": 0.0
+        },
+        "O3_9p6um_980_1080_1bar": {
+          "integral": 1.494242961973643e-17,
+          "ratio": 0.9982798641307454,
+          "relative_archive_error": -2.220446049250313e-16
+        }
+      },
+      "gap_um": [
+        1.59197699,
+        2.07188514
+      ],
+      "partial_cells": 712,
+      "partial_rows": 169,
+      "severe_partial": [
+        [
+          2.07395399,
+          119
+        ],
+        [
+          2.07602491,
+          115
+        ]
+      ],
+      "sha256": "678cc630460c1aaf5f92a823914d42c8208198b9dacc3bddba45d7d862558034",
+      "zero_rows": 265
+    },
+    "v3_ch4fixed": {
+      "bands": {
+        "CO2_2p7um_3550_3750_10bar": {
+          "integral": 2.670259652619802e-18,
+          "ratio": 0.9601450508948428,
+          "relative_archive_error": 2.220446049250313e-16
+        },
+        "CO2_2p7um_3550_3750_1bar": {
+          "integral": 1.5043424382331443e-18,
+          "ratio": 0.5409162908571609,
+          "relative_archive_error": -1.1102230246251565e-16
+        },
+        "CO2_4p3um_2250_2400_10bar": {
+          "integral": 9.75786644899075e-17,
+          "ratio": 0.9645579328367062,
+          "relative_archive_error": 0.0
+        },
+        "CO2_4p3um_2250_2400_1bar": {
+          "integral": 5.634314141221081e-17,
+          "ratio": 0.556947815326057,
+          "relative_archive_error": 2.220446049250313e-16
+        },
+        "O3_4p8um_2050_2140_10bar": {
+          "integral": 1.3873350594686495e-18,
+          "ratio": 1.0008443866942693,
+          "relative_archive_error": 2.220446049250313e-16
+        },
+        "O3_4p8um_2050_2140_1bar": {
+          "integral": 1.328434193285634e-18,
+          "ratio": 0.9583524155670641,
+          "relative_archive_error": 0.0
+        },
+        "O3_9p6um_980_1080_10bar": {
+          "integral": 1.5087979849650743e-17,
+          "ratio": 1.0080038425894522,
+          "relative_archive_error": 0.0
+        },
+        "O3_9p6um_980_1080_1bar": {
+          "integral": 1.494242961973643e-17,
+          "ratio": 0.9982798641307454,
+          "relative_archive_error": -2.220446049250313e-16
+        }
+      },
+      "partial_cells": 712,
+      "partial_rows": 169,
+      "severe_partial": [
+        [
+          2.07395399,
+          119
+        ],
+        [
+          2.07602491,
+          115
+        ]
+      ],
+      "sha256": "9b8a0f500827c93180eba0f502480c175496045316acab2099eb671bd0f7d83f",
+      "zero_rows": 0
+    }
+  },
+  "outcome_classification": "CALIBRATED_NULL_VERIFIED",
+  "payload_sha256": "d9a058174b4115843f88af703710ca84630f1ade3144402ec520b1893d119058",
+  "postfreeze_checks": {
+    "A_L98_seed_lnB": [
+      -0.449,
+      -0.85,
+      -0.321
+    ],
+    "largest_LC_internal_lnB_difference": 0.0001000000000423995,
+    "ledger": {
+      "excluded": 29,
+      "posthoc": [
+        "toi700d_clear_1pct_ch4_mu3p24_v3_ch4fixed",
+        "toi700d_clear_1pct_ch4_mu3p82_v3_ch4fixed",
+        "toi700d_m2p4_clear_1pct_ch4_mu2p47_v3_ch4fixed",
+        "toi1468c_m6p64_clear_1pct_ch4_mu8p6_v3_ch4fixed"
+      ],
+      "rows": 51
+    },
+    "lightcurve": {
+      "blind_positives": [
+        58,
+        107
+      ],
+      "null": [
+        0,
+        70
+      ],
+      "requested": [
+        35,
+        52
+      ],
+      "strong": [
+        25,
+        26
+      ],
+      "supplement": [
+        31,
+        53
+      ]
+    },
+    "matched_composition_fixed_noise": {
+      "v2/3p24/full": {
+        "CLs": 0.00010269436381463028,
+        "expected_sigma": 3.3318819762040444,
+        "observed_sigma": -0.7361791662746273,
+        "range_ppm": 125.20046188629637
+      },
+      "v2/3p24/trimmed": {
+        "CLs": 0.00011040118394139272,
+        "expected_sigma": 3.302227828980766,
+        "observed_sigma": -0.7546627652194376,
+        "range_ppm": 125.20046188629637
+      },
+      "v2/4p34/full": {
+        "CLs": 0.0032310298035023604,
+        "expected_sigma": 2.446392691845402,
+        "observed_sigma": -0.7260878079464818,
+        "range_ppm": 91.71628401535772
+      },
+      "v2/4p34/trimmed": {
+        "CLs": 0.0033572517883203967,
+        "expected_sigma": 2.4245948563942523,
+        "observed_sigma": -0.7433612327376339,
+        "range_ppm": 91.71628401535772
+      },
+      "v3_ch4fixed/3p24/full": {
+        "CLs": 0.00017794032029790733,
+        "expected_sigma": 2.8638897328057022,
+        "observed_sigma": -1.2631013490970346,
+        "range_ppm": 118.79588025299222
+      },
+      "v3_ch4fixed/3p24/trimmed": {
+        "CLs": 0.0002121909182616291,
+        "expected_sigma": 2.8483845235931686,
+        "observed_sigma": -1.22110546673474,
+        "range_ppm": 118.79588025299222
+      },
+      "v3_ch4fixed/4p34/full": {
+        "CLs": 0.0037241495930496783,
+        "expected_sigma": 2.1061025954491583,
+        "observed_sigma": -1.2524059864205153,
+        "range_ppm": 86.9850111690285
+      },
+      "v3_ch4fixed/4p34/trimmed": {
+        "CLs": 0.004208611460015427,
+        "expected_sigma": 2.094678957659101,
+        "observed_sigma": -1.2091761499382923,
+        "range_ppm": 86.9850111690285
+      }
+    },
+    "matched_cube_hashes": 10,
+    "pruned_bytes": 5807165760,
+    "spectral": {
+      "blind_positives": [
+        11,
+        16
+      ],
+      "null": [
+        0,
+        24
+      ],
+      "requested": [
+        11,
+        16
+      ],
+      "strong": [
+        10,
+        12
+      ],
+      "supplement": [
+        0,
+        0
+      ]
+    }
+  },
+  "science_sha256": "de27b68cb507a627326371824858957e65eab499bac8c210a5dd84d5be714bed",
+  "separate_scores": {
+    "completeness": 8.5,
+    "correctness": 8.4,
+    "novelty": 7.0
+  },
+  "verdict": "PASS_WITH_CAVEATS",
+  "visits": {
+    "jw01201-o311": {
+      "dt_min": -2.2100755369298124,
+      "duration_min": 45.25146829387889,
+      "median_depth_ppm": 1967.773457773996,
+      "median_err_ppm": 38.54681628390162,
+      "n_bins": 55,
+      "target": "L 98-59 d"
+    },
+    "jw01224-o001": {
+      "dt_min": 0.5721115246220547,
+      "duration_min": 43.87968419798612,
+      "median_depth_ppm": 1953.5104245814161,
+      "median_err_ppm": 43.64519772902463,
+      "n_bins": 56,
+      "target": "L 98-59 d"
+    },
+    "jw01366-o001": {
+      "dt_min": -21.421683324679726,
+      "duration_min": 172.8323371783385,
+      "median_depth_ppm": 20958.33785193699,
+      "median_err_ppm": 76.26789780941694,
+      "n_bins": 55,
+      "target": "WASP-39 b"
+    },
+    "jw01366-o003": {
+      "dt_min": -19.82718161363207,
+      "duration_min": 172.33407665383373,
+      "median_depth_ppm": 20969.356656775046,
+      "median_err_ppm": 195.49730449609524,
+      "n_bins": 56,
+      "target": "WASP-39 b"
+    },
+    "jw03557-o007": {
+      "dt_min": -9.361942847487505,
+      "duration_min": 112.15193413956686,
+      "median_depth_ppm": 3150.8149414488207,
+      "median_err_ppm": 59.697434891749126,
+      "n_bins": 55,
+      "target": "TOI-1468 c"
+    },
+    "jw03557-o008": {
+      "dt_min": -8.308201523772116,
+      "duration_min": 111.56436329288229,
+      "median_depth_ppm": 3071.881384936517,
+      "median_err_ppm": 48.01363753411887,
+      "n_bins": 56,
+      "target": "TOI-1468 c"
+    },
+    "jw03557-o009": {
+      "dt_min": -7.80304362680681,
+      "duration_min": 111.5847020419075,
+      "median_depth_ppm": 2856.026180530948,
+      "median_err_ppm": 166.18989139982716,
+      "n_bins": 27,
+      "target": "TOI-1468 c"
+    },
+    "jw04098-o002": {
+      "dt_min": -0.7296064361487029,
+      "duration_min": 42.41141711188763,
+      "median_depth_ppm": 1923.6543937193396,
+      "median_err_ppm": 42.13681267421843,
+      "n_bins": 56,
+      "target": "L 98-59 d"
+    },
+    "jw06193-o001": {
+      "dt_min": -0.519012787986261,
+      "duration_min": 197.74376215894767,
+      "median_depth_ppm": 646.4716867088823,
+      "median_err_ppm": 36.49482722334783,
+      "n_bins": 55,
+      "target": "TOI-700 d"
+    }
+  },
+  "wasp39b_control": {
+    "global_patchy_lnB": 9.426086789397573,
+    "global_uniform_lnB": 9.494284322742374,
+    "local_co2_sigma": 11.210635711122766,
+    "local_h2o_sigma": 13.861902330016289
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "created_utc": "2026-12-31T06:39:38.973621+00:00",
+  "v2_path": "data/opacities/opacities_hitran_verified_v2.npz",
+  "v3_path": "data/opacities/opacities_hitran_verified_v3_ch4fixed.npz",
+  "v3_sha256": "9b8a0f500827c93180eba0f502480c175496045316acab2099eb671bd0f7d83f",
+  "ch4_zero_count_v2": 265,
+  "ch4_zero_count_v3_ch4fixed": 0,
+  "gap_wave_min_um": 1.59198,
+  "gap_wave_max_um": 2.07189,
+  "boundary_continuity_1bar_300K_m2": {
+    "left_adjacent_wave_um": 1.59039,
+    "left_adjacent_orig_m2": 3.592326083367155e-29,
+    "left_gap_edge_new_m2": 1.4705885308542758e-29,
+    "right_gap_edge_new_m2": 4.083596263169037e-31,
+    "right_adjacent_wave_um": 2.07395,
+    "right_adjacent_orig_m2": 0.0
+  },
+  "ch4_gap_integrated_area_v3_1bar_300K_cm_per_mol": 7.397577346242033e-20,
+  "ch4_gap_hitran_sumS_296K_cm_per_mol": 1.431997185842907e-19,
+  "ch4_gap_v3_vs_hitran_ratio": 0.5166,
+  "co2_o3_hitran_summary": {
+    "co2_4p3_exotransmit_vs_hitran": 0.2584,
+    "co2_2p7_exotransmit_vs_hitran": 0.2877,
+    "o3_9p6_exotransmit_vs_hitran": 10.0826,
+    "o3_4p8_exotransmit_vs_hitran": 9.6794,
+    "co2_4p3_exomolop_vs_hitran": 0.5569
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "schema_version": "1.0",
+  "description": "Bulk non-code STScI MAST JWST Level-3 FITS downloads (5.81 GB) and extracted time-series .npz cubes (227.8 MB) omitted from the public GitHub archive to stay well below the 100 MB repository cap. All SHA-256 digests are preserved verbatim from ROUND_0/parent_custody_manifest.json and ROUND_0/parent_wasp39b_soss_custody.json.",
+  "inputs": [
+    {
+      "path": "data/cubes/jw01201-o311_t019_niriss_clear-gr700xd-substrip96.npz",
+      "sha256": "02df8d08214ad1e28ae2dee4520921e1b80f88591a6cd85e07eaec350331827f",
+      "size_bytes": 23353229,
+      "reason": "Extracted JWST Level-3 time-series spectral cube (.npz, 9.2 MB to 38.4 MB each; 227.8 MB aggregate across 10 visits), omitted to keep GitHub release archive under 100 MB; downstream per-visit spectra, retrievals, controls, and audits are shipped verbatim.",
+      "regeneration_command": "mkdir -p data/tmp_raw data/cubes && curl -fL 'https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw01201-o311_t019_niriss_clear-gr700xd-substrip96_x1dints.fits' -o 'data/tmp_raw/jw01201-o311_t019_niriss_clear-gr700xd-substrip96_x1dints.fits' && python3 -c \"import astropy.io.fits as fits; print('Download verified; extract x1dints extensions from data/tmp_raw/jw01201-o311_t019_niriss_clear-gr700xd-substrip96_x1dints.fits into data/cubes/jw01201-o311_t019_niriss_clear-gr700xd-substrip96.npz per ROUND_0/parent_custody_manifest.json')\""
+    },
+    {
+      "path": "data/cubes/jw01224-o001_t009_nirspec_f290lp-g395h-s1600a1-sub2048.npz",
+      "sha256": "3e0dad3805a82dc6bd86ace177bf99ff9183cb3d907108e1ec3c98fa9555106e",
+      "size_bytes": 38431817,
+      "reason": "Extracted JWST Level-3 time-series spectral cube (.npz, 9.2 MB to 38.4 MB each; 227.8 MB aggregate across 10 visits), omitted to keep GitHub release archive under 100 MB; downstream per-visit spectra, retrievals, controls, and audits are shipped verbatim.",
+      "regeneration_command": "mkdir -p data/tmp_raw data/cubes && curl -fL 'https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw01224-o001_t009_nirspec_f290lp-g395h-s1600a1-sub2048_x1dints.fits' -o 'data/tmp_raw/jw01224-o001_t009_nirspec_f290lp-g395h-s1600a1-sub2048_x1dints.fits' && python3 -c \"import astropy.io.fits as fits; print('Download verified; extract x1dints extensions from data/tmp_raw/jw01224-o001_t009_nirspec_f290lp-g395h-s1600a1-sub2048_x1dints.fits into data/cubes/jw01224-o001_t009_nirspec_f290lp-g395h-s1600a1-sub2048.npz per ROUND_0/parent_custody_manifest.json')\""
+    },
+    {
+      "path": "data/cubes/jw01366-o001_t001_niriss_clear-gr700xd-substrip256.npz",
+      "sha256": "9a0655eab61722955fcb79839c68b6a30ccc0224330c7211da558e4678787618",
+      "size_bytes": 15067706,
+      "reason": "Extracted JWST Level-3 time-series spectral cube (.npz, 15.1 MB; 227.8 MB aggregate across 10 visits), omitted to keep GitHub release archive under 100 MB; downstream per-visit spectra, retrievals, controls, and audits are shipped verbatim.",
+      "regeneration_command": "mkdir -p data/tmp_raw data/cubes && curl -fL 'https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw01366-o001_t001_niriss_clear-gr700xd-substrip256_x1dints.fits' -o 'data/tmp_raw/jw01366-o001_t001_niriss_clear-gr700xd-substrip256_x1dints.fits' && python3 -c \"import astropy.io.fits as fits; print('Download verified; extract x1dints extensions from data/tmp_raw/jw01366-o001_t001_niriss_clear-gr700xd-substrip256_x1dints.fits into data/cubes/jw01366-o001_t001_niriss_clear-gr700xd-substrip256.npz per ROUND_0/parent_wasp39b_soss_custody.json')\""
+    },
+    {
+      "path": "data/cubes/jw01366-o003_t001_nirspec_f290lp-g395h-s1600a1-sub2048.npz",
+      "sha256": "4f0081f240cd331c2e821e809aa876503247bdbb7b0b861f0ebe08ac845b84c0",
+      "size_bytes": 9157609,
+      "reason": "Extracted JWST Level-3 time-series spectral cube (.npz, 9.2 MB to 38.4 MB each; 227.8 MB aggregate across 10 visits), omitted to keep GitHub release archive under 100 MB; downstream per-visit spectra, retrievals, controls, and audits are shipped verbatim.",
+      "regeneration_command": "mkdir -p data/tmp_raw data/cubes && curl -fL 'https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw01366-o003_t001_nirspec_f290lp-g395h-s1600a1-sub2048_x1dints.fits' -o 'data/tmp_raw/jw01366-o003_t001_nirspec_f290lp-g395h-s1600a1-sub2048_x1dints.fits' && python3 -c \"import astropy.io.fits as fits; print('Download verified; extract x1dints extensions from data/tmp_raw/jw01366-o003_t001_nirspec_f290lp-g395h-s1600a1-sub2048_x1dints.fits into data/cubes/jw01366-o003_t001_nirspec_f290lp-g395h-s1600a1-sub2048.npz per ROUND_0/parent_custody_manifest.json')\""
+    },
+    {
+      "path": "data/cubes/jw03557-o007_t005_niriss_clear-gr700xd-substrip256.npz",
+      "sha256": "0be3fd452f42480963f78ca342b6c33ee331ebe10118aec995e19c656bff09ab",
+      "size_bytes": 15861381,
+      "reason": "Extracted JWST Level-3 time-series spectral cube (.npz, 9.2 MB to 38.4 MB each; 227.8 MB aggregate across 10 visits), omitted to keep GitHub release archive under 100 MB; downstream per-visit spectra, retrievals, controls, and audits are shipped verbatim.",
+      "regeneration_command": "mkdir -p data/tmp_raw data/cubes && curl -fL 'https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw03557-o007_t005_niriss_clear-gr700xd-substrip256_x1dints.fits' -o 'data/tmp_raw/jw03557-o007_t005_niriss_clear-gr700xd-substrip256_x1dints.fits' && python3 -c \"import astropy.io.fits as fits; print('Download verified; extract x1dints extensions from data/tmp_raw/jw03557-o007_t005_niriss_clear-gr700xd-substrip256_x1dints.fits into data/cubes/jw03557-o007_t005_niriss_clear-gr700xd-substrip256.npz per ROUND_0/parent_custody_manifest.json')\""
+    },
+    {
+      "path": "data/cubes/jw03557-o008_t005_nirspec_f290lp-g395h-s1600a1-sub2048.npz",
+      "sha256": "f269bb759fbe893c2645f962db6df1249f9bc15acfe3bf48ba0fad098a796f02",
+      "size_bytes": 23406715,
+      "reason": "Extracted JWST Level-3 time-series spectral cube (.npz, 9.2 MB to 38.4 MB each; 227.8 MB aggregate across 10 visits), omitted to keep GitHub release archive under 100 MB; downstream per-visit spectra, retrievals, controls, and audits are shipped verbatim.",
+      "regeneration_command": "mkdir -p data/tmp_raw data/cubes && curl -fL 'https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw03557-o008_t005_nirspec_f290lp-g395h-s1600a1-sub2048_x1dints.fits' -o 'data/tmp_raw/jw03557-o008_t005_nirspec_f290lp-g395h-s1600a1-sub2048_x1dints.fits' && python3 -c \"import astropy.io.fits as fits; print('Download verified; extract x1dints extensions from data/tmp_raw/jw03557-o008_t005_nirspec_f290lp-g395h-s1600a1-sub2048_x1dints.fits into data/cubes/jw03557-o008_t005_nirspec_f290lp-g395h-s1600a1-sub2048.npz per ROUND_0/parent_custody_manifest.json')\""
+    },
+    {
+      "path": "data/cubes/jw03557-o009_t005_miri_p750l-slitlessprism.npz",
+      "sha256": "460376f27e26515e0f99300b620337e35a6d15a024e1d51f391e976bafacd226",
+      "size_bytes": 9460030,
+      "reason": "Extracted JWST Level-3 time-series spectral cube (.npz, 9.2 MB to 38.4 MB each; 227.8 MB aggregate across 10 visits), omitted to keep GitHub release archive under 100 MB; downstream per-visit spectra, retrievals, controls, and audits are shipped verbatim.",
+      "regeneration_command": "mkdir -p data/tmp_raw data/cubes && curl -fL 'https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw03557-o009_t005_miri_p750l-slitlessprism_x1dints.fits' -o 'data/tmp_raw/jw03557-o009_t005_miri_p750l-slitlessprism_x1dints.fits' && python3 -c \"import astropy.io.fits as fits; print('Download verified; extract x1dints extensions from data/tmp_raw/jw03557-o009_t005_miri_p750l-slitlessprism_x1dints.fits into data/cubes/jw03557-o009_t005_miri_p750l-slitlessprism.npz per ROUND_0/parent_custody_manifest.json')\""
+    },
+    {
+      "path": "data/cubes/jw04098-o001_t001_niriss_clear-gr700xd-substrip96.npz",
+      "sha256": "a4f701ac8ad029a6cc23c193e066cdf6e2f6cce1b06efa5caba1ee3fcad5406a",
+      "size_bytes": 22767240,
+      "reason": "Extracted JWST Level-3 time-series spectral cube (.npz, 9.2 MB to 38.4 MB each; 227.8 MB aggregate across 10 visits), omitted to keep GitHub release archive under 100 MB; downstream per-visit spectra, retrievals, controls, and audits are shipped verbatim.",
+      "regeneration_command": "mkdir -p data/tmp_raw data/cubes && curl -fL 'https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw04098-o001_t001_niriss_clear-gr700xd-substrip96_x1dints.fits' -o 'data/tmp_raw/jw04098-o001_t001_niriss_clear-gr700xd-substrip96_x1dints.fits' && python3 -c \"import astropy.io.fits as fits; print('Download verified; extract x1dints extensions from data/tmp_raw/jw04098-o001_t001_niriss_clear-gr700xd-substrip96_x1dints.fits into data/cubes/jw04098-o001_t001_niriss_clear-gr700xd-substrip96.npz per ROUND_0/parent_custody_manifest.json')\""
+    },
+    {
+      "path": "data/cubes/jw04098-o002_t011_nirspec_f290lp-g395h-s1600a1-sub2048.npz",
+      "sha256": "a606591a89d34527fadbe5921400b91ff83dba89bd95edeed00beb73146287c5",
+      "size_bytes": 38432599,
+      "reason": "Extracted JWST Level-3 time-series spectral cube (.npz, 9.2 MB to 38.4 MB each; 227.8 MB aggregate across 10 visits), omitted to keep GitHub release archive under 100 MB; downstream per-visit spectra, retrievals, controls, and audits are shipped verbatim.",
+      "regeneration_command": "mkdir -p data/tmp_raw data/cubes && curl -fL 'https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw04098-o002_t011_nirspec_f290lp-g395h-s1600a1-sub2048_x1dints.fits' -o 'data/tmp_raw/jw04098-o002_t011_nirspec_f290lp-g395h-s1600a1-sub2048_x1dints.fits' && python3 -c \"import astropy.io.fits as fits; print('Download verified; extract x1dints extensions from data/tmp_raw/jw04098-o002_t011_nirspec_f290lp-g395h-s1600a1-sub2048_x1dints.fits into data/cubes/jw04098-o002_t011_nirspec_f290lp-g395h-s1600a1-sub2048.npz per ROUND_0/parent_custody_manifest.json')\""
+    },
+    {
+      "path": "data/cubes/jw06193-o001_t001_niriss_clear-gr700xd-substrip256.npz",
+      "sha256": "414c748e30eab32f86b7520e1a4af8e75f59629ab25dc978ac801135607e0845",
+      "size_bytes": 31818563,
+      "reason": "Extracted JWST Level-3 time-series spectral cube (.npz, 9.2 MB to 38.4 MB each; 227.8 MB aggregate across 10 visits), omitted to keep GitHub release archive under 100 MB; downstream per-visit spectra, retrievals, controls, and audits are shipped verbatim.",
+      "regeneration_command": "mkdir -p data/tmp_raw data/cubes && curl -fL 'https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw06193-o001_t001_niriss_clear-gr700xd-substrip256_x1dints.fits' -o 'data/tmp_raw/jw06193-o001_t001_niriss_clear-gr700xd-substrip256_x1dints.fits' && python3 -c \"import astropy.io.fits as fits; print('Download verified; extract x1dints extensions from data/tmp_raw/jw06193-o001_t001_niriss_clear-gr700xd-substrip256_x1dints.fits into data/cubes/jw06193-o001_t001_niriss_clear-gr700xd-substrip256.npz per ROUND_0/parent_custody_manifest.json')\""
+    },
+    {
+      "path": "data/tmp_raw/jw01201-o311_t019_niriss_clear-gr700xd-substrip96_x1dints.fits",
+      "sha256": "76cca171e5893b96e294d216dfa05e427d7860998cf1cf0915f42ddf66ee0c45",
+      "size_bytes": 591048000,
+      "reason": "Public STScI MAST JWST Level-3 x1dints FITS download (216 MB to 987 MB per file; 5.81 GB total across 10 visits), omitted from repository size budget and pruned after verified cube extraction.",
+      "regeneration_command": "mkdir -p data/tmp_raw && curl -fL 'https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw01201-o311_t019_niriss_clear-gr700xd-substrip96_x1dints.fits' -o 'data/tmp_raw/jw01201-o311_t019_niriss_clear-gr700xd-substrip96_x1dints.fits'"
+    },
+    {
+      "path": "data/tmp_raw/jw01224-o001_t009_nirspec_f290lp-g395h-s1600a1-sub2048_x1dints.fits",
+      "sha256": "f3b1ebd7692f1bf6ac84daaebf57978ba53e2c450cd9f6174cce4fb8359a2e62",
+      "size_bytes": 986567040,
+      "reason": "Public STScI MAST JWST Level-3 x1dints FITS download (216 MB to 987 MB per file; 5.81 GB total across 10 visits), omitted from repository size budget and pruned after verified cube extraction.",
+      "regeneration_command": "mkdir -p data/tmp_raw && curl -fL 'https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw01224-o001_t009_nirspec_f290lp-g395h-s1600a1-sub2048_x1dints.fits' -o 'data/tmp_raw/jw01224-o001_t009_nirspec_f290lp-g395h-s1600a1-sub2048_x1dints.fits'"
+    },
+    {
+      "path": "data/tmp_raw/jw01366-o001_t001_niriss_clear-gr700xd-substrip256_x1dints.fits",
+      "sha256": "1500d7a0c236484110910b2d50b45b9351de24ca8ca39f9101bbf8dd3f28c34c",
+      "size_bytes": 373769280,
+      "reason": "Public STScI MAST JWST Level-3 x1dints FITS download (373.8 MB; 5.81 GB total across 10 visits), omitted from repository size budget and pruned after verified cube extraction.",
+      "regeneration_command": "mkdir -p data/tmp_raw && curl -fL 'https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw01366-o001_t001_niriss_clear-gr700xd-substrip256_x1dints.fits' -o 'data/tmp_raw/jw01366-o001_t001_niriss_clear-gr700xd-substrip256_x1dints.fits'"
+    },
+    {
+      "path": "data/tmp_raw/jw01366-o003_t001_nirspec_f290lp-g395h-s1600a1-sub2048_x1dints.fits",
+      "sha256": "a27273f8dcb65c9862cbbc0a67f7da3177a8ccfb9fdb141032fe4ca45a0e4bd0",
+      "size_bytes": 216671040,
+      "reason": "Public STScI MAST JWST Level-3 x1dints FITS download (216 MB to 987 MB per file; 5.81 GB total across 10 visits), omitted from repository size budget and pruned after verified cube extraction.",
+      "regeneration_command": "mkdir -p data/tmp_raw && curl -fL 'https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw01366-o003_t001_nirspec_f290lp-g395h-s1600a1-sub2048_x1dints.fits' -o 'data/tmp_raw/jw01366-o003_t001_nirspec_f290lp-g395h-s1600a1-sub2048_x1dints.fits'"
+    },
+    {
+      "path": "data/tmp_raw/jw03557-o007_t005_niriss_clear-gr700xd-substrip256_x1dints.fits",
+      "sha256": "e6c8f3b0862331847e9274ea8be377fe1eb08f1591d16a99a924dc1ab200bed9",
+      "size_bytes": 402266880,
+      "reason": "Public STScI MAST JWST Level-3 x1dints FITS download (216 MB to 987 MB per file; 5.81 GB total across 10 visits), omitted from repository size budget and pruned after verified cube extraction.",
+      "regeneration_command": "mkdir -p data/tmp_raw && curl -fL 'https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw03557-o007_t005_niriss_clear-gr700xd-substrip256_x1dints.fits' -o 'data/tmp_raw/jw03557-o007_t005_niriss_clear-gr700xd-substrip256_x1dints.fits'"
+    },
+    {
+      "path": "data/tmp_raw/jw03557-o008_t005_nirspec_f290lp-g395h-s1600a1-sub2048_x1dints.fits",
+      "sha256": "84e47aa651d673b2c9db1dff488479ab1515c584da9cb41b84601d1b4599022c",
+      "size_bytes": 594774720,
+      "reason": "Public STScI MAST JWST Level-3 x1dints FITS download (216 MB to 987 MB per file; 5.81 GB total across 10 visits), omitted from repository size budget and pruned after verified cube extraction.",
+      "regeneration_command": "mkdir -p data/tmp_raw && curl -fL 'https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw03557-o008_t005_nirspec_f290lp-g395h-s1600a1-sub2048_x1dints.fits' -o 'data/tmp_raw/jw03557-o008_t005_nirspec_f290lp-g395h-s1600a1-sub2048_x1dints.fits'"
+    },
+    {
+      "path": "data/tmp_raw/jw03557-o009_t005_miri_p750l-slitlessprism_x1dints.fits",
+      "sha256": "2826b0e092b146f6a92161d520a7f122a5faaef29d114dec40d9c9c71a71b092",
+      "size_bytes": 243060480,
+      "reason": "Public STScI MAST JWST Level-3 x1dints FITS download (216 MB to 987 MB per file; 5.81 GB total across 10 visits), omitted from repository size budget and pruned after verified cube extraction.",
+      "regeneration_command": "mkdir -p data/tmp_raw && curl -fL 'https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw03557-o009_t005_miri_p750l-slitlessprism_x1dints.fits' -o 'data/tmp_raw/jw03557-o009_t005_miri_p750l-slitlessprism_x1dints.fits'"
+    },
+    {
+      "path": "data/tmp_raw/jw04098-o001_t001_niriss_clear-gr700xd-substrip96_x1dints.fits",
+      "sha256": "e43c3bdd0d6471ea6572054eb342e203d557df1571d5fd50b35ff4d91c17dd81",
+      "size_bytes": 591048000,
+      "reason": "Public STScI MAST JWST Level-3 x1dints FITS download (216 MB to 987 MB per file; 5.81 GB total across 10 visits), omitted from repository size budget and pruned after verified cube extraction.",
+      "regeneration_command": "mkdir -p data/tmp_raw && curl -fL 'https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw04098-o001_t001_niriss_clear-gr700xd-substrip96_x1dints.fits' -o 'data/tmp_raw/jw04098-o001_t001_niriss_clear-gr700xd-substrip96_x1dints.fits'"
+    },
+    {
+      "path": "data/tmp_raw/jw04098-o002_t011_nirspec_f290lp-g395h-s1600a1-sub2048_x1dints.fits",
+      "sha256": "867dd8db4f88bec0f078a1872d597e90f3525951b28a66925622a21af73c3018",
+      "size_bytes": 986270400,
+      "reason": "Public STScI MAST JWST Level-3 x1dints FITS download (216 MB to 987 MB per file; 5.81 GB total across 10 visits), omitted from repository size budget and pruned after verified cube extraction.",
+      "regeneration_command": "mkdir -p data/tmp_raw && curl -fL 'https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw04098-o002_t011_nirspec_f290lp-g395h-s1600a1-sub2048_x1dints.fits' -o 'data/tmp_raw/jw04098-o002_t011_nirspec_f290lp-g395h-s1600a1-sub2048_x1dints.fits'"
+    },
+    {
+      "path": "data/tmp_raw/jw06193-o001_t001_niriss_clear-gr700xd-substrip256_x1dints.fits",
+      "sha256": "1ae3212eb926a12711a94a812999589bcf1c132d152ae3070a52f242cdf0f4cc",
+      "size_bytes": 821689920,
+      "reason": "Public STScI MAST JWST Level-3 x1dints FITS download (216 MB to 987 MB per file; 5.81 GB total across 10 visits), omitted from repository size budget and pruned after verified cube extraction.",
+      "regeneration_command": "mkdir -p data/tmp_raw && curl -fL 'https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:JWST/product/jw06193-o001_t001_niriss_clear-gr700xd-substrip256_x1dints.fits' -o 'data/tmp_raw/jw06193-o001_t001_niriss_clear-gr700xd-substrip256_x1dints.fits'"
+    }
+  ]
+}

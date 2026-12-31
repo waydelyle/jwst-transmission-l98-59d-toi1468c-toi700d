@@ -1,0 +1,78 @@
+{
+  "exo_transmit": {
+    "H2O": {
+      "url": "https://raw.githubusercontent.com/elizakempton/Exo_Transmit/master/Opac/opacH2O.dat",
+      "sha256": "7ccf6352c58af507b8c2505832b85aff8e164d80b24464240290670b6bebd6cf",
+      "shape": [
+        3137,
+        8,
+        15
+      ]
+    },
+    "CO2": {
+      "url": "https://raw.githubusercontent.com/elizakempton/Exo_Transmit/master/Opac/opacCO2.dat",
+      "sha256": "2574062e195b8a155e71310a1a8b6ba1e971e69a94637b4694b175d187060e11",
+      "shape": [
+        3137,
+        8,
+        15
+      ]
+    },
+    "CH4": {
+      "url": "https://raw.githubusercontent.com/elizakempton/Exo_Transmit/master/Opac/opacCH4.dat",
+      "sha256": "e90f7597bce13fc655d427805748e00eae9b0c3ebc9b0a40a502d24d0c391ce1",
+      "shape": [
+        3137,
+        8,
+        15
+      ]
+    },
+    "CO": {
+      "url": "https://raw.githubusercontent.com/elizakempton/Exo_Transmit/master/Opac/opacCO.dat",
+      "sha256": "e6d7d7e158c971317584b3c126154bfb58990243486df100ceb241a1ed86e512",
+      "shape": [
+        3137,
+        8,
+        15
+      ]
+    },
+    "NH3": {
+      "url": "https://raw.githubusercontent.com/elizakempton/Exo_Transmit/master/Opac/opacNH3.dat",
+      "sha256": "6b2b6c38e846121755e0571fc5b2d4307aba3eb0621866fe8483aea37380faed",
+      "shape": [
+        3137,
+        8,
+        15
+      ]
+    },
+    "O3": {
+      "url": "https://raw.githubusercontent.com/elizakempton/Exo_Transmit/master/Opac/opacO3.dat",
+      "sha256": "4cecdecaa89e76d0cad9ed462d30d04d85dc9d7a88c691b1ff0911554a28e6a1",
+      "shape": [
+        3137,
+        8,
+        15
+      ]
+    },
+    "H2S": {
+      "url": "https://raw.githubusercontent.com/elizakempton/Exo_Transmit/master/Opac/opacH2S.dat",
+      "sha256": "4528aa9fb1861467a603398fe5d57e76ac2aeab2e83e88fc9b8ea1dfb8023c6c",
+      "shape": [
+        3137,
+        8,
+        15
+      ]
+    },
+    "SO2": {
+      "url": "https://raw.githubusercontent.com/elizakempton/Exo_Transmit/master/Opac/opacSO2.dat",
+      "sha256": "69260400650fa0810379acbd7c20e5ea03a6302bcf5b4394399a51179101053a",
+      "shape": [
+        3137,
+        8,
+        15
+      ]
+    }
+  },
+  "hitran_xsc": {},
+  "svo_btsettl": {}
+}

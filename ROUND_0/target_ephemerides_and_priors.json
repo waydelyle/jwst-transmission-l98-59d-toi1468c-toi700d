@@ -1,0 +1,400 @@
+{
+  "retrieved_utc": "2026-12-31T01:51:55.674437+00:00",
+  "nasa_exoplanet_archive_url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=SELECT+pl_name%2C+hostname%2C+pl_orbper%2C+pl_orbpererr1%2C+pl_tranmid%2C+pl_tranmiderr1%2C+pl_trandur%2C+pl_rade%2C+pl_radeerr1%2C+pl_bmasse%2C+pl_bmasseerr1%2C+pl_eqt%2C+pl_ratdor%2C+pl_imppar%2C+pl_orbincl%2C+pl_ratror%2C+pl_orbeccen%2C+st_teff%2C+st_tefferr1%2C+st_rad%2C+st_raderr1%2C+st_mass%2C+st_logg%2C+st_met%2C+sy_dist%2C+sy_kmag%2C+sy_jmag%2C+ra%2C+dec%2C+tic_id+FROM+pscomppars+WHERE+pl_name+IN+%28%27TOI-1468+b%27%2C%27TOI-1468+c%27%2C%27L+98-59+b%27%2C%27L+98-59+c%27%2C%27L+98-59+d%27%2C%27TOI-700+d%27%2C%27TOI-700+e%27%2C%27WASP-39+b%27%29&format=json",
+  "planets": {
+    "L 98-59 b": {
+      "pl_name": "L 98-59 b",
+      "hostname": "L 98-59",
+      "pl_orbper": 2.253114,
+      "pl_orbpererr1": 4e-07,
+      "pl_tranmid": 2458366.17056,
+      "pl_tranmiderr1": 0.00024,
+      "pl_trandur": 1.01,
+      "pl_rade": 0.837,
+      "pl_radeerr1": 0.019,
+      "pl_bmasse": 0.46,
+      "pl_bmasseerr1": 0.11,
+      "pl_eqt": 620.0,
+      "pl_ratdor": 15.287995,
+      "pl_imppar": 0.51,
+      "pl_orbincl": 88.08,
+      "pl_ratror": 0.025804,
+      "pl_orbeccen": 0.031,
+      "st_teff": 3415.0,
+      "st_tefferr1": 60.0,
+      "st_rad": 0.3155,
+      "st_raderr1": 0.0062,
+      "st_mass": 0.2923,
+      "st_logg": 4.91,
+      "st_met": -0.46,
+      "sy_dist": 10.6194,
+      "sy_kmag": 7.101,
+      "sy_jmag": 7.933,
+      "ra": 124.5328604,
+      "dec": -68.3144658,
+      "tic_id": "TIC 307210830"
+    },
+    "L 98-59 c": {
+      "pl_name": "L 98-59 c",
+      "hostname": "L 98-59",
+      "pl_orbper": 3.6906764,
+      "pl_orbpererr1": 4e-07,
+      "pl_tranmid": 2458367.27303,
+      "pl_tranmiderr1": 0.00015,
+      "pl_trandur": 1.28,
+      "pl_rade": 1.329,
+      "pl_radeerr1": 0.029,
+      "pl_bmasse": 2.0,
+      "pl_bmasseerr1": 0.13,
+      "pl_eqt": 526.0,
+      "pl_ratdor": 21.243799,
+      "pl_imppar": 0.41,
+      "pl_orbincl": 88.88,
+      "pl_ratror": 0.0396,
+      "pl_orbeccen": 0.002,
+      "st_teff": 3415.0,
+      "st_tefferr1": 60.0,
+      "st_rad": 0.3155,
+      "st_raderr1": 0.0062,
+      "st_mass": 0.2923,
+      "st_logg": 4.91,
+      "st_met": -0.46,
+      "sy_dist": 10.6194,
+      "sy_kmag": 7.101,
+      "sy_jmag": 7.933,
+      "ra": 124.5328604,
+      "dec": -68.3144658,
+      "tic_id": "TIC 307210830"
+    },
+    "L 98-59 d": {
+      "pl_name": "L 98-59 d",
+      "hostname": "L 98-59",
+      "pl_orbper": 7.450729,
+      "pl_orbpererr1": 2e-06,
+      "pl_tranmid": 2458362.74002,
+      "pl_tranmiderr1": 0.00025,
+      "pl_trandur": 0.84,
+      "pl_rade": 1.627,
+      "pl_radeerr1": 0.041,
+      "pl_bmasse": 1.64,
+      "pl_bmasseerr1": 0.07,
+      "pl_eqt": 416.0,
+      "pl_ratdor": 33.933422,
+      "pl_imppar": 0.921,
+      "pl_orbincl": 88.44,
+      "pl_ratror": 0.046,
+      "pl_orbeccen": 0.006,
+      "st_teff": 3415.0,
+      "st_tefferr1": 60.0,
+      "st_rad": 0.3155,
+      "st_raderr1": 0.0062,
+      "st_mass": 0.2923,
+      "st_logg": 4.91,
+      "st_met": -0.46,
+      "sy_dist": 10.6194,
+      "sy_kmag": 7.101,
+      "sy_jmag": 7.933,
+      "ra": 124.5328604,
+      "dec": -68.3144658,
+      "tic_id": "TIC 307210830"
+    },
+    "TOI-1468 b": {
+      "pl_name": "TOI-1468 b",
+      "hostname": "TOI-1468",
+      "pl_orbper": 1.8805201,
+      "pl_orbpererr1": 2.5e-06,
+      "pl_tranmid": 2458765.67755,
+      "pl_tranmiderr1": 0.00097,
+      "pl_trandur": 1.09,
+      "pl_rade": 1.401,
+      "pl_radeerr1": 0.059,
+      "pl_bmasse": 3.04,
+      "pl_bmasseerr1": 0.46,
+      "pl_eqt": 683.5,
+      "pl_ratdor": 12.2,
+      "pl_imppar": 0.465,
+      "pl_orbincl": 87.82,
+      "pl_ratror": 0.03461,
+      "pl_orbeccen": 0.0099,
+      "st_teff": 3376.0,
+      "st_tefferr1": 45.0,
+      "st_rad": 0.3714,
+      "st_raderr1": 0.01,
+      "st_mass": 0.3527,
+      "st_logg": 4.846,
+      "st_met": -0.01,
+      "sy_dist": 24.7399,
+      "sy_kmag": 8.497,
+      "sy_jmag": 9.343,
+      "ra": 16.6538724,
+      "dec": 19.2249195,
+      "tic_id": "TIC 243185500"
+    },
+    "TOI-1468 c": {
+      "pl_name": "TOI-1468 c",
+      "hostname": "TOI-1468",
+      "pl_orbper": 15.532477,
+      "pl_orbpererr1": 2.5e-05,
+      "pl_tranmid": 2458766.9267,
+      "pl_tranmiderr1": 0.0012,
+      "pl_trandur": 1.86,
+      "pl_rade": 2.126,
+      "pl_radeerr1": 0.092,
+      "pl_bmasse": 4.1,
+      "pl_bmasseerr1": 1.1,
+      "pl_eqt": 338.1,
+      "pl_ratdor": 49.8,
+      "pl_imppar": 0.664,
+      "pl_orbincl": 89.22,
+      "pl_ratror": 0.0526,
+      "pl_orbeccen": 0.111,
+      "st_teff": 3376.0,
+      "st_tefferr1": 45.0,
+      "st_rad": 0.3714,
+      "st_raderr1": 0.01,
+      "st_mass": 0.3527,
+      "st_logg": 4.846,
+      "st_met": -0.01,
+      "sy_dist": 24.7399,
+      "sy_kmag": 8.497,
+      "sy_jmag": 9.343,
+      "ra": 16.6538724,
+      "dec": 19.2249195,
+      "tic_id": "TIC 243185500"
+    },
+    "TOI-700 d": {
+      "pl_name": "TOI-700 d",
+      "hostname": "TOI-700",
+      "pl_orbper": 37.423457,
+      "pl_orbpererr1": 1.8e-05,
+      "pl_tranmid": 2460763.01612,
+      "pl_tranmiderr1": 0.00021,
+      "pl_trandur": 3.3029,
+      "pl_rade": 1.145,
+      "pl_radeerr1": 0.032,
+      "pl_bmasse": 1.58,
+      "pl_bmasseerr1": null,
+      "pl_eqt": 268.8,
+      "pl_ratdor": 82.9,
+      "pl_imppar": 0.255,
+      "pl_orbincl": 89.83,
+      "pl_ratror": 0.02559,
+      "pl_orbeccen": 0.042,
+      "st_teff": 3459.0,
+      "st_tefferr1": 65.0,
+      "st_rad": 0.4104,
+      "st_raderr1": 0.0093,
+      "st_mass": 0.417,
+      "st_logg": 4.809,
+      "st_met": -0.07,
+      "sy_dist": 31.1265,
+      "sy_kmag": 8.634,
+      "sy_jmag": 9.469,
+      "ra": 97.0957165,
+      "dec": -65.5786149,
+      "tic_id": "TIC 150428135"
+    },
+    "TOI-700 e": {
+      "pl_name": "TOI-700 e",
+      "hostname": "TOI-700",
+      "pl_orbper": 27.810124,
+      "pl_orbpererr1": 7.1e-05,
+      "pl_tranmid": 2460772.46343,
+      "pl_tranmiderr1": 0.00024,
+      "pl_trandur": 3.0593,
+      "pl_rade": 0.919,
+      "pl_radeerr1": 0.028,
+      "pl_bmasse": 0.718,
+      "pl_bmasseerr1": null,
+      "pl_eqt": 272.9,
+      "pl_ratdor": null,
+      "pl_imppar": 0.134,
+      "pl_orbincl": 89.89,
+      "pl_ratror": 0.02053,
+      "pl_orbeccen": 0.059,
+      "st_teff": 3459.0,
+      "st_tefferr1": 65.0,
+      "st_rad": 0.4104,
+      "st_raderr1": 0.0093,
+      "st_mass": 0.417,
+      "st_logg": 4.809,
+      "st_met": -0.07,
+      "sy_dist": 31.1265,
+      "sy_kmag": 8.634,
+      "sy_jmag": 9.469,
+      "ra": 97.0957165,
+      "dec": -65.5786149,
+      "tic_id": "TIC 150428135"
+    },
+    "WASP-39 b": {
+      "pl_name": "WASP-39 b",
+      "hostname": "WASP-39",
+      "pl_orbper": 4.0552941,
+      "pl_orbpererr1": 3.4e-06,
+      "pl_tranmid": 2455342.96913,
+      "pl_tranmiderr1": 0.00063,
+      "pl_trandur": 2.8032,
+      "pl_rade": 14.336311,
+      "pl_radeerr1": 0.44836,
+      "pl_bmasse": 89.31023,
+      "pl_bmasseerr1": 10.17056,
+      "pl_eqt": 1166.0,
+      "pl_ratdor": 11.39,
+      "pl_imppar": 0.4498,
+      "pl_orbincl": 87.32,
+      "pl_ratror": 0.1457,
+      "pl_orbeccen": 0.0,
+      "st_teff": 5485.0,
+      "st_tefferr1": 50.0,
+      "st_rad": 0.939,
+      "st_raderr1": 0.022,
+      "st_mass": 0.913,
+      "st_logg": 4.453,
+      "st_met": 0.01,
+      "sy_dist": 213.982,
+      "sy_kmag": 10.202,
+      "sy_jmag": 10.663,
+      "ra": 217.3266477,
+      "dec": -3.4444994,
+      "tic_id": "TIC 181949561"
+    }
+  },
+  "openalex_jwst_check": {
+    "TOI-1468 c": [
+      {
+        "date": "2026-12-29",
+        "doi": "https://doi.org/10.5281/zenodo.25768929",
+        "title": "Direct Live STScI MAST Extraction of Public JWST Exoplanet Transmission Spectra (TOI-4336 A b GO 4711, TOI-1468 c GO 3557) and Single-Pixel NRS1 (971, 1892) G235M SUB2048 Calibration Root Cause"
+      },
+      {
+        "date": "2026-12-28",
+        "doi": "https://doi.org/10.5281/zenodo.25704076",
+        "title": "A Priori Kinematic Architecture and 2027 Confirmation Predictions for 100 Exoplanet Candidates"
+      },
+      {
+        "date": "2026-12-24",
+        "doi": "https://doi.org/10.5281/zenodo.25582763",
+        "title": "How often would noise alone pass? Counting false alarms behind the mid-infrared hints in K2-18 b, TOI-270 d and TOI-732 c"
+      },
+      {
+        "date": "2026-09-10",
+        "doi": "https://doi.org/10.3847/2041-8213/ae8c2d",
+        "title": "A Homogeneous Survey of JWST-MIRI Transmission Spectra of 10 Exoplanets"
+      },
+      {
+        "date": "2026-09-07",
+        "doi": "https://doi.org/10.1093/mnras/stag1635",
+        "title": "Stellar ages of M dwarf hosts of temperate sub-Neptunes"
+      },
+      {
+        "date": "2026-08-06",
+        "doi": "https://doi.org/10.1007/s11214-026-01315-5",
+        "title": "Euhabitability: A New Term to Aid in the Search for Life in Addition to the Habitable Zone Framework"
+      },
+      {
+        "date": "2026-04-15",
+        "doi": "https://doi.org/10.1093/mnras/stag713",
+        "title": "A gem system with a lava world and a habitable zone sub-Neptune orbiting TOI-1752"
+      },
+      {
+        "date": "2026-01-10",
+        "doi": "https://doi.org/10.3847/1538-4357/ae21d7",
+        "title": "Exoplanets beyond the Conservative Habitable Zone. I. Habitability"
+      }
+    ],
+    "L 98-59 d": [
+      {
+        "date": "2026-12-23",
+        "doi": "https://doi.org/10.1051/0004-6361/202557550",
+        "title": "The CARMENES search for exoplanets around M dwarfs. Two planets orbiting the M dwarf TOI-2285 that probe the radius valley"
+      },
+      {
+        "date": "2026-12-19",
+        "doi": "https://doi.org/10.62292/njp.v35(s).2026.792",
+        "title": "Molecular Inventories of Exoplanet Atmospheres in the JWST Era: A Review of Transmission and Emission Spectroscopy"
+      },
+      {
+        "date": "2026-12-17",
+        "doi": "https://doi.org/10.1051/0004-6361/202663098",
+        "title": "Uncovering temperate worlds: An updated look at the K2-3 system with ESPRESSO"
+      },
+      {
+        "date": "2026-12-17",
+        "doi": "https://doi.org/10.3847/1538-3881/aec13a",
+        "title": "JWST COMPASS: NIRSpec/G395H Observations of Super-Earth HD 15337 b"
+      },
+      {
+        "date": "2026-12-15",
+        "doi": "https://doi.org/10.1051/0004-6361/202662013",
+        "title": "Sulfur photochemistry traces mantle redox states of rocky planets"
+      },
+      {
+        "date": "2026-12-12",
+        "doi": "https://doi.org/10.5281/zenodo.25127559",
+        "title": "Unboosted Multi-Planet Statistical Validation of the Two Warm Sub-Neptunes TOI-4418 b and TOI-4418 c (TIC 295593712)"
+      },
+      {
+        "date": "2026-12-06",
+        "doi": "https://doi.org/10.5281/zenodo.24905409",
+        "title": "A Multi-Observatory Exomoon & Exoring Census Across JWST, HST, Kepler/K2, and TESS: Chromatic Resolution of Kepler-167 e, Sub-Earth Occurrence Limits, and the Young-Planet Core-Trapping Law"
+      },
+      {
+        "date": "2026-12-02",
+        "doi": "https://doi.org/10.1007/s11214-026-01345-z",
+        "title": "The Geoscience and Observables of Hot Rocky Exoplanets"
+      }
+    ],
+    "TOI-700 d": [
+      {
+        "date": "2026-12-28",
+        "doi": "https://doi.org/10.5281/zenodo.25704076",
+        "title": "A Priori Kinematic Architecture and 2027 Confirmation Predictions for 100 Exoplanet Candidates"
+      },
+      {
+        "date": "2026-12-19",
+        "doi": "https://doi.org/10.5281/zenodo.25400684",
+        "title": "O\u00f9 sont-ils ? Ce que les calculs peuvent -- et ne peuvent pas -- dire sur la vie extraterrestre : synth\u00e8se documentaire et reproductible (\u00e9quation de Drake, cibles, paradoxe de Fermi, biosignatures, technosignatures)"
+      },
+      {
+        "date": "2026-12-11",
+        "doi": "https://doi.org/10.48550/arxiv.2612.19254",
+        "title": "TESS Mission Update. I. Science Overview"
+      },
+      {
+        "date": "2026-12-10",
+        "doi": "https://doi.org/10.5281/zenodo.25033130",
+        "title": "TOI-1231.02 (TIC 447061717.02): A 44.98-Day Habitable-Zone Earth-Mass Planet Candidate Constrained by JWST Timing"
+      },
+      {
+        "date": "2026-11-11",
+        "doi": "https://doi.org/10.1038/s41598-026-73314-z",
+        "title": "The TOASHI multi-parameter habitability index provides a comprehensive metric for extrasolar worlds"
+      },
+      {
+        "date": "2026-11-07",
+        "doi": "https://doi.org/10.5281/zenodo.24044481",
+        "title": "The 4 Exoplanets Predictions"
+      },
+      {
+        "date": "2026-10-13",
+        "doi": "https://doi.org/10.48550/arxiv.2610.18864",
+        "title": "Simulations of the Evolving Ozone Layer: Implications for the Early Earth, Exoplanets, and the Search For Life"
+      },
+      {
+        "date": "2026-10-10",
+        "doi": "https://doi.org/10.5281/zenodo.23286836",
+        "title": "Biosignature Potential of TOI-700 d within the Framework of Cosmic Inevitability and the Detection of Exoplanetary Biospheres in the Age of Artificial Intelligence"
+      }
+    ]
+  },
+  "zenodo_haney_2026": {
+    "id": 25768930,
+    "doi": "10.5281/zenodo.25768930",
+    "title": "Direct Live STScI MAST Extraction of Public JWST Exoplanet Transmission Spectra (TOI-4336 A b GO 4711, TOI-1468 c GO 3557) and Single-Pixel NRS1 (971, 1892) G235M SUB2048 Calibration Root Cause",
+    "pub_date": "2026-12-29",
+    "creators": [
+      "Haney Jr., Vincent"
+    ],
+    "description": "<p>Open-access preprint combining (Part I) direct first-principles extraction of public STScI MAST JWST Level-3 x1dints.fits transmission spectra for temperate sub-Neptunes TOI-4336 A b (GO 4711) and TOI-1468 c (GO 3557), with strict separation between observed spectra and physical models and zero biosignature claims, and (Part II) root-cause technical forensics tracing a 76,044-92,584x VAR_RNOISE / 50.2-137.0x flux DQ=0 spike affecting 3/3 public F170LP;G235M SUB2048 NRS1 visits to single physical detector pixel NRS1 (971, 1892) and a 2022-2026 CRDS mask regression. Companion private software archive: 10.5281/zenodo.25666733; companion JWST CRDS Technical Note: 10.5281/zenodo.25761620 (STScI INC0229412).</p>"
+  }
+}

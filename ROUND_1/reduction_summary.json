@@ -1,0 +1,501 @@
+{
+  "created_utc": "2026-12-31T06:43:31.215447+00:00",
+  "pipeline": "Pipeline_A_ExactLD_CommonMode_AllanBeta",
+  "n_visits_reduced": 10,
+  "targets": {
+    "L 98-59 d": {
+      "n_visits": 4,
+      "visits": [
+        {
+          "obs_id": "jw01201-o311_t019_niriss_clear-gr700xd-substrip96",
+          "mode": "NIRISS/SOSS",
+          "channels": {
+            "NIS_ord1": {
+              "white_light": {
+                "depth_ppm": 2385.94,
+                "err_ppm": 335.17,
+                "t0_bjd": 2459942.293033,
+                "t0_offset_min": -2.21,
+                "t0_err_min": 0.17,
+                "red_chi2": 7.574,
+                "beta_allan": 2.023,
+                "rms_ppm": 127.3,
+                "photon_ppm": 46.3,
+                "n_ints_used": 1098,
+                "ecl_b_depth_ppm": null,
+                "ecl_b_err_ppm": null
+              },
+              "n_bins": 28,
+              "median_bin_err_ppm": 31.3
+            },
+            "NIS_ord2": {
+              "white_light": {
+                "depth_ppm": 1851.33,
+                "err_ppm": 6907.39,
+                "t0_bjd": 2459942.292431,
+                "t0_offset_min": -3.08,
+                "t0_err_min": 4.27,
+                "red_chi2": 0.318,
+                "beta_allan": 2.007,
+                "rms_ppm": 1609.9,
+                "photon_ppm": 2846.8,
+                "n_ints_used": 1098,
+                "ecl_b_depth_ppm": null,
+                "ecl_b_err_ppm": null
+              },
+              "n_bins": 4,
+              "median_bin_err_ppm": 1353.8
+            }
+          }
+        },
+        {
+          "obs_id": "jw01224-o001_t009_nirspec_f290lp-g395h-s1600a1-sub2048",
+          "mode": "NIRSpec/G395H",
+          "channels": {
+            "NRS1_ord-1": {
+              "white_light": {
+                "depth_ppm": 2527.4,
+                "err_ppm": 275.68,
+                "t0_bjd": 2460121.112457,
+                "t0_offset_min": 0.57,
+                "t0_err_min": 0.14,
+                "red_chi2": 1.804,
+                "beta_allan": 1.935,
+                "rms_ppm": 141.9,
+                "photon_ppm": 105.8,
+                "n_ints_used": 2101,
+                "ecl_b_depth_ppm": null,
+                "ecl_b_err_ppm": null
+              },
+              "n_bins": 14,
+              "median_bin_err_ppm": 37.3
+            },
+            "NRS2_ord-1": {
+              "white_light": {
+                "depth_ppm": 2248.24,
+                "err_ppm": 368.35,
+                "t0_bjd": 2460121.112497,
+                "t0_offset_min": 0.62,
+                "t0_err_min": 0.2,
+                "red_chi2": 0.819,
+                "beta_allan": 2.332,
+                "rms_ppm": 173.3,
+                "photon_ppm": 191.8,
+                "n_ints_used": 2114,
+                "ecl_b_depth_ppm": null,
+                "ecl_b_err_ppm": null
+              },
+              "n_bins": 22,
+              "median_bin_err_ppm": 50.6
+            }
+          }
+        },
+        {
+          "obs_id": "jw04098-o001_t001_niriss_clear-gr700xd-substrip96",
+          "mode": "NIRISS/SOSS",
+          "channels": {
+            "NIS_ord1": {
+              "white_light": {
+                "depth_ppm": 1424.74,
+                "err_ppm": 7015.76,
+                "t0_bjd": 2460307.38327,
+                "t0_offset_min": 4.29,
+                "t0_err_min": 5.17,
+                "red_chi2": 526.75,
+                "beta_allan": 1.0,
+                "rms_ppm": 6688.4,
+                "photon_ppm": 291.8,
+                "n_ints_used": 1098,
+                "ecl_b_depth_ppm": null,
+                "ecl_b_err_ppm": null
+              },
+              "n_bins": 28,
+              "median_bin_err_ppm": 2428.3
+            },
+            "NIS_ord2": {
+              "white_light": {
+                "depth_ppm": 2031.08,
+                "err_ppm": 7877.9,
+                "t0_bjd": 2460307.382364,
+                "t0_offset_min": 2.99,
+                "t0_err_min": 4.57,
+                "red_chi2": 1016.704,
+                "beta_allan": 1.0,
+                "rms_ppm": 6320.1,
+                "photon_ppm": 198.1,
+                "n_ints_used": 1098,
+                "ecl_b_depth_ppm": null,
+                "ecl_b_err_ppm": null
+              },
+              "n_bins": 4,
+              "median_bin_err_ppm": 253.3
+            }
+          }
+        },
+        {
+          "obs_id": "jw04098-o002_t011_nirspec_f290lp-g395h-s1600a1-sub2048",
+          "mode": "NIRSpec/G395H",
+          "channels": {
+            "NRS1_ord-1": {
+              "white_light": {
+                "depth_ppm": 2726.38,
+                "err_ppm": 389.56,
+                "t0_bjd": 2460381.887113,
+                "t0_offset_min": -0.67,
+                "t0_err_min": 0.17,
+                "red_chi2": 1.757,
+                "beta_allan": 2.281,
+                "rms_ppm": 149.8,
+                "photon_ppm": 113.1,
+                "n_ints_used": 2109,
+                "ecl_b_depth_ppm": null,
+                "ecl_b_err_ppm": null
+              },
+              "n_bins": 14,
+              "median_bin_err_ppm": 36.2
+            },
+            "NRS2_ord-1": {
+              "white_light": {
+                "depth_ppm": 2278.19,
+                "err_ppm": 412.4,
+                "t0_bjd": 2460381.887043,
+                "t0_offset_min": -0.77,
+                "t0_err_min": 0.23,
+                "red_chi2": 0.944,
+                "beta_allan": 2.476,
+                "rms_ppm": 183.9,
+                "photon_ppm": 189.5,
+                "n_ints_used": 2111,
+                "ecl_b_depth_ppm": null,
+                "ecl_b_err_ppm": null
+              },
+              "n_bins": 22,
+              "median_bin_err_ppm": 42.0
+            }
+          }
+        }
+      ]
+    },
+    "TOI-1468 c": {
+      "n_visits": 3,
+      "visits": [
+        {
+          "obs_id": "jw03557-o007_t005_niriss_clear-gr700xd-substrip256",
+          "mode": "NIRISS/SOSS",
+          "channels": {
+            "NIS_ord1": {
+              "white_light": {
+                "depth_ppm": 3048.28,
+                "err_ppm": 63.29,
+                "t0_bjd": 2460646.349912,
+                "t0_offset_min": -9.37,
+                "t0_err_min": 0.23,
+                "red_chi2": 5.996,
+                "beta_allan": 2.26,
+                "rms_ppm": 170.1,
+                "photon_ppm": 69.7,
+                "n_ints_used": 575,
+                "ecl_b_depth_ppm": null,
+                "ecl_b_err_ppm": null
+              },
+              "n_bins": 28,
+              "median_bin_err_ppm": 57.4
+            },
+            "NIS_ord2": {
+              "white_light": {
+                "depth_ppm": 3266.02,
+                "err_ppm": 134.58,
+                "t0_bjd": 2460646.349179,
+                "t0_offset_min": -10.42,
+                "t0_err_min": 0.47,
+                "red_chi2": 4.121,
+                "beta_allan": 1.611,
+                "rms_ppm": 505.2,
+                "photon_ppm": 249.1,
+                "n_ints_used": 575,
+                "ecl_b_depth_ppm": null,
+                "ecl_b_err_ppm": null
+              },
+              "n_bins": 4,
+              "median_bin_err_ppm": 95.5
+            },
+            "NIS_ord3": {
+              "white_light": {
+                "depth_ppm": 1153.81,
+                "err_ppm": 882.99,
+                "t0_bjd": 2460646.351825,
+                "t0_offset_min": -6.61,
+                "t0_err_min": 8.16,
+                "red_chi2": 7.087,
+                "beta_allan": 1.281,
+                "rms_ppm": 4488.8,
+                "photon_ppm": 1687.1,
+                "n_ints_used": 575,
+                "ecl_b_depth_ppm": null,
+                "ecl_b_err_ppm": null
+              },
+              "n_bins": 4,
+              "median_bin_err_ppm": 1177.4
+            }
+          }
+        },
+        {
+          "obs_id": "jw03557-o008_t005_nirspec_f290lp-g395h-s1600a1-sub2048",
+          "mode": "NIRSpec/G395H",
+          "channels": {
+            "NRS1_ord-1": {
+              "white_light": {
+                "depth_ppm": 3033.29,
+                "err_ppm": 51.9,
+                "t0_bjd": 2460506.558463,
+                "t0_offset_min": -8.15,
+                "t0_err_min": 0.18,
+                "red_chi2": 2.002,
+                "beta_allan": 2.416,
+                "rms_ppm": 196.4,
+                "photon_ppm": 139.1,
+                "n_ints_used": 1268,
+                "ecl_b_depth_ppm": null,
+                "ecl_b_err_ppm": null
+              },
+              "n_bins": 14,
+              "median_bin_err_ppm": 41.4
+            },
+            "NRS2_ord-1": {
+              "white_light": {
+                "depth_ppm": 3003.42,
+                "err_ppm": 70.21,
+                "t0_bjd": 2460506.558198,
+                "t0_offset_min": -8.53,
+                "t0_err_min": 0.25,
+                "red_chi2": 0.923,
+                "beta_allan": 2.689,
+                "rms_ppm": 230.1,
+                "photon_ppm": 239.9,
+                "n_ints_used": 1269,
+                "ecl_b_depth_ppm": null,
+                "ecl_b_err_ppm": null
+              },
+              "n_bins": 22,
+              "median_bin_err_ppm": 54.1
+            }
+          }
+        },
+        {
+          "obs_id": "jw03557-o009_t005_miri_p750l-slitlessprism",
+          "mode": "MIRI/LRS",
+          "channels": {
+            "MIRIMAGE_ord1": {
+              "white_light": {
+                "depth_ppm": 3018.63,
+                "err_ppm": 153.11,
+                "t0_bjd": 2460553.15656,
+                "t0_offset_min": -7.19,
+                "t0_err_min": 0.27,
+                "red_chi2": 3.267,
+                "beta_allan": 1.104,
+                "rms_ppm": 1066.9,
+                "photon_ppm": 590.2,
+                "n_ints_used": 4206,
+                "ecl_b_depth_ppm": 186.94,
+                "ecl_b_err_ppm": 89.28
+              },
+              "n_bins": 14,
+              "median_bin_err_ppm": 92.5
+            }
+          }
+        }
+      ]
+    },
+    "TOI-700 d": {
+      "n_visits": 1,
+      "visits": [
+        {
+          "obs_id": "jw06193-o001_t001_niriss_clear-gr700xd-substrip256",
+          "mode": "NIRISS/SOSS",
+          "channels": {
+            "NIS_ord1": {
+              "white_light": {
+                "depth_ppm": 667.91,
+                "err_ppm": 23.26,
+                "t0_bjd": 2460763.016423,
+                "t0_offset_min": 0.44,
+                "t0_err_min": 0.81,
+                "red_chi2": 6.058,
+                "beta_allan": 2.434,
+                "rms_ppm": 146.3,
+                "photon_ppm": 59.4,
+                "n_ints_used": 1178,
+                "ecl_b_depth_ppm": null,
+                "ecl_b_err_ppm": null
+              },
+              "n_bins": 28,
+              "median_bin_err_ppm": 30.2
+            },
+            "NIS_ord2": {
+              "white_light": {
+                "depth_ppm": 685.06,
+                "err_ppm": 43.06,
+                "t0_bjd": 2460763.010166,
+                "t0_offset_min": -8.57,
+                "t0_err_min": 1.43,
+                "red_chi2": 3.812,
+                "beta_allan": 1.797,
+                "rms_ppm": 366.8,
+                "photon_ppm": 187.6,
+                "n_ints_used": 1178,
+                "ecl_b_depth_ppm": null,
+                "ecl_b_err_ppm": null
+              },
+              "n_bins": 4,
+              "median_bin_err_ppm": 62.2
+            },
+            "NIS_ord3": {
+              "white_light": {
+                "depth_ppm": 543.01,
+                "err_ppm": 247.52,
+                "t0_bjd": 2460763.018098,
+                "t0_offset_min": 2.85,
+                "t0_err_min": 10.95,
+                "red_chi2": 7.443,
+                "beta_allan": 1.056,
+                "rms_ppm": 3594.2,
+                "photon_ppm": 1315.7,
+                "n_ints_used": 1178,
+                "ecl_b_depth_ppm": null,
+                "ecl_b_err_ppm": null
+              },
+              "n_bins": 4,
+              "median_bin_err_ppm": 863.8
+            }
+          }
+        }
+      ]
+    },
+    "WASP-39 b": {
+      "n_visits": 2,
+      "visits": [
+        {
+          "obs_id": "jw01366-o001_t001_niriss_clear-gr700xd-substrip256",
+          "mode": "NIRISS/SOSS",
+          "channels": {
+            "NIS_ord1": {
+              "white_light": {
+                "depth_ppm": 21005.56,
+                "err_ppm": 38.83,
+                "t0_bjd": 2459787.556593,
+                "t0_offset_min": -21.41,
+                "t0_err_min": 0.05,
+                "red_chi2": 5.82,
+                "beta_allan": 1.977,
+                "rms_ppm": 161.2,
+                "photon_ppm": 67.1,
+                "n_ints_used": 534,
+                "ecl_b_depth_ppm": null,
+                "ecl_b_err_ppm": null
+              },
+              "n_bins": 28,
+              "median_bin_err_ppm": 69.0
+            },
+            "NIS_ord2": {
+              "white_light": {
+                "depth_ppm": 20841.35,
+                "err_ppm": 62.92,
+                "t0_bjd": 2459787.556396,
+                "t0_offset_min": -21.7,
+                "t0_err_min": 0.09,
+                "red_chi2": 4.235,
+                "beta_allan": 2.15,
+                "rms_ppm": 241.3,
+                "photon_ppm": 117.6,
+                "n_ints_used": 532,
+                "ecl_b_depth_ppm": null,
+                "ecl_b_err_ppm": null
+              },
+              "n_bins": 4,
+              "median_bin_err_ppm": 59.5
+            },
+            "NIS_ord3": {
+              "white_light": {
+                "depth_ppm": 13876.53,
+                "err_ppm": 989.11,
+                "t0_bjd": 2459787.55197,
+                "t0_offset_min": -28.07,
+                "t0_err_min": 2.15,
+                "red_chi2": 11.037,
+                "beta_allan": 2.34,
+                "rms_ppm": 3666.3,
+                "photon_ppm": 1104.6,
+                "n_ints_used": 533,
+                "ecl_b_depth_ppm": null,
+                "ecl_b_err_ppm": null
+              },
+              "n_bins": 4,
+              "median_bin_err_ppm": 994.7
+            }
+          }
+        },
+        {
+          "obs_id": "jw01366-o003_t001_nirspec_f290lp-g395h-s1600a1-sub2048",
+          "mode": "NIRSpec/G395H",
+          "channels": {
+            "NRS1_ord-1": {
+              "white_light": {
+                "depth_ppm": 21014.65,
+                "err_ppm": 406.32,
+                "t0_bjd": 2459791.613018,
+                "t0_offset_min": -19.79,
+                "t0_err_min": 0.54,
+                "red_chi2": 35.323,
+                "beta_allan": 3.5,
+                "rms_ppm": 862.5,
+                "photon_ppm": 146.6,
+                "n_ints_used": 439,
+                "ecl_b_depth_ppm": null,
+                "ecl_b_err_ppm": null
+              },
+              "n_bins": 14,
+              "median_bin_err_ppm": 84.0
+            },
+            "NRS2_ord-1": {
+              "white_light": {
+                "depth_ppm": 21180.11,
+                "err_ppm": 331.02,
+                "t0_bjd": 2459791.612915,
+                "t0_offset_min": -19.93,
+                "t0_err_min": 0.44,
+                "red_chi2": 11.694,
+                "beta_allan": 3.479,
+                "rms_ppm": 716.7,
+                "photon_ppm": 212.7,
+                "n_ints_used": 457,
+                "ecl_b_depth_ppm": null,
+                "ecl_b_err_ppm": null
+              },
+              "n_bins": 22,
+              "median_bin_err_ppm": 91.5
+            }
+          }
+        }
+      ]
+    }
+  },
+  "l98_59d_g395h_repeatability_v1_vs_v2": {
+    "NRS1_ord-1": {
+      "n_bins": 14,
+      "mean_offset_v1_minus_v2_ppm": 100.8,
+      "shape_diff_chi2": 6.5,
+      "dof": 13,
+      "shape_diff_red_chi2": 0.5,
+      "pearson_r_v1_v2": 0.09
+    },
+    "NRS2_ord-1": {
+      "n_bins": 22,
+      "mean_offset_v1_minus_v2_ppm": 95.9,
+      "shape_diff_chi2": 18.6,
+      "dof": 21,
+      "shape_diff_red_chi2": 0.886,
+      "pearson_r_v1_v2": -0.0
+    }
+  }
+}

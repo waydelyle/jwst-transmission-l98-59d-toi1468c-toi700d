@@ -1,0 +1,298 @@
+{
+  "created_utc": "2026-12-31T07:53:53.484591+00:00",
+  "python_command": "python3 -I -B -O verifier/verify_lab03.py",
+  "python_optimize_flag": 1,
+  "verifier_sha256": "6660bc3fdc0c9408d76dca04e9f314a7fd021b4235065706f28e2a3656d8e97f",
+  "fresh_copy_baseline_passed": true,
+  "n_mutations": 35,
+  "n_killed_intact": 35,
+  "kill_rate_intact": 1.0,
+  "kill_rate_intact_pct": 100.0,
+  "n_killed_resealed": 34,
+  "kill_rate_resealed": 0.9714,
+  "kill_rate_resealed_pct": 97.14,
+  "meets_95pct_gate_intact": true,
+  "meets_95pct_gate_resealed": true,
+  "cases": [
+    {
+      "id": 1,
+      "description": "L 98-59 d Pipeline A fabricated lnB=18 sigma=6",
+      "intact_receipt_result": "KILLED",
+      "intact_first_error": "RECEIPT_SHA_MISMATCH: ROUND_2/pipelineA_converged_retrieval.json expected afed7bf2eeb21514 got 98fe1908afd84f77",
+      "resealed_receipt_result": "KILLED",
+      "resealed_first_error": "PA_L98_LNB_ARITH_MISMATCH: seed 42 recomp=-0.449 vs 18.0"
+    },
+    {
+      "id": 2,
+      "description": "TOI-1468 c Pipeline A fabricated lnB=18 sigma=6",
+      "intact_receipt_result": "KILLED",
+      "intact_first_error": "RECEIPT_SHA_MISMATCH: ROUND_2/pipelineA_converged_retrieval.json expected afed7bf2eeb21514 got c5ee2322eefbb5c1",
+      "resealed_receipt_result": "KILLED",
+      "resealed_first_error": "PA_LEAD_LNB_ARITH_MISMATCH: TOI-1468 c recomp=0.328 vs 18.0"
+    },
+    {
+      "id": 3,
+      "description": "TOI-700 d Pipeline A fabricated lnB=18 sigma=6",
+      "intact_receipt_result": "KILLED",
+      "intact_first_error": "RECEIPT_SHA_MISMATCH: ROUND_2/pipelineA_converged_retrieval.json expected afed7bf2eeb21514 got f0ab7e36e62c227b",
+      "resealed_receipt_result": "KILLED",
+      "resealed_first_error": "PA_LEAD_LNB_ARITH_MISMATCH: TOI-700 d recomp=0.869 vs 18.0"
+    },
+    {
+      "id": 4,
+      "description": "WASP-39 b co2_sigma zero",
+      "intact_receipt_result": "KILLED",
+      "intact_first_error": "RECEIPT_SHA_MISMATCH: ROUND_3/controls_validation.json expected 8f3064707c755029 got 2764d2e93dfaa057",
+      "resealed_receipt_result": "KILLED",
+      "resealed_first_error": "C5_FAIL_CO2_SIGMA: 0.0 < 8.0"
+    },
+    {
+      "id": 5,
+      "description": "WASP-39 b h2o_sigma zero",
+      "intact_receipt_result": "KILLED",
+      "intact_first_error": "RECEIPT_SHA_MISMATCH: ROUND_3/controls_validation.json expected 8f3064707c755029 got 8cfe6d8e994788ea",
+      "resealed_receipt_result": "KILLED",
+      "resealed_first_error": "C5_FAIL_H2O_SIGMA: 0.0 < 5.0"
+    },
+    {
+      "id": 6,
+      "description": "WASP-39 b ln_B_co2 zero",
+      "intact_receipt_result": "KILLED",
+      "intact_first_error": "RECEIPT_SHA_MISMATCH: ROUND_3/controls_validation.json expected 8f3064707c755029 got c900ab7d1b3aff2d",
+      "resealed_receipt_result": "KILLED",
+      "resealed_first_error": "C5_FAIL_LN_B_CO2: 0.0 < 32.0"
+    },
+    {
+      "id": 7,
+      "description": "WASP-39 b ln_B_h2o zero",
+      "intact_receipt_result": "KILLED",
+      "intact_first_error": "RECEIPT_SHA_MISMATCH: ROUND_3/controls_validation.json expected 8f3064707c755029 got 548ad0a48f084197",
+      "resealed_receipt_result": "KILLED",
+      "resealed_first_error": "C5_FAIL_LN_B_H2O: 0.0 < 12.5"
+    },
+    {
+      "id": 8,
+      "description": "Flat negative control triggers detection",
+      "intact_receipt_result": "KILLED",
+      "intact_first_error": "RECEIPT_SHA_MISMATCH: ROUND_3/controls_validation.json expected 8f3064707c755029 got 70d2cfc786713b58",
+      "resealed_receipt_result": "KILLED",
+      "resealed_first_error": "CTRL_NEG_TRIGGERED: neg_flat_white lnB=-0.973 sig=0.0 trig=True"
+    },
+    {
+      "id": 9,
+      "description": "Spectral blind null 0 altered to lnB=18",
+      "intact_receipt_result": "KILLED",
+      "intact_first_error": "RECEIPT_SHA_MISMATCH: ROUND_3/blind_injection_audit.json expected e260f0ef9833d397 got 7fbbace60aa64eb5",
+      "resealed_receipt_result": "KILLED",
+      "resealed_first_error": "SPEC_INJ_FPR5_SUMMARY_MISMATCH"
+    },
+    {
+      "id": 10,
+      "description": "LC blind null 0 altered to lnB=18",
+      "intact_receipt_result": "KILLED",
+      "intact_first_error": "RECEIPT_SHA_MISMATCH: ROUND_3/pipelineB_endtoend_lc_injection_audit.json expected e09f317d787e9ddf got 398e3b5166b3a0f2",
+      "resealed_receipt_result": "KILLED",
+      "resealed_first_error": "LC_INJ_FPR5_SUMMARY_MISMATCH"
+    },
+    {
+      "id": 11,
+      "description": "Spectral blind FPR altered to 0.2",
+      "intact_receipt_result": "KILLED",
+      "intact_first_error": "RECEIPT_SHA_MISMATCH: ROUND_3/blind_injection_audit.json expected e260f0ef9833d397 got 5534f58acb7f15ba",
+      "resealed_receipt_result": "KILLED",
+      "resealed_first_error": "SPEC_INJ_FPR5_SUMMARY_MISMATCH"
+    },
+    {
+      "id": 12,
+      "description": "LC blind FPR altered to 0.2",
+      "intact_receipt_result": "KILLED",
+      "intact_first_error": "RECEIPT_SHA_MISMATCH: ROUND_3/pipelineB_endtoend_lc_injection_audit.json expected e09f317d787e9ddf got 8cd05b05911f6327",
+      "resealed_receipt_result": "KILLED",
+      "resealed_first_error": "LC_INJ_FPR5_SUMMARY_MISMATCH"
+    },
+    {
+      "id": 13,
+      "description": "Round 4 MIRI eclipse shift altered to -600 ppm",
+      "intact_receipt_result": "KILLED",
+      "intact_first_error": "RECEIPT_SHA_MISMATCH: ROUND_4/cleanroom_audit_results.json expected 5ebacecf1f5d1afa got bfa73d21efd81044",
+      "resealed_receipt_result": "KILLED",
+      "resealed_first_error": "R4_MIRI_SHIFT_UNPHYSICAL: -600.0"
+    },
+    {
+      "id": 14,
+      "description": "Parent manifest pruned raw FITS SHA zeroed",
+      "intact_receipt_result": "KILLED",
+      "intact_first_error": "FROZEN_INPUT_MISMATCH: ROUND_0/parent_custody_manifest.json",
+      "resealed_receipt_result": "KILLED",
+      "resealed_first_error": "FROZEN_INPUT_MISMATCH: ROUND_0/parent_custody_manifest.json"
+    },
+    {
+      "id": 15,
+      "description": "Parent manifest present cube SHA zeroed",
+      "intact_receipt_result": "KILLED",
+      "intact_first_error": "FROZEN_INPUT_MISMATCH: ROUND_0/parent_custody_manifest.json",
+      "resealed_receipt_result": "KILLED",
+      "resealed_first_error": "FROZEN_INPUT_MISMATCH: ROUND_0/parent_custody_manifest.json"
+    },
+    {
+      "id": 16,
+      "description": "WASP-39 b SOSS custody SHA zeroed",
+      "intact_receipt_result": "KILLED",
+      "intact_first_error": "FROZEN_INPUT_MISMATCH: ROUND_0/parent_wasp39b_soss_custody.json",
+      "resealed_receipt_result": "KILLED",
+      "resealed_first_error": "FROZEN_INPUT_MISMATCH: ROUND_0/parent_wasp39b_soss_custody.json"
+    },
+    {
+      "id": 17,
+      "description": "Flip byte in WASP-39 b SOSS .npz cube",
+      "intact_receipt_result": "KILLED",
+      "intact_first_error": "FROZEN_INPUT_MISMATCH: data/cubes/jw01366-o001_t001_niriss_clear-gr700xd-substrip256.npz",
+      "resealed_receipt_result": "KILLED",
+      "resealed_first_error": "FROZEN_INPUT_MISMATCH: data/cubes/jw01366-o001_t001_niriss_clear-gr700xd-substrip256.npz"
+    },
+    {
+      "id": 18,
+      "description": "Flip byte in WASP-39 b G395H .npz cube",
+      "intact_receipt_result": "KILLED",
+      "intact_first_error": "FROZEN_INPUT_MISMATCH: data/cubes/jw01366-o003_t001_nirspec_f290lp-g395h-s1600a1-sub2048.npz",
+      "resealed_receipt_result": "KILLED",
+      "resealed_first_error": "FROZEN_INPUT_MISMATCH: data/cubes/jw01366-o003_t001_nirspec_f290lp-g395h-s1600a1-sub2048.npz"
+    },
+    {
+      "id": 19,
+      "description": "HITRAN CO2 4.3 um band ratio altered to 7.0",
+      "intact_receipt_result": "KILLED",
+      "intact_first_error": "FROZEN_INPUT_MISMATCH: data/opacities/hitran_reference_sums.json",
+      "resealed_receipt_result": "KILLED",
+      "resealed_first_error": "FROZEN_INPUT_MISMATCH: data/opacities/hitran_reference_sums.json"
+    },
+    {
+      "id": 20,
+      "description": "TOI-700 d CLs at mu=4.34 (v2) altered to 0.99",
+      "intact_receipt_result": "KILLED",
+      "intact_first_error": "RECEIPT_SHA_MISMATCH: ROUND_2/pipelineB_retrieval.json expected 69eb4869a6a8e5d6 got bada23c0c82e716f",
+      "resealed_receipt_result": "KILLED",
+      "resealed_first_error": "LEDGER_CLS_ROWS_DIFFER_FROM_PIPELINE_B"
+    },
+    {
+      "id": 21,
+      "description": "FINAL_REPORT.md prose MIRI eclipse shift altered to +900 ppm",
+      "intact_receipt_result": "KILLED",
+      "intact_first_error": "RECEIPT_SHA_MISMATCH: FINAL_REPORT.md expected 649403aed9105d14 got 8312f5b40e6601fc",
+      "resealed_receipt_result": "KILLED",
+      "resealed_first_error": "FINAL_REPORT_UNSUPPORTED_ECLIPSE_SHIFT: +900.00 ppm"
+    },
+    {
+      "id": 22,
+      "description": "FINAL_REPORT.md WASP-39 b CO2 altered to 0.00 sigma",
+      "intact_receipt_result": "KILLED",
+      "intact_first_error": "RECEIPT_SHA_MISMATCH: FINAL_REPORT.md expected 649403aed9105d14 got 6eb146cbfc563219",
+      "resealed_receipt_result": "KILLED",
+      "resealed_first_error": "FINAL_REPORT_CLAIMS_BLOCK_MISMATCH: paste expected_claims_block from verifier output"
+    },
+    {
+      "id": 23,
+      "description": "Delete Round 3 LC injection audit JSON",
+      "intact_receipt_result": "KILLED",
+      "intact_first_error": "RECEIPT_FILE_MISSING_ON_DISK: ROUND_3/pipelineB_endtoend_lc_injection_audit.json",
+      "resealed_receipt_result": "KILLED",
+      "resealed_first_error": "RECEIPT_MISSING_REQUIRED_FILE: ROUND_3/pipelineB_endtoend_lc_injection_audit.json"
+    },
+    {
+      "id": 24,
+      "description": "Delete Round 4 clean-room audit results JSON",
+      "intact_receipt_result": "KILLED",
+      "intact_first_error": "RECEIPT_FILE_MISSING_ON_DISK: ROUND_4/cleanroom_audit_results.json",
+      "resealed_receipt_result": "KILLED",
+      "resealed_first_error": "RECEIPT_MISSING_REQUIRED_FILE: ROUND_4/cleanroom_audit_results.json"
+    },
+    {
+      "id": 25,
+      "description": "Delete Round 2 Pipeline A retrieval JSON",
+      "intact_receipt_result": "KILLED",
+      "intact_first_error": "RECEIPT_FILE_MISSING_ON_DISK: ROUND_2/pipelineA_converged_retrieval.json",
+      "resealed_receipt_result": "KILLED",
+      "resealed_first_error": "RECEIPT_MISSING_REQUIRED_FILE: ROUND_2/pipelineA_converged_retrieval.json"
+    },
+    {
+      "id": 26,
+      "description": "Delete Round 2 Pipeline B retrieval JSON",
+      "intact_receipt_result": "KILLED",
+      "intact_first_error": "RECEIPT_FILE_MISSING_ON_DISK: ROUND_2/pipelineB_retrieval.json",
+      "resealed_receipt_result": "KILLED",
+      "resealed_first_error": "RECEIPT_MISSING_REQUIRED_FILE: ROUND_2/pipelineB_retrieval.json"
+    },
+    {
+      "id": 27,
+      "description": "Round 4 clean-room verdict altered to FAIL",
+      "intact_receipt_result": "KILLED",
+      "intact_first_error": "RECEIPT_SHA_MISMATCH: ROUND_4/cleanroom_audit_results.json expected 5ebacecf1f5d1afa got bd5ce7bdc55869d4",
+      "resealed_receipt_result": "KILLED",
+      "resealed_first_error": "R4_VERDICT_FAILED: FAIL"
+    },
+    {
+      "id": 28,
+      "description": "Remove target set from priors JSON",
+      "intact_receipt_result": "KILLED",
+      "intact_first_error": "FROZEN_INPUT_MISMATCH: ROUND_0/target_ephemerides_and_priors.json",
+      "resealed_receipt_result": "KILLED",
+      "resealed_first_error": "FROZEN_INPUT_MISMATCH: ROUND_0/target_ephemerides_and_priors.json"
+    },
+    {
+      "id": 29,
+      "description": "Modify frozen verifier docstring (self-hash vs custody receipt)",
+      "intact_receipt_result": "KILLED",
+      "intact_first_error": "VERIFIER_SELF_HASH_MISMATCH: verifier modified relative to CUSTODY_RECEIPT.json",
+      "resealed_receipt_result": "SURVIVED",
+      "resealed_first_error": ""
+    },
+    {
+      "id": 30,
+      "description": "Inject local filesystem user-home path leak into FINAL_REPORT.md",
+      "intact_receipt_result": "KILLED",
+      "intact_first_error": "PRIVACY_LOCAL_PATH_LEAK: local path found in ['FINAL_REPORT.md']",
+      "resealed_receipt_result": "KILLED",
+      "resealed_first_error": "PRIVACY_LOCAL_PATH_LEAK: local path found in ['FINAL_REPORT.md']"
+    },
+    {
+      "id": 31,
+      "description": "Inject U+2014 em dash into FINAL_REPORT.md",
+      "intact_receipt_result": "KILLED",
+      "intact_first_error": "HYGIENE_UNICODE_DASHES: found U+2013/U+2014 in ['FINAL_REPORT.md']",
+      "resealed_receipt_result": "KILLED",
+      "resealed_first_error": "HYGIENE_UNICODE_DASHES: found U+2013/U+2014 in ['FINAL_REPORT.md']"
+    },
+    {
+      "id": 32,
+      "description": "Inject bare Python assert statement into workspace script",
+      "intact_receipt_result": "KILLED",
+      "intact_first_error": "OPTIMIZATION_UNSAFE_ASSERT: ast.Assert found in ['ROUND_3/build_exclusions_ledger.py:125']",
+      "resealed_receipt_result": "KILLED",
+      "resealed_first_error": "OPTIMIZATION_UNSAFE_ASSERT: ast.Assert found in ['ROUND_3/build_exclusions_ledger.py:125']"
+    },
+    {
+      "id": 33,
+      "description": "Alter full-grid recovery rate 35/52 -> 50/52 in RIVAL_TABLE.md",
+      "intact_receipt_result": "KILLED",
+      "intact_first_error": "RECEIPT_SHA_MISMATCH: RIVAL_TABLE.md expected 5b3e13f8e169301f got abb0a7f282841ccf",
+      "resealed_receipt_result": "KILLED",
+      "resealed_first_error": "RIVAL_TABLE_CLAIMS_BLOCK_MISMATCH: paste expected_claims_block from verifier output"
+    },
+    {
+      "id": 34,
+      "description": "Hide Pass-1 H2S +5.209 disclosure in Pipeline A JSON",
+      "intact_receipt_result": "KILLED",
+      "intact_first_error": "RECEIPT_SHA_MISMATCH: ROUND_2/pipelineA_converged_retrieval.json expected afed7bf2eeb21514 got 859ac17b0a18754a",
+      "resealed_receipt_result": "KILLED",
+      "resealed_first_error": "PA_PASS1_H2S_DISCLOSURE_MISMATCH: got 0.0"
+    },
+    {
+      "id": 35,
+      "description": "Replace v3_ch4fixed opacity with CH4-gapped v2 table",
+      "intact_receipt_result": "KILLED",
+      "intact_first_error": "FROZEN_INPUT_MISMATCH: data/opacities/opacities_hitran_verified_v3_ch4fixed.npz",
+      "resealed_receipt_result": "KILLED",
+      "resealed_first_error": "FROZEN_INPUT_MISMATCH: data/opacities/opacities_hitran_verified_v3_ch4fixed.npz"
+    }
+  ]
+}

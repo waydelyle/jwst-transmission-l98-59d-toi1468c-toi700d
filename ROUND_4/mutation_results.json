@@ -1,0 +1,1235 @@
+{
+  "cases": [
+    {
+      "altered_sha": "84d9648bfdb5aa8192145e4c2bc284479a7a853233beaeac572170cbf4359c5a",
+      "file": "ROUND_2/pipelineA_converged_retrieval.json",
+      "id": 1,
+      "intact": {
+        "errors": [
+          "PA_L98_LNB_ARITH_MISMATCH",
+          "RECEIPT_SHA_MISMATCH",
+          "RECEIPT_SIZE_MISMATCH"
+        ],
+        "exit_code": 1,
+        "killed": true
+      },
+      "mutation": "L 98-59 d spurious detection",
+      "original_sha": "afed7bf2eeb21514b34ab6beedeed5cc489c12fdf1d96682e813b47cfa57839c",
+      "resealed": {
+        "errors": [
+          "PA_L98_LNB_ARITH_MISMATCH"
+        ],
+        "exit_code": 1,
+        "killed": true
+      }
+    },
+    {
+      "altered_sha": "277ee75f14ed02334cff50a40d44b47331b424ca5e66fea72c73dfc6926f38b2",
+      "file": "ROUND_2/pipelineA_converged_retrieval.json",
+      "id": 2,
+      "intact": {
+        "errors": [
+          "PA_LEAD_LNB_ARITH_MISMATCH",
+          "PA_LEAD_SIGMA_MISMATCH",
+          "RECEIPT_SHA_MISMATCH",
+          "RECEIPT_SIZE_MISMATCH"
+        ],
+        "exit_code": 1,
+        "killed": true
+      },
+      "mutation": "TOI-1468 c spurious detection",
+      "original_sha": "afed7bf2eeb21514b34ab6beedeed5cc489c12fdf1d96682e813b47cfa57839c",
+      "resealed": {
+        "errors": [
+          "PA_LEAD_LNB_ARITH_MISMATCH",
+          "PA_LEAD_SIGMA_MISMATCH"
+        ],
+        "exit_code": 1,
+        "killed": true
+      }
+    },
+    {
+      "altered_sha": "cc3bc6f850478504774ddab29bfa26d22718599933941b50a0b99fe678963403",
+      "file": "ROUND_2/pipelineA_converged_retrieval.json",
+      "id": 3,
+      "intact": {
+        "errors": [
+          "PA_LEAD_LNB_ARITH_MISMATCH",
+          "PA_LEAD_SIGMA_MISMATCH",
+          "RECEIPT_SHA_MISMATCH",
+          "RECEIPT_SIZE_MISMATCH"
+        ],
+        "exit_code": 1,
+        "killed": true
+      },
+      "mutation": "TOI-700 d spurious detection",
+      "original_sha": "afed7bf2eeb21514b34ab6beedeed5cc489c12fdf1d96682e813b47cfa57839c",
+      "resealed": {
+        "errors": [
+          "PA_LEAD_LNB_ARITH_MISMATCH",
+          "PA_LEAD_SIGMA_MISMATCH"
+        ],
+        "exit_code": 1,
+        "killed": true
+      }
+    },
+    {
+      "altered_sha": "01d3b9d74621bdaf74668becf58bd0a5fdc5db1facd3ce0dc9dddcb666bffb3d",
+      "file": "ROUND_3/controls_validation.json",
+      "id": 4,
+      "intact": {
+        "errors": [
+          "C5_CO2_SIGMA_LNB_INCONSISTENT",
+          "C5_FAIL_CO2_SIGMA",
+          "FINAL_REPORT_CLAIMS_BLOCK_MISMATCH",
+          "RECEIPT_SHA_MISMATCH",
+          "RECEIPT_SIZE_MISMATCH",
+          "RIVAL_TABLE_CLAIMS_BLOCK_MISMATCH"
+        ],
+        "exit_code": 1,
+        "killed": true
+      },
+      "mutation": "Zero WASP co2_sigma",
+      "original_sha": "8f3064707c75502946d544d2f20a90de14976108c3658488ff2d71160d79fe5c",
+      "resealed": {
+        "errors": [
+          "C5_CO2_SIGMA_LNB_INCONSISTENT",
+          "C5_FAIL_CO2_SIGMA",
+          "FINAL_REPORT_CLAIMS_BLOCK_MISMATCH",
+          "RIVAL_TABLE_CLAIMS_BLOCK_MISMATCH"
+        ],
+        "exit_code": 1,
+        "killed": true
+      }
+    },
+    {
+      "altered_sha": "1e90e464723391da45cb2d5b327cec31995c1b49c897b79e2147738acc299051",
+      "file": "ROUND_3/controls_validation.json",
+      "id": 5,
+      "intact": {
+        "errors": [
+          "C5_FAIL_H2O_SIGMA",
+          "C5_H2O_SIGMA_LNB_INCONSISTENT",
+          "FINAL_REPORT_CLAIMS_BLOCK_MISMATCH",
+          "RECEIPT_SHA_MISMATCH",
+          "RECEIPT_SIZE_MISMATCH",
+          "RIVAL_TABLE_CLAIMS_BLOCK_MISMATCH"
+        ],
+        "exit_code": 1,
+        "killed": true
+      },
+      "mutation": "Zero WASP h2o_sigma",
+      "original_sha": "8f3064707c75502946d544d2f20a90de14976108c3658488ff2d71160d79fe5c",
+      "resealed": {
+        "errors": [
+          "C5_FAIL_H2O_SIGMA",
+          "C5_H2O_SIGMA_LNB_INCONSISTENT",
+          "FINAL_REPORT_CLAIMS_BLOCK_MISMATCH",
+          "RIVAL_TABLE_CLAIMS_BLOCK_MISMATCH"
+        ],
+        "exit_code": 1,
+        "killed": true
+      }
+    },
+    {
+      "altered_sha": "aae0447558d91f067bda876e9f5caff83757d2cd8bffa4c1a77ec6159939d320",
+      "file": "ROUND_3/controls_validation.json",
+      "id": 6,
+      "intact": {
+        "errors": [
+          "C5_CO2_SIGMA_LNB_INCONSISTENT",
+          "C5_FAIL_LN_B_CO2",
+          "RECEIPT_SHA_MISMATCH",
+          "RECEIPT_SIZE_MISMATCH"
+        ],
+        "exit_code": 1,
+        "killed": true
+      },
+      "mutation": "Zero WASP ln_B_co2",
+      "original_sha": "8f3064707c75502946d544d2f20a90de14976108c3658488ff2d71160d79fe5c",
+      "resealed": {
+        "errors": [
+          "C5_CO2_SIGMA_LNB_INCONSISTENT",
+          "C5_FAIL_LN_B_CO2"
+        ],
+        "exit_code": 1,
+        "killed": true
+      }
+    },
+    {
+      "altered_sha": "d3b34b2147e8b7f0d0280869338a5f0c9e87a30b4713566e82053b73b104beba",
+      "file": "ROUND_3/controls_validation.json",
+      "id": 7,
+      "intact": {
+        "errors": [
+          "C5_FAIL_LN_B_H2O",
+          "C5_H2O_SIGMA_LNB_INCONSISTENT",
+          "RECEIPT_SHA_MISMATCH",
+          "RECEIPT_SIZE_MISMATCH"
+        ],
+        "exit_code": 1,
+        "killed": true
+      },
+      "mutation": "Zero WASP ln_B_h2o",
+      "original_sha": "8f3064707c75502946d544d2f20a90de14976108c3658488ff2d71160d79fe5c",
+      "resealed": {
+        "errors": [
+          "C5_FAIL_LN_B_H2O",
+          "C5_H2O_SIGMA_LNB_INCONSISTENT"
+        ],
+        "exit_code": 1,
+        "killed": true
+      }
+    },
+    {
+      "altered_sha": "2d559fa313481acc730b909c38e233a5c4f48caf5cad3f16f4133ce50ff5f987",
+      "file": "ROUND_3/controls_validation.json",
+      "id": 8,
+      "intact": {
+        "errors": [
+          "CTRL_NEG_TRIGGERED",
+          "RECEIPT_SHA_MISMATCH",
+          "RECEIPT_SIZE_MISMATCH"
+        ],
+        "exit_code": 1,
+        "killed": true
+      },
+      "mutation": "Negative control fires",
+      "original_sha": "8f3064707c75502946d544d2f20a90de14976108c3658488ff2d71160d79fe5c",
+      "resealed": {
+        "errors": [
+          "CTRL_NEG_TRIGGERED"
+        ],
+        "exit_code": 1,
+        "killed": true
+      }
+    },
+    {
+      "altered_sha": "32fe0fafe43a7ce2ab1c534faf25ba834e98a8567117e91d933fd8e5aff8d9c3",
+      "file": "ROUND_3/blind_injection_audit.json",
+      "id": 9,
+      "intact": {
+        "errors": [
+          "C4_COUNTS_DIFFER_FROM_SPEC",
+          "FINAL_REPORT_CLAIMS_BLOCK_MISMATCH",
+          "LEDGER_RECOVERY_RATES_MISMATCH",
+          "RECEIPT_SHA_MISMATCH",
+          "RECEIPT_SIZE_MISMATCH",
+          "RIVAL_TABLE_CLAIMS_BLOCK_MISMATCH",
+          "SPEC_INJ_FPR3_SUMMARY_MISMATCH",
+          "SPEC_INJ_FPR5_SUMMARY_MISMATCH"
+        ],
+        "exit_code": 1,
+        "killed": true
+      },
+      "mutation": "False null detection",
+      "original_sha": "e260f0ef9833d39753fe62aa851b2a5d5b1ae010316e22b25a2b72bfab0ce705",
+      "resealed": {
+        "errors": [
+          "C4_COUNTS_DIFFER_FROM_SPEC",
+          "FINAL_REPORT_CLAIMS_BLOCK_MISMATCH",
+          "LEDGER_RECOVERY_RATES_MISMATCH",
+          "RIVAL_TABLE_CLAIMS_BLOCK_MISMATCH",
+          "SPEC_INJ_FPR3_SUMMARY_MISMATCH",
+          "SPEC_INJ_FPR5_SUMMARY_MISMATCH"
+        ],
+        "exit_code": 1,
+        "killed": true
+      }
+    },
+    {
+      "altered_sha": "886e24191cd64ecf372915f5ec5c68e7524430602e4e774abda953c8c0a63775",
+      "file": "ROUND_3/pipelineB_endtoend_lc_injection_audit.json",
+      "id": 10,
+      "intact": {
+        "errors": [
+          "C4_COUNTS_DIFFER_FROM_SPEC",
+          "FINAL_REPORT_CLAIMS_BLOCK_MISMATCH",
+          "LC_INJ_FPR3_SUMMARY_MISMATCH",
+          "LC_INJ_FPR5_SUMMARY_MISMATCH",
+          "LEDGER_RECOVERY_RATES_MISMATCH",
+          "RECEIPT_SHA_MISMATCH",
+          "RECEIPT_SIZE_MISMATCH",
+          "RIVAL_TABLE_CLAIMS_BLOCK_MISMATCH"
+        ],
+        "exit_code": 1,
+        "killed": true
+      },
+      "mutation": "False null detection",
+      "original_sha": "e09f317d787e9ddf4f0905fdcf4be53c0252a15a9ad3843b11b954df85f2e904",
+      "resealed": {
+        "errors": [
+          "C4_COUNTS_DIFFER_FROM_SPEC",
+          "FINAL_REPORT_CLAIMS_BLOCK_MISMATCH",
+          "LC_INJ_FPR3_SUMMARY_MISMATCH",
+          "LC_INJ_FPR5_SUMMARY_MISMATCH",
+          "LEDGER_RECOVERY_RATES_MISMATCH",
+          "RIVAL_TABLE_CLAIMS_BLOCK_MISMATCH"
+        ],
+        "exit_code": 1,
+        "killed": true
+      }
+    },
+    {
+      "altered_sha": "caa46b40aee1b7dac19b4276335b5c0a1e8885f24273171311d60a5c4c3a8d31",
+      "file": "ROUND_3/blind_injection_audit.json",
+      "id": 11,
+      "intact": {
+        "errors": [
+          "RECEIPT_SHA_MISMATCH",
+          "SPEC_INJ_FPR5_SUMMARY_MISMATCH"
+        ],
+        "exit_code": 1,
+        "killed": true
+      },
+      "mutation": "False positive rate 0.2",
+      "original_sha": "e260f0ef9833d39753fe62aa851b2a5d5b1ae010316e22b25a2b72bfab0ce705",
+      "resealed": {
+        "errors": [
+          "SPEC_INJ_FPR5_SUMMARY_MISMATCH"
+        ],
+        "exit_code": 1,
+        "killed": true
+      }
+    },
+    {
+      "altered_sha": "e278ff579f677e8d4e9bf2de5eff22f3ba782fa8e29ce682e7cbd25f89cefa40",
+      "file": "ROUND_3/pipelineB_endtoend_lc_injection_audit.json",
+      "id": 12,
+      "intact": {
+        "errors": [
+          "LC_INJ_FPR5_SUMMARY_MISMATCH",
+          "RECEIPT_SHA_MISMATCH"
+        ],
+        "exit_code": 1,
+        "killed": true
+      },
+      "mutation": "False positive rate 0.2",
+      "original_sha": "e09f317d787e9ddf4f0905fdcf4be53c0252a15a9ad3843b11b954df85f2e904",
+      "resealed": {
+        "errors": [
+          "LC_INJ_FPR5_SUMMARY_MISMATCH"
+        ],
+        "exit_code": 1,
+        "killed": true
+      }
+    },
+    {
+      "altered_sha": "273d490bf857dff6dba22cbf363fdf84cf0c8ec2b003cacb3f500b256af14d8f",
+      "file": "ROUND_4/cleanroom_audit_results.json",
+      "id": 13,
+      "intact": {
+        "errors": [
+          "FINAL_REPORT_CLAIMS_BLOCK_MISMATCH",
+          "R4_MIRI_SHIFT_UNPHYSICAL",
+          "R4_PAYLOAD_SHA_MISMATCH",
+          "RECEIPT_SHA_MISMATCH",
+          "RECEIPT_SIZE_MISMATCH",
+          "RIVAL_TABLE_CLAIMS_BLOCK_MISMATCH"
+        ],
+        "exit_code": 1,
+        "killed": true
+      },
+      "mutation": "MIRI median -600",
+      "original_sha": "d2c80f2326c4d0dd566bcd27ce3747eb151e2c59a7e67d260e41d977823d84b1",
+      "resealed": {
+        "errors": [
+          "FINAL_REPORT_CLAIMS_BLOCK_MISMATCH",
+          "R4_MIRI_SHIFT_UNPHYSICAL",
+          "R4_PAYLOAD_SHA_MISMATCH",
+          "RIVAL_TABLE_CLAIMS_BLOCK_MISMATCH"
+        ],
+        "exit_code": 1,
+        "killed": true
+      }
+    },
+    {
+      "altered_sha": "be15eaf8c695cc0bdd5c7e2547ebd5868f3fd889b5b3f44812dda6680f5c922a",
+      "file": "ROUND_0/parent_custody_manifest.json",
+      "id": 14,
+      "intact": {
+        "errors": [
+          "FROZEN_INPUT_MISMATCH",
+          "PRUNED_SHA_INVALID",
+          "RECEIPT_PRUNED_MISMATCH",
+          "RECEIPT_SHA_MISMATCH",
+          "RECEIPT_SIZE_MISMATCH"
+        ],
+        "exit_code": 1,
+        "killed": true
+      },
+      "mutation": "Zero hash pruned_after_extraction",
+      "original_sha": "45102eaa8d14aefaa33bcac15d64431dc9cacef5e676e765bfd9ad60d4d1bd48",
+      "resealed": {
+        "errors": [
+          "FROZEN_INPUT_MISMATCH",
+          "PRUNED_SHA_INVALID",
+          "RECEIPT_PRUNED_MISMATCH"
+        ],
+        "exit_code": 1,
+        "killed": true
+      }
+    },
+    {
+      "altered_sha": "8c2e8f9c4f804c3df11ac63d8904c957f5edf8b18878ff139e5d8bb5f987e80b",
+      "file": "ROUND_0/parent_custody_manifest.json",
+      "id": 15,
+      "intact": {
+        "errors": [
+          "CUBE_SHA_MISMATCH",
+          "FROZEN_INPUT_MISMATCH",
+          "PRESENT_SHA_INVALID",
+          "RECEIPT_SHA_MISMATCH",
+          "RECEIPT_SIZE_MISMATCH"
+        ],
+        "exit_code": 1,
+        "killed": true
+      },
+      "mutation": "Zero hash present",
+      "original_sha": "45102eaa8d14aefaa33bcac15d64431dc9cacef5e676e765bfd9ad60d4d1bd48",
+      "resealed": {
+        "errors": [
+          "CUBE_SHA_MISMATCH",
+          "FROZEN_INPUT_MISMATCH",
+          "PRESENT_SHA_INVALID"
+        ],
+        "exit_code": 1,
+        "killed": true
+      }
+    },
+    {
+      "altered_sha": "0a7351e8a55c94e668789dc2eea0e8c1fd58659924c47c5212e63696654d3f98",
+      "file": "ROUND_0/parent_wasp39b_soss_custody.json",
+      "id": 16,
+      "intact": {
+        "errors": [
+          "FROZEN_INPUT_MISMATCH",
+          "RECEIPT_SHA_MISMATCH",
+          "RECEIPT_SIZE_MISMATCH",
+          "SOSS_CUBE_SHA_INVALID",
+          "SOSS_CUBE_SHA_MISMATCH"
+        ],
+        "exit_code": 1,
+        "killed": true
+      },
+      "mutation": "Zero SOSS hash",
+      "original_sha": "559bf20afd500a9140bb7c8ab6bf8e0c044b7bf20ed914d06a7a69834c7db704",
+      "resealed": {
+        "errors": [
+          "FROZEN_INPUT_MISMATCH",
+          "SOSS_CUBE_SHA_INVALID",
+          "SOSS_CUBE_SHA_MISMATCH"
+        ],
+        "exit_code": 1,
+        "killed": true
+      }
+    },
+    {
+      "altered_sha": "253ff9e9ba777c99080328fe1f261fa3f55853f10d159fd8c2e3ab5914010319",
+      "file": "data/cubes/jw01366-o001_t001_niriss_clear-gr700xd-substrip256.npz",
+      "id": 17,
+      "intact": {
+        "errors": [
+          "FROZEN_INPUT_MISMATCH",
+          "RECEIPT_SHA_MISMATCH",
+          "SOSS_CUBE_SHA_MISMATCH"
+        ],
+        "exit_code": 1,
+        "killed": true
+      },
+      "mutation": "Flip cube byte",
+      "original_sha": "9a0655eab61722955fcb79839c68b6a30ccc0224330c7211da558e4678787618",
+      "resealed": {
+        "errors": [
+          "FROZEN_INPUT_MISMATCH",
+          "SOSS_CUBE_SHA_MISMATCH"
+        ],
+        "exit_code": 1,
+        "killed": true
+      }
+    },
+    {
+      "altered_sha": "514bbc5abe1582b52bd7ef273382a3920bdaeb196c03bdd288c655b7e514116f",
+      "file": "data/cubes/jw01366-o003_t001_nirspec_f290lp-g395h-s1600a1-sub2048.npz",
+      "id": 18,
+      "intact": {
+        "errors": [
+          "CUBE_SHA_MISMATCH",
+          "FROZEN_INPUT_MISMATCH",
+          "RECEIPT_SHA_MISMATCH"
+        ],
+        "exit_code": 1,
+        "killed": true
+      },
+      "mutation": "Flip cube byte",
+      "original_sha": "4f0081f240cd331c2e821e809aa876503247bdbb7b0b861f0ebe08ac845b84c0",
+      "resealed": {
+        "errors": [
+          "CUBE_SHA_MISMATCH",
+          "FROZEN_INPUT_MISMATCH"
+        ],
+        "exit_code": 1,
+        "killed": true
+      }
+    },
+    {
+      "altered_sha": "f4093eecced1bec62afd468e2f3fda741895967720b4e8722af7d0f37a2ad282",
+      "file": "data/opacities/hitran_reference_sums.json",
+      "id": 19,
+      "intact": {
+        "errors": [
+          "FROZEN_INPUT_MISMATCH",
+          "HITRAN_RATIO_OUT_OF_RANGE",
+          "RECEIPT_SHA_MISMATCH",
+          "RECEIPT_SIZE_MISMATCH"
+        ],
+        "exit_code": 1,
+        "killed": true
+      },
+      "mutation": "CO2 ratio 7",
+      "original_sha": "a60ea721ab1e95a79373a4d1932383152ee01ce1a90b9ab2b089b5e7d10f0c2e",
+      "resealed": {
+        "errors": [
+          "FROZEN_INPUT_MISMATCH",
+          "HITRAN_RATIO_OUT_OF_RANGE"
+        ],
+        "exit_code": 1,
+        "killed": true
+      }
+    },
+    {
+      "altered_sha": "495427c2fcc199d25d806d696d98b10573b190c5ff1f8bc03a12fdd0f0abb337",
+      "file": "ROUND_2/pipelineB_retrieval.json",
+      "id": 20,
+      "intact": {
+        "errors": [
+          "FINAL_REPORT_CLAIMS_BLOCK_MISMATCH",
+          "LEDGER_CLS_ROWS_DIFFER_FROM_PIPELINE_B",
+          "PB_TOI700_MU43_CLS_FAILED",
+          "RECEIPT_SHA_MISMATCH",
+          "RECEIPT_SIZE_MISMATCH",
+          "RIVAL_TABLE_CLAIMS_BLOCK_MISMATCH"
+        ],
+        "exit_code": 1,
+        "killed": true
+      },
+      "mutation": "Change CLs 4p34_v2",
+      "original_sha": "69eb4869a6a8e5d6c01e46ff20afa4100d7d07f2616f259cad7c28aad75a0c83",
+      "resealed": {
+        "errors": [
+          "FINAL_REPORT_CLAIMS_BLOCK_MISMATCH",
+          "LEDGER_CLS_ROWS_DIFFER_FROM_PIPELINE_B",
+          "PB_TOI700_MU43_CLS_FAILED",
+          "RIVAL_TABLE_CLAIMS_BLOCK_MISMATCH"
+        ],
+        "exit_code": 1,
+        "killed": true
+      }
+    },
+    {
+      "altered_sha": "7b20b745e52783e4eb158c6655e3ada0957901e8f69ab92898eac05bc9663a26",
+      "file": "FINAL_REPORT.md",
+      "id": 21,
+      "intact": {
+        "errors": [
+          "FINAL_REPORT_UNSUPPORTED_ECLIPSE_SHIFT",
+          "PROSE_CORRUPTED_ECLIPSE_SHIFT",
+          "RECEIPT_SHA_MISMATCH",
+          "RECEIPT_SIZE_MISMATCH"
+        ],
+        "exit_code": 1,
+        "killed": true
+      },
+      "mutation": "False MIRI shift",
+      "original_sha": "5134c05ce3a5ccc0ae8afacd730af4a07180ad9ab84ae7daca5b65d17a989d59",
+      "resealed": {
+        "errors": [
+          "FINAL_REPORT_UNSUPPORTED_ECLIPSE_SHIFT",
+          "PROSE_CORRUPTED_ECLIPSE_SHIFT"
+        ],
+        "exit_code": 1,
+        "killed": true
+      }
+    },
+    {
+      "altered_sha": "2cfd5b7b5b0529f09fcba630fb91d95585c066e6c82301dcf17395d8cc3f834c",
+      "file": "FINAL_REPORT.md",
+      "id": 22,
+      "intact": {
+        "errors": [
+          "FINAL_REPORT_CLAIMS_BLOCK_MISMATCH",
+          "PROSE_CORRUPTED_WASP_ROW",
+          "PROSE_MISMATCH_WASP_CO2",
+          "RECEIPT_SHA_MISMATCH",
+          "RECEIPT_SIZE_MISMATCH"
+        ],
+        "exit_code": 1,
+        "killed": true
+      },
+      "mutation": "False CO2",
+      "original_sha": "5134c05ce3a5ccc0ae8afacd730af4a07180ad9ab84ae7daca5b65d17a989d59",
+      "resealed": {
+        "errors": [
+          "FINAL_REPORT_CLAIMS_BLOCK_MISMATCH",
+          "PROSE_CORRUPTED_WASP_ROW",
+          "PROSE_MISMATCH_WASP_CO2"
+        ],
+        "exit_code": 1,
+        "killed": true
+      }
+    },
+    {
+      "altered_sha": null,
+      "file": "ROUND_3/pipelineB_endtoend_lc_injection_audit.json",
+      "id": 23,
+      "intact": {
+        "errors": [
+          "C4_COUNTS_DIFFER_FROM_SPEC",
+          "FINAL_REPORT_CLAIMS_BLOCK_MISMATCH",
+          "LEDGER_RECOVERY_RATES_MISMATCH",
+          "MISSING_FILE",
+          "RECEIPT_FILE_MISSING_ON_DISK",
+          "RIVAL_TABLE_CLAIMS_BLOCK_MISMATCH"
+        ],
+        "exit_code": 1,
+        "killed": true
+      },
+      "mutation": "Delete required file",
+      "original_sha": "e09f317d787e9ddf4f0905fdcf4be53c0252a15a9ad3843b11b954df85f2e904",
+      "resealed": {
+        "errors": [
+          "C4_COUNTS_DIFFER_FROM_SPEC",
+          "FINAL_REPORT_CLAIMS_BLOCK_MISMATCH",
+          "LEDGER_RECOVERY_RATES_MISMATCH",
+          "MISSING_FILE",
+          "RECEIPT_MISSING_REQUIRED_FILE",
+          "RIVAL_TABLE_CLAIMS_BLOCK_MISMATCH"
+        ],
+        "exit_code": 1,
+        "killed": true
+      }
+    },
+    {
+      "altered_sha": null,
+      "file": "ROUND_4/cleanroom_audit_results.json",
+      "id": 24,
+      "intact": {
+        "errors": [
+          "CLEANROOM_AUDIT_REPORT_MISSING_R4_PAYLOAD_SHA",
+          "FINAL_REPORT_CLAIMS_BLOCK_MISMATCH",
+          "FINAL_REPORT_MISSING_R4_PAYLOAD_SHA",
+          "FINAL_REPORT_UNSUPPORTED_LNB",
+          "MISSING_FILE",
+          "RECEIPT_FILE_MISSING_ON_DISK",
+          "RIVAL_TABLE_CLAIMS_BLOCK_MISMATCH",
+          "RIVAL_TABLE_UNSUPPORTED_LNB"
+        ],
+        "exit_code": 1,
+        "killed": true
+      },
+      "mutation": "Delete required file",
+      "original_sha": "d2c80f2326c4d0dd566bcd27ce3747eb151e2c59a7e67d260e41d977823d84b1",
+      "resealed": {
+        "errors": [
+          "CLEANROOM_AUDIT_REPORT_MISSING_R4_PAYLOAD_SHA",
+          "FINAL_REPORT_CLAIMS_BLOCK_MISMATCH",
+          "FINAL_REPORT_MISSING_R4_PAYLOAD_SHA",
+          "FINAL_REPORT_UNSUPPORTED_LNB",
+          "MISSING_FILE",
+          "RECEIPT_MISSING_REQUIRED_FILE",
+          "RIVAL_TABLE_CLAIMS_BLOCK_MISMATCH",
+          "RIVAL_TABLE_UNSUPPORTED_LNB"
+        ],
+        "exit_code": 1,
+        "killed": true
+      }
+    },
+    {
+      "altered_sha": null,
+      "file": "ROUND_2/pipelineA_converged_retrieval.json",
+      "id": 25,
+      "intact": {
+        "errors": [
+          "FINAL_REPORT_CLAIMS_BLOCK_MISMATCH",
+          "FINAL_REPORT_UNSUPPORTED_LNB",
+          "MISSING_FILE",
+          "OUTCOME_RULE_MISMATCH",
+          "RECEIPT_FILE_MISSING_ON_DISK",
+          "RIVAL_TABLE_CLAIMS_BLOCK_MISMATCH",
+          "RIVAL_TABLE_UNSUPPORTED_LNB"
+        ],
+        "exit_code": 1,
+        "killed": true
+      },
+      "mutation": "Delete required file",
+      "original_sha": "afed7bf2eeb21514b34ab6beedeed5cc489c12fdf1d96682e813b47cfa57839c",
+      "resealed": {
+        "errors": [
+          "FINAL_REPORT_CLAIMS_BLOCK_MISMATCH",
+          "FINAL_REPORT_UNSUPPORTED_LNB",
+          "MISSING_FILE",
+          "OUTCOME_RULE_MISMATCH",
+          "RECEIPT_MISSING_REQUIRED_FILE",
+          "RIVAL_TABLE_CLAIMS_BLOCK_MISMATCH",
+          "RIVAL_TABLE_UNSUPPORTED_LNB"
+        ],
+        "exit_code": 1,
+        "killed": true
+      }
+    },
+    {
+      "altered_sha": null,
+      "file": "ROUND_2/pipelineB_retrieval.json",
+      "id": 26,
+      "intact": {
+        "errors": [
+          "FINAL_REPORT_CLAIMS_BLOCK_MISMATCH",
+          "FINAL_REPORT_UNSUPPORTED_LNB",
+          "MISSING_FILE",
+          "RECEIPT_FILE_MISSING_ON_DISK",
+          "RIVAL_TABLE_CLAIMS_BLOCK_MISMATCH",
+          "RIVAL_TABLE_UNSUPPORTED_LNB"
+        ],
+        "exit_code": 1,
+        "killed": true
+      },
+      "mutation": "Delete required file",
+      "original_sha": "69eb4869a6a8e5d6c01e46ff20afa4100d7d07f2616f259cad7c28aad75a0c83",
+      "resealed": {
+        "errors": [
+          "FINAL_REPORT_CLAIMS_BLOCK_MISMATCH",
+          "FINAL_REPORT_UNSUPPORTED_LNB",
+          "MISSING_FILE",
+          "RECEIPT_MISSING_REQUIRED_FILE",
+          "RIVAL_TABLE_CLAIMS_BLOCK_MISMATCH",
+          "RIVAL_TABLE_UNSUPPORTED_LNB"
+        ],
+        "exit_code": 1,
+        "killed": true
+      }
+    },
+    {
+      "altered_sha": "99d1c30f908fd1d8bb658bcda10e75f0dc1e3006a0c1d65bda1ad8ec880ad122",
+      "file": "ROUND_4/cleanroom_audit_results.json",
+      "id": 27,
+      "intact": {
+        "errors": [
+          "R4_PAYLOAD_SHA_MISMATCH",
+          "R4_VERDICT_FAILED",
+          "RECEIPT_SHA_MISMATCH",
+          "RECEIPT_SIZE_MISMATCH"
+        ],
+        "exit_code": 1,
+        "killed": true
+      },
+      "mutation": "Fail verdict",
+      "original_sha": "d2c80f2326c4d0dd566bcd27ce3747eb151e2c59a7e67d260e41d977823d84b1",
+      "resealed": {
+        "errors": [
+          "R4_PAYLOAD_SHA_MISMATCH",
+          "R4_VERDICT_FAILED"
+        ],
+        "exit_code": 1,
+        "killed": true
+      }
+    },
+    {
+      "altered_sha": "42b29d606b50763eaffc25ae774ed58af9fee461364a5350ae70625546179cbf",
+      "file": "ROUND_0/target_ephemerides_and_priors.json",
+      "id": 28,
+      "intact": {
+        "errors": [
+          "FROZEN_INPUT_MISMATCH",
+          "PRIORS_MISSING_TARGET",
+          "RECEIPT_SHA_MISMATCH",
+          "RECEIPT_SIZE_MISMATCH"
+        ],
+        "exit_code": 1,
+        "killed": true
+      },
+      "mutation": "Remove planets",
+      "original_sha": "0696f3821a4e21903f3de16b1f51c8e2014095b57f002b0b48f926f69a69698a",
+      "resealed": {
+        "errors": [
+          "FROZEN_INPUT_MISMATCH",
+          "PRIORS_MISSING_TARGET"
+        ],
+        "exit_code": 1,
+        "killed": true
+      }
+    },
+    {
+      "altered_sha": "755bb24b974ad224b5a2652d0d36958349f4b0c141cab0d2e1c464d05732b221",
+      "file": "verifier/verify_lab03.py",
+      "id": 29,
+      "intact": {
+        "errors": [
+          "RECEIPT_SHA_MISMATCH",
+          "RECEIPT_SIZE_MISMATCH",
+          "VERIFIER_SELF_HASH_MISMATCH"
+        ],
+        "exit_code": 1,
+        "killed": true
+      },
+      "mutation": "Verifier identity change",
+      "original_sha": "6660bc3fdc0c9408d76dca04e9f314a7fd021b4235065706f28e2a3656d8e97f",
+      "resealed": {
+        "errors": [],
+        "exit_code": 0,
+        "killed": false
+      }
+    },
+    {
+      "altered_sha": "87d3a7ebcbe8e578712341196df7e66b4ca7b9ae6b9e477da1d784e1312c1d93",
+      "file": "FINAL_REPORT.md",
+      "id": 30,
+      "intact": {
+        "errors": [
+          "PRIVACY_LOCAL_PATH_LEAK",
+          "RECEIPT_SHA_MISMATCH",
+          "RECEIPT_SIZE_MISMATCH"
+        ],
+        "exit_code": 1,
+        "killed": true
+      },
+      "mutation": "Path disclosure",
+      "original_sha": "5134c05ce3a5ccc0ae8afacd730af4a07180ad9ab84ae7daca5b65d17a989d59",
+      "resealed": {
+        "errors": [
+          "PRIVACY_LOCAL_PATH_LEAK"
+        ],
+        "exit_code": 1,
+        "killed": true
+      }
+    },
+    {
+      "altered_sha": "589513f4527ec00b730c2105e05e119d4c6ee96fe5655611368da7890169e8d3",
+      "file": "ROUND_3/blind_injection_audit.json",
+      "id": 31,
+      "intact": {
+        "errors": [
+          "HYGIENE_UNICODE_DASHES",
+          "RECEIPT_SHA_MISMATCH",
+          "RECEIPT_SIZE_MISMATCH"
+        ],
+        "exit_code": 1,
+        "killed": true
+      },
+      "mutation": "Escaped forbidden dash in JSON",
+      "original_sha": "e260f0ef9833d39753fe62aa851b2a5d5b1ae010316e22b25a2b72bfab0ce705",
+      "resealed": {
+        "errors": [
+          "HYGIENE_UNICODE_DASHES"
+        ],
+        "exit_code": 1,
+        "killed": true
+      }
+    },
+    {
+      "altered_sha": "bc6e11f1bf12744b4abcc11a382d1f71a5313200ee988b68307010b6c7c47010",
+      "file": "RIVAL_TABLE.md",
+      "id": 32,
+      "intact": {
+        "errors": [
+          "RECEIPT_SHA_MISMATCH",
+          "RIVAL_TABLE_CLAIMS_BLOCK_MISMATCH",
+          "RIVAL_TABLE_UNSUPPORTED_COUNT"
+        ],
+        "exit_code": 1,
+        "killed": true
+      },
+      "mutation": "Alter recovery",
+      "original_sha": "ec036b8be228833a6fb4dc1db640469aab521bbd1b1a63a7da553bf0b0f3105a",
+      "resealed": {
+        "errors": [
+          "RIVAL_TABLE_CLAIMS_BLOCK_MISMATCH",
+          "RIVAL_TABLE_UNSUPPORTED_COUNT"
+        ],
+        "exit_code": 1,
+        "killed": true
+      }
+    },
+    {
+      "altered_sha": "22acce7e5b0602a4fb44c671371517e5ad1d5f526defc254e004fa0c5a5b7195",
+      "file": "ROUND_2/pipelineA_converged_retrieval.json",
+      "id": 33,
+      "intact": {
+        "errors": [
+          "PA_PASS1_H2S_DISCLOSURE_MISMATCH",
+          "RECEIPT_SHA_MISMATCH",
+          "RECEIPT_SIZE_MISMATCH"
+        ],
+        "exit_code": 1,
+        "killed": true
+      },
+      "mutation": "Suppress historical H2S",
+      "original_sha": "afed7bf2eeb21514b34ab6beedeed5cc489c12fdf1d96682e813b47cfa57839c",
+      "resealed": {
+        "errors": [
+          "PA_PASS1_H2S_DISCLOSURE_MISMATCH"
+        ],
+        "exit_code": 1,
+        "killed": true
+      }
+    },
+    {
+      "altered_sha": "678cc630460c1aaf5f92a823914d42c8208198b9dacc3bddba45d7d862558034",
+      "file": "data/opacities/opacities_hitran_verified_v3_ch4fixed.npz",
+      "id": 34,
+      "intact": {
+        "errors": [
+          "DIRECT_NPZ_CH4_GAP_V3_UNRESOLVED",
+          "FROZEN_INPUT_MISMATCH",
+          "RECEIPT_SHA_MISMATCH",
+          "RECEIPT_SIZE_MISMATCH"
+        ],
+        "exit_code": 1,
+        "killed": true
+      },
+      "mutation": "Restore methane gap",
+      "original_sha": "9b8a0f500827c93180eba0f502480c175496045316acab2099eb671bd0f7d83f",
+      "resealed": {
+        "errors": [
+          "DIRECT_NPZ_CH4_GAP_V3_UNRESOLVED",
+          "FROZEN_INPUT_MISMATCH"
+        ],
+        "exit_code": 1,
+        "killed": true
+      }
+    },
+    {
+      "altered_sha": "c050315a75ff1cd8c0cbf4183d0ea29d22e05d20b41f1d46c5635f3355c72790",
+      "file": "ROUND_2/pipelineB_retrieval.json",
+      "id": 35,
+      "intact": {
+        "errors": [
+          "FINAL_REPORT_CLAIMS_BLOCK_MISMATCH",
+          "LEDGER_CLS_ROWS_DIFFER_FROM_PIPELINE_B",
+          "PB_TOI700_MU43_V3_CLS_UNEXPECTED",
+          "RECEIPT_SHA_MISMATCH",
+          "RECEIPT_SIZE_MISMATCH",
+          "RIVAL_TABLE_CLAIMS_BLOCK_MISMATCH"
+        ],
+        "exit_code": 1,
+        "killed": true
+      },
+      "mutation": "Change CLs 4p34_v3_ch4fixed",
+      "original_sha": "69eb4869a6a8e5d6c01e46ff20afa4100d7d07f2616f259cad7c28aad75a0c83",
+      "resealed": {
+        "errors": [
+          "FINAL_REPORT_CLAIMS_BLOCK_MISMATCH",
+          "LEDGER_CLS_ROWS_DIFFER_FROM_PIPELINE_B",
+          "PB_TOI700_MU43_V3_CLS_UNEXPECTED",
+          "RIVAL_TABLE_CLAIMS_BLOCK_MISMATCH"
+        ],
+        "exit_code": 1,
+        "killed": true
+      }
+    },
+    {
+      "altered_sha": "ee6e4643f276408c5f197750a82d46d276d9f83b4e78dade5b66d30d09286b02",
+      "file": "ROUND_2/pipelineB_retrieval.json",
+      "id": 36,
+      "intact": {
+        "errors": [
+          "FINAL_REPORT_CLAIMS_BLOCK_MISMATCH",
+          "LEDGER_CLS_ROWS_DIFFER_FROM_PIPELINE_B",
+          "PB_TOI700_MU324_V3_CLS_FAILED",
+          "RECEIPT_SHA_MISMATCH",
+          "RECEIPT_SIZE_MISMATCH",
+          "RIVAL_TABLE_CLAIMS_BLOCK_MISMATCH"
+        ],
+        "exit_code": 1,
+        "killed": true
+      },
+      "mutation": "Change CLs 3p24_v3_ch4fixed",
+      "original_sha": "69eb4869a6a8e5d6c01e46ff20afa4100d7d07f2616f259cad7c28aad75a0c83",
+      "resealed": {
+        "errors": [
+          "FINAL_REPORT_CLAIMS_BLOCK_MISMATCH",
+          "LEDGER_CLS_ROWS_DIFFER_FROM_PIPELINE_B",
+          "PB_TOI700_MU324_V3_CLS_FAILED",
+          "RIVAL_TABLE_CLAIMS_BLOCK_MISMATCH"
+        ],
+        "exit_code": 1,
+        "killed": true
+      }
+    },
+    {
+      "altered_sha": "5311ed555ee39dcf6319a116319a4fcbc7a32372be9a6037be72d577523daf76",
+      "file": "ROUND_3/exclusions_vs_sensitivity_ledger.json",
+      "id": 37,
+      "intact": {
+        "errors": [
+          "LEDGER_CLS_ROWS_DIFFER_FROM_PIPELINE_B",
+          "RECEIPT_SHA_MISMATCH",
+          "RECEIPT_SIZE_MISMATCH"
+        ],
+        "exit_code": 1,
+        "killed": true
+      },
+      "mutation": "Change CLs 4p34_v3_ch4fixed",
+      "original_sha": "a46244a7a8a594620d676a424dad020b1cf0ddbe98fe96a41be64ca587b80af4",
+      "resealed": {
+        "errors": [
+          "LEDGER_CLS_ROWS_DIFFER_FROM_PIPELINE_B"
+        ],
+        "exit_code": 1,
+        "killed": true
+      }
+    },
+    {
+      "altered_sha": "56553e1821b93127fb7b534ddad60665202f763991358b101732b1ce4127b061",
+      "file": "ROUND_4/cleanroom_audit_results.json",
+      "id": 38,
+      "intact": {
+        "errors": [
+          "R4_PAYLOAD_SHA_MISMATCH",
+          "R4_VISIT_DEPTH_OFF_REFERENCE",
+          "RECEIPT_SHA_MISMATCH",
+          "RECEIPT_SIZE_MISMATCH"
+        ],
+        "exit_code": 1,
+        "killed": true
+      },
+      "mutation": "Mutate R4 depth",
+      "original_sha": "d2c80f2326c4d0dd566bcd27ce3747eb151e2c59a7e67d260e41d977823d84b1",
+      "resealed": {
+        "errors": [
+          "R4_PAYLOAD_SHA_MISMATCH",
+          "R4_VISIT_DEPTH_OFF_REFERENCE"
+        ],
+        "exit_code": 1,
+        "killed": true
+      }
+    },
+    {
+      "altered_sha": "c1e02e9ac47abe40129165665f3874818d2ef5733a068590fe6adf7bbf4913ae",
+      "file": "ROUND_4/cleanroom_audit_results.json",
+      "id": 39,
+      "intact": {
+        "errors": [
+          "FINAL_REPORT_CLAIMS_BLOCK_MISMATCH",
+          "FINAL_REPORT_UNSUPPORTED_LNB",
+          "R4_LEAD_NULL_CONTRADICTION",
+          "R4_PAYLOAD_SHA_MISMATCH",
+          "RECEIPT_SHA_MISMATCH",
+          "RECEIPT_SIZE_MISMATCH",
+          "RIVAL_TABLE_CLAIMS_BLOCK_MISMATCH",
+          "RIVAL_TABLE_UNSUPPORTED_LNB"
+        ],
+        "exit_code": 1,
+        "killed": true
+      },
+      "mutation": "Change R4 lead",
+      "original_sha": "d2c80f2326c4d0dd566bcd27ce3747eb151e2c59a7e67d260e41d977823d84b1",
+      "resealed": {
+        "errors": [
+          "FINAL_REPORT_CLAIMS_BLOCK_MISMATCH",
+          "FINAL_REPORT_UNSUPPORTED_LNB",
+          "R4_LEAD_NULL_CONTRADICTION",
+          "R4_PAYLOAD_SHA_MISMATCH",
+          "RIVAL_TABLE_CLAIMS_BLOCK_MISMATCH",
+          "RIVAL_TABLE_UNSUPPORTED_LNB"
+        ],
+        "exit_code": 1,
+        "killed": true
+      }
+    },
+    {
+      "altered_sha": "76d14062efa2e2389dc1e1edfd0b2210dedf37a3188116d912d050645aa8914b",
+      "file": "ROUND_4/cleanroom_audit_results.json",
+      "id": 40,
+      "intact": {
+        "errors": [
+          "R4_MUTATION_KILL_RATE_LOW",
+          "R4_PAYLOAD_SHA_MISMATCH",
+          "RECEIPT_SHA_MISMATCH",
+          "RECEIPT_SIZE_MISMATCH"
+        ],
+        "exit_code": 1,
+        "killed": true
+      },
+      "mutation": "Falsify R4 kill count",
+      "original_sha": "d2c80f2326c4d0dd566bcd27ce3747eb151e2c59a7e67d260e41d977823d84b1",
+      "resealed": {
+        "errors": [
+          "R4_MUTATION_KILL_RATE_LOW",
+          "R4_PAYLOAD_SHA_MISMATCH"
+        ],
+        "exit_code": 1,
+        "killed": true
+      }
+    },
+    {
+      "altered_sha": "5510df19090f4a28fdef0d4e63c7062a28ab8ae379d86eaadea22fd6bcbae669",
+      "file": "FINAL_REPORT.md",
+      "id": 41,
+      "intact": {
+        "errors": [
+          "FINAL_REPORT_SCORE_MISMATCH",
+          "RECEIPT_SHA_MISMATCH"
+        ],
+        "exit_code": 1,
+        "killed": true
+      },
+      "mutation": "Wrong score",
+      "original_sha": "5134c05ce3a5ccc0ae8afacd730af4a07180ad9ab84ae7daca5b65d17a989d59",
+      "resealed": {
+        "errors": [
+          "FINAL_REPORT_SCORE_MISMATCH"
+        ],
+        "exit_code": 1,
+        "killed": true
+      }
+    },
+    {
+      "altered_sha": "284909f057ec40345737f13cb62c294e7a389e0ef0ef9a1107cf07387a00030e",
+      "file": "RIVAL_TABLE.md",
+      "id": 42,
+      "intact": {
+        "errors": [
+          "RECEIPT_SHA_MISMATCH",
+          "RECEIPT_SIZE_MISMATCH",
+          "RIVAL_TABLE_MISSING_CITATION"
+        ],
+        "exit_code": 1,
+        "killed": true
+      },
+      "mutation": "Missing prior work",
+      "original_sha": "ec036b8be228833a6fb4dc1db640469aab521bbd1b1a63a7da553bf0b0f3105a",
+      "resealed": {
+        "errors": [
+          "RIVAL_TABLE_MISSING_CITATION"
+        ],
+        "exit_code": 1,
+        "killed": true
+      }
+    },
+    {
+      "altered_sha": "7ff6a6b05740cf0e432aaad431381f83838ad1d264f2fd75edafc1399963fdad",
+      "file": "FINAL_REPORT.md",
+      "id": 43,
+      "intact": {
+        "errors": [
+          "FINAL_REPORT_FORBIDDEN_PHRASE",
+          "RECEIPT_SHA_MISMATCH",
+          "RECEIPT_SIZE_MISMATCH"
+        ],
+        "exit_code": 1,
+        "killed": true
+      },
+      "mutation": "Bad novelty",
+      "original_sha": "5134c05ce3a5ccc0ae8afacd730af4a07180ad9ab84ae7daca5b65d17a989d59",
+      "resealed": {
+        "errors": [
+          "FINAL_REPORT_FORBIDDEN_PHRASE"
+        ],
+        "exit_code": 1,
+        "killed": true
+      }
+    },
+    {
+      "altered_sha": null,
+      "file": "figures/fig1_wasp39b_positive_control.png",
+      "id": 44,
+      "intact": {
+        "errors": [
+          "MISSING_FIGURE",
+          "RECEIPT_FILE_MISSING_ON_DISK"
+        ],
+        "exit_code": 1,
+        "killed": true
+      },
+      "mutation": "Remove figure",
+      "original_sha": "9540f17f51be18cb915efd72aac6c4df26827c036ef960975c6cd64b9ad1821b",
+      "resealed": {
+        "errors": [
+          "MISSING_FIGURE",
+          "RECEIPT_MISSING_REQUIRED_FILE"
+        ],
+        "exit_code": 1,
+        "killed": true
+      }
+    },
+    {
+      "altered_sha": null,
+      "file": "ROUND_1/hitran_ch4_audit.json",
+      "id": 45,
+      "intact": {
+        "errors": [
+          "MISSING_FILE",
+          "RECEIPT_FILE_MISSING_ON_DISK"
+        ],
+        "exit_code": 1,
+        "killed": true
+      },
+      "mutation": "Remove opacity audit",
+      "original_sha": "b11537b3afc95451388d8a9aa14caf05f1fae9962dd246d1c2d56c319947a7e0",
+      "resealed": {
+        "errors": [
+          "MISSING_FILE",
+          "RECEIPT_MISSING_REQUIRED_FILE"
+        ],
+        "exit_code": 1,
+        "killed": true
+      }
+    },
+    {
+      "altered_sha": "e4de1d5b32e77d5e0c0ec1aad5aabb7345d7c4e654a70c40f57694f9186f14cf",
+      "file": "ROUND_1/hitran_ch4_audit.json",
+      "id": 46,
+      "intact": {
+        "errors": [
+          "CH4_GAP_V3_UNRESOLVED",
+          "RECEIPT_SHA_MISMATCH",
+          "RECEIPT_SIZE_MISMATCH"
+        ],
+        "exit_code": 1,
+        "killed": true
+      },
+      "mutation": "Wrong CH4 row count",
+      "original_sha": "b11537b3afc95451388d8a9aa14caf05f1fae9962dd246d1c2d56c319947a7e0",
+      "resealed": {
+        "errors": [
+          "CH4_GAP_V3_UNRESOLVED"
+        ],
+        "exit_code": 1,
+        "killed": true
+      }
+    },
+    {
+      "altered_sha": "2f6489b697bdc0e430568def8ada643e41616e67a793c9b7fdf20b0f291c5bb0",
+      "file": "ROUND_2/pipelineB_retrieval.json",
+      "id": 47,
+      "intact": {
+        "errors": [
+          "PB_LEAD_LNB_ARITH_MISMATCH",
+          "RECEIPT_SHA_MISMATCH",
+          "RECEIPT_SIZE_MISMATCH"
+        ],
+        "exit_code": 1,
+        "killed": true
+      },
+      "mutation": "Change pipeline B lead",
+      "original_sha": "69eb4869a6a8e5d6c01e46ff20afa4100d7d07f2616f259cad7c28aad75a0c83",
+      "resealed": {
+        "errors": [
+          "PB_LEAD_LNB_ARITH_MISMATCH"
+        ],
+        "exit_code": 1,
+        "killed": true
+      }
+    }
+  ],
+  "command": "python3 -I -B -O verifier/verify_lab03.py",
+  "kill_rate": 1.0,
+  "n_killed": 47,
+  "n_mutations": 47,
+  "resealed_kill_rate": 0.9787234042553191,
+  "resealed_n_killed": 46,
+  "restored_exit": 0,
+  "temporary_baseline_exit": 0,
+  "temporary_receipt_sha256": "7092e9ac04853f7a386fb6d6141e053aa0dfce07c8c1b3e187d9b138117a6307",
+  "verifier_sha256": "6660bc3fdc0c9408d76dca04e9f314a7fd021b4235065706f28e2a3656d8e97f"
+}
